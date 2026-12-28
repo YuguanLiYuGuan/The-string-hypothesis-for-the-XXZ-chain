@@ -1,0 +1,18 @@
+[
+  {
+    "source": "Proofs/Chapter05/Bridge/AnalyticityOfShiftedColumns.lean",
+    "before": "781d7b52c307f147176717bf9ba6c12fd9bba4ef26106949191d4623ee9c3bf3",
+    "after": "e60ddecd723f60bf178f3adbe392d66a4fed0af17ed11e6e479e84e540c6c58b",
+    "replaced": "column_joint",
+    "replacement": "fused_column_analytic_in_displacements_and_spectral_parameter",
+    "occurrences": 3
+  },
+  {
+    "source": "Proofs/Chapter04/Bridge/NeighbouringRowsAtRationalAngles.lean",
+    "before": "a28779f550bc8f857ff41f9f57a65f2cb326109e15b1d37d2b57c873f3ae4376",
+    "after": "cc6bfb442750e016cedbd84e75c4d5634014bfb101580f6db50aaac42a602722",
+    "replaced": "import Bridge.StepsAngleShift",
+    "replacement": "import XXZProofs.AngleColumn",
+    "occurrences": 1
+  }
+]

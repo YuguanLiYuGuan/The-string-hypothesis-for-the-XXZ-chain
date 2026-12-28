@@ -1,0 +1,3 @@
+import XXZString.Chapter07.Proposition01TypicalEigenstatesAndBareEnergy
+import XXZString.Chapter07.Lemma02NearestNeighbourInversion
+import XXZString.Chapter07.Theorem03BetheTakahashiEquations

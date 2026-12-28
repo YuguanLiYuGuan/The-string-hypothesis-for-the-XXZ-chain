@@ -1,0 +1,175 @@
+name = "xxzStringHypothesis"
+defaultTargets = ["XXZString"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "XXZString"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+# These libraries keep their original module identifiers to preserve proof sources.
+# Run python tools/prepare.py to reconstruct the module paths under .lake.
+[[lean_lib]]
+name = "PaperLib"
+srcDir = ".lake/implementation"
+globs = ["PaperLib.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "HS"
+srcDir = ".lake/implementation"
+globs = ["HS.+"]
+
+[[lean_lib]]
+name = "XXZProofs"
+srcDir = ".lake/implementation"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+globs = [
+  "AFActualCut", "AFBContinuity", "AFBJoint", "AFBNear", "AFBPaper",
+  "AFBlock", "AFBoth", "AFCBulk", "AFCColumn", "AFCDominant",
+  "AFCInterior", "AFCPressure", "AFCSpectrum", "AFCState", "AFCutWindow",
+  "AFDBulk", "AFDDisc", "AFDField", "AFDPhase", "AFEExchange",
+  "AFEFusion", "AFEReflected", "AFERows", "AFElim", "AFEmpty",
+  "AFFactors", "AFFraction", "AFGBoundary", "AFGDet", "AFGEdges",
+  "AFGLocal", "AFGOpen", "AFGPeriodic", "AFGRotate", "AFGScalar",
+  "AFGShift", "AFGTrace", "AFGWeights", "AFGrid", "AFHAction",
+  "AFHActual", "AFHBasis", "AFHReflect", "AFHS", "AFHWeights",
+  "AFJBase", "AFJCore", "AFJPaper", "AFJWeights", "AFJoint",
+  "AFLBoundary", "AFLFrames", "AFLJoint", "AFLOrder", "AFLPeriodic",
+  "AFLog", "AFManyCuts", "AFNDifference", "AFNEdge", "AFNMatrixAxis",
+  "AFNMatrixPlane", "AFNPairAxis", "AFNPaper", "AFNProduct", "AFNRing",
+  "AFNRow", "AFNShift", "AFNSplit", "AFNWeights", "AFOAverage",
+  "AFOBacksub", "AFOBalance", "AFOBondActual", "AFOBondAt", "AFOBondFree",
+  "AFOBondLimit", "AFOBondMargins", "AFOBondMiddle", "AFOBondRetained", "AFOBondRotate",
+  "AFOBondWindow", "AFOBulkJet", "AFOCapRec", "AFOColumn", "AFOColumnLimit",
+  "AFOColumnPlane", "AFOColumnWeights", "AFOCompare", "AFOCutBonds", "AFOCyclic",
+  "AFODeriv", "AFODot", "AFOEdge", "AFOEdgeClosed", "AFOEdgeDeriv",
+  "AFOEdgeEstimate", "AFOEdgeIntegrate", "AFOEdgeMoment", "AFOEdgeNormal", "AFOEdgePotential",
+  "AFOEdgePrimitive", "AFOElim", "AFOElimActual", "AFOElimBounds", "AFOElimDirect",
+  "AFOElimInduction", "AFOElimLimit", "AFOElimRun", "AFOElimTable", "AFOEnergy",
+  "AFOEquation", "AFOExpectation", "AFOFreeColumn", "AFOFreeDisk", "AFOFreeJet",
+  "AFOFreeTail", "AFOInsChain", "AFOInsColumn", "AFOInsCov", "AFOInsFamily",
+  "AFOInsInterior", "AFOInsLog", "AFOInsPaper", "AFOInsProject", "AFOInsRefresh",
+  "AFOInsResidual", "AFOInsThird", "AFOInsVariance", "AFOIrrAscoli", "AFOIrrExist",
+  "AFOIrrExtract", "AFOIrrFinite", "AFOIrrFourier", "AFOIrrFull", "AFOIrrL1",
+  "AFOIrrLocal", "AFOIrrMain", "AFOIrrMass", "AFOIrrPaper", "AFOIrrSlope",
+  "AFOIrrThermo", "AFOIrrUnique", "AFOIrrXEdge", "AFOIrrXFourier", "AFOIrrXJump",
+  "AFOIrrXMain", "AFOIrrXMicro", "AFOIrrXPhysical", "AFOIrrXRow", "AFOIrrXStrip",
+  "AFOJets", "AFOKernel", "AFOMass", "AFOMatch", "AFOPair",
+  "AFOPhysical", "AFOReplace", "AFOReplaceLeading", "AFOReplaceLimit", "AFOReplaceLog",
+  "AFOReplaceModels", "AFOReplaceTrace", "AFOResponse", "AFORun", "AFOSixArcs",
+  "AFOSixAxis", "AFOSixAxisChain", "AFOSixAxisRows", "AFOSixBalance", "AFOSixDensity",
+  "AFOSixFar", "AFOSixLawsAxis", "AFOSixLawsLarge", "AFOSixLawsPlane", "AFOSixMargin",
+  "AFOSixPlaneChain", "AFOSixPlaneGap", "AFOSixPlaneRows", "AFOSixStrongC", "AFOSixStrongL",
+  "AFOSixStrongP", "AFOSixStrongR", "AFOSixSuper", "AFOSixTerminal", "AFOTangent",
+  "AFOTelescope", "AFPoint", "AFQAllLengths", "AFQAngle", "AFQBlock",
+  "AFQBulk", "AFQColumn", "AFQCompact", "AFQEnergy", "AFQFamily",
+  "AFQFraction", "AFQFrame", "AFQLaws", "AFQNonres", "AFQPoly",
+  "AFQPositions", "AFQPrefix", "AFQPreset", "AFQRatio", "AFQResonant",
+  "AFQSelected", "AFQShort", "AFQSign", "AFQTheorem", "AFQTransfer",
+  "AFQWeak", "AFRIrrational", "AFRLast", "AFRPressure", "AFRProduct",
+  "AFRSup", "AFRUCluster", "AFRUCompare", "AFRUCycle", "AFRUEnds",
+  "AFRUExpand", "AFRUFamily", "AFRUOpen", "AFRUOpenPlane", "AFRUPaper",
+  "AFRUPlane", "AFRURat", "AFRURemainder", "AFRUSine", "AFRUTwistAxis",
+  "AFRUTwistPlane", "AFReduced", "AFSingle", "AFTail", "AFTheta",
+  "AFTwist", "AFUAllAxis", "AFUAllPlane", "AFUBound", "AFUChain",
+  "AFUEnds", "AFUEndsAxis", "AFUEndsPlane", "AFUFamily", "AFURate",
+  "AFURateAxis", "AFURatePlane", "AFVActual", "AFVColumn", "AFVDisplays",
+  "AFVGap", "AFVOrder", "AFVPair", "AFVProjection", "AFWField",
+  "AFWPair", "AFWRow", "AFWords", "AFXCut", "AFXDecay",
+  "AFXExp", "AFXFree", "AFXNorm", "AFXRec", "AFXWeights",
+  "AFYAbs", "AFYBoundary", "AFYChain", "AFYChosen", "AFYCombine",
+  "AFYCounts", "AFYCross", "AFYEnd", "AFYFactor", "AFYFromPhase",
+  "AFYFused", "AFYGeometry", "AFYIntegrable", "AFYInv", "AFYJensen",
+  "AFYMass", "AFYMatch", "AFYMatrix", "AFYOAll", "AFYOGlobal",
+  "AFYOWeak", "AFYOccupied", "AFYOpen", "AFYPairs", "AFYPhase",
+  "AFYPotential", "AFYPreset", "AFYSite", "AFYTail", "AFYTailAll",
+  "AFYTailCentres", "AFYTailLocal", "AFYUniform", "AFZAxis", "AFZBase",
+  "AFZCount", "AFZGlobal", "AFZInv", "AFZInvCore", "AFZInvLaw",
+  "AFZJoin", "AFZOpAction", "AFZOpBoundary", "AFZOpEdge", "AFZOpFactor",
+  "AFZOpMatrix", "AFZPair", "AFZPerChains", "AFZPerCharts", "AFZPerRow",
+  "AFZPeriodic", "AFZPlane", "AFZRows", "AFZScale", "AFZShift",
+  "AFZSmall", "AFZTight", "AFZUniform", "ANU.+", "Amplitude",
+  "Annals.+", "AnnalsGibbs.+", "Batch", "BatchShuffle", "BondBoxes",
+  "Boundary", "BoundaryCLT", "Bridge.+", "CLTSector", "CLTSummary",
+  "Chrono", "ChronoDensity", "ChronoStep", "ChronoTrack", "Compare",
+  "ComplexPairTrace", "ComplexTrace", "Concentration", "ConditionalRatio", "Conditioned",
+  "Converse", "Coupling", "Curvature", "CurvatureLimit", "CurvatureRay",
+  "CutActual", "Delete", "DiskHalf", "Dominate", "Dual",
+  "Dyson.+", "Envelope", "ExteriorBalance", "FarArc", "FixedRange",
+  "Flat", "FlatIntegral", "FlatWeight", "FnAtom", "FnAtomAggregate",
+  "FnAtomLimit", "FnAtomPad", "FnAtomPadPath", "FnAtomPath", "FnCount",
+  "FnCountCut", "FnCountEnds", "FnCountIntervals", "FnCountOrder", "FnCountSeries",
+  "FnCountWords", "FnEndAnswer", "FnEndCluster", "FnEndCuts", "FnEndData",
+  "FnEndHead", "FnEndMark", "FnEndRatio", "FnEndRep", "FnEndRow",
+  "FnEndStream", "FnEndTail", "FnEndTransfer", "FnSpin", "FnSpinCenter",
+  "FnSpinEnergy", "FnSpinFlip", "FnSpinLaw", "FnSpinPlace", "FnSpinPlaceBound",
+  "FnSpinPlaceDet", "FnSpinPlacePair", "Forward", "FourierLimit", "Gap",
+  "Gauss", "GaussBound", "GaussTaylor", "Germ", "GermNear",
+  "GermProject", "GermRoot", "GermVectors", "Grades", "Hopping",
+  "InsAccept", "InsAnswerBlock", "InsAnswers", "InsBalanceLaw", "InsBlock",
+  "InsBound", "InsBoundAnalytic", "InsBoundCoupling", "InsBoundData", "InsBox",
+  "InsCluster", "InsComplex", "InsEval", "InsFlats", "InsFront",
+  "InsKernelTail", "InsLocalWord", "InsMean", "InsMeans", "InsMeasure",
+  "InsPath", "InsPhysical", "InsPlace", "InsPlaceOne", "InsPlacePair",
+  "InsPlaceState", "InsProduct", "InsRank", "InsRankBounds", "InsRankExpansion",
+  "InsRankJoint", "InsRankLocal", "InsRankPhysical", "InsRankPhysicalIntegral", "InsRankPhysicalProduct",
+  "InsRankPhysicalTrace", "InsRepOne", "InsRepPair", "InsRows", "InsSegment",
+  "InsSplit", "InsStart", "InsState", "InsSum", "InsTrack",
+  "InsWalk", "InsWalkBlock", "InsWeight", "InsWindow", "InsWord",
+  "InsWordTrace", "InteriorMoment", "InteriorMomentProduct", "Invert", "InvertTrace",
+  "InvertZ", "Iterate", "Join55.+", "JointAnalytic", "JointBulk",
+  "JointExpansion", "JointRealBulk", "JointSeries", "KR.+", "Kernel",
+  "LeftRead", "LegalResult", "LegalSpace", "LinkSlope", "LocalCLT",
+  "LocalCluster", "LocalDenominator", "LocalPressure", "LocalRefresh", "ManyCuts",
+  "MassVariance", "Match", "MiddleRatio", "Modulus", "Moments",
+  "Moving", "NoTies", "One", "OpSlope", "Original56.+",
+  "PairHalf", "PairInsert", "Paper117B.+", "Path", "PathsDyson",
+  "Pauli", "PauliGibbs", "Physical", "PhysicalBulk", "PhysicalConclusion",
+  "PhysicalPressure", "Positive", "Prefactor", "Pressure", "Principal",
+  "ProductWeight", "ProofAlign", "ProofAlignBranch", "ProofAttain", "ProofAttainActual",
+  "ProofAttainAngle", "ProofAttainCompact", "ProofAttainOne", "ProofAttainPass", "ProofAttainRational",
+  "ProofAttainRegimes", "ProofAxisDifference", "ProofBetheFrameActual", "ProofBetheFrameCoeff", "ProofBetheFrameDefs",
+  "ProofBetheFrameField", "ProofBetheFrameModel", "ProofBetheFrameNear", "ProofBetheFrameTQ", "ProofBetheRealConjugate",
+  "ProofBetheRealExpand", "ProofBetheRealSolution", "ProofBetheRealUnique", "ProofBetheRealUnscale", "ProofBond",
+  "ProofBondCut", "ProofBondEmbed", "ProofBondEmbedMean", "ProofBondJet", "ProofBondLocal",
+  "ProofBondStable", "ProofChainJac", "ProofColumnsExpanded", "ProofColumnsMatrix", "ProofColumnsRestricted",
+  "ProofColumnsW", "ProofComponents", "ProofCoordModel", "ProofCoordPhysical", "ProofCoordProjection",
+  "ProofCoordinate", "ProofCount", "ProofCut", "ProofCutFull", "ProofCutFullLocus",
+  "ProofCutFullPhysical", "ProofCutoff", "ProofDiagonals", "ProofDivision", "ProofDivisionBound",
+  "ProofDivisionChain", "ProofDivisionRows", "ProofDivisionScalar", "ProofDivisionXXZ", "ProofField",
+  "ProofFieldBulk", "ProofFieldDisc", "ProofFieldJoint", "ProofFieldJointLin", "ProofFieldJointMean",
+  "ProofFieldJointSin", "ProofFourierSteps", "ProofLimitCompact", "ProofLimitDegree", "ProofLimitLeading",
+  "ProofLimitProjection", "ProofLimitUnique", "ProofPaperOrder", "ProofPassTQ", "ProofPassTQMatrix",
+  "ProofPhysicalChart", "ProofPolynomialEqs", "ProofPolynomialJac", "ProofPolynomialJacCoords", "ProofPolynomialJacMatrix",
+  "ProofPolynomialJacProjection", "ProofPolynomialTest", "ProofPolynomialTestGood", "ProofPolynomialVec", "ProofPolynomialVecInputs",
+  "ProofPressure", "ProofPressureDisc", "ProofPressureTrace", "ProofPropagationBox", "ProofPropagationContinuity",
+  "ProofPropagationExpansion", "ProofPropagationPower", "ProofPropagationTrace", "ProofQuantum", "ProofRect",
+  "ProofRegularOpen", "ProofResCut", "ProofResTaylor", "ProofRootDistance", "ProofRotation",
+  "ProofRotationNorm", "ProofRounding", "ProofSample", "ProofScatteringBound", "ProofSelectedBoundary",
+  "ProofSelectedUnique", "ProofSeparateABA", "ProofSeparateBranches", "ProofSeparateCoefficients", "ProofSeparateGood",
+  "ProofSeparateOpen", "ProofSeparateOrthogonal", "ProofSeparatePolynomial", "ProofSeparateRoots", "ProofSiteAdjoint",
+  "ProofSiteAdjointScale", "ProofTrace", "ProofTraceBound", "ProofTraceCuts", "ProofTraceXXZ",
+  "ProofTriangle", "ProofUniform", "ProofUniformBranch", "ProofUniformFar", "ProofUniformGauss",
+  "ProofUniformLimit", "ProofUniformTaylor", "ProofUniformZero", "Reach", "ReadActual",
+  "ReadCyc", "ReadCycBlock", "ReadCycCore", "ReadCycFusion", "ReadCycLimit",
+  "ReadCycStep", "ReadCycTop", "ReadDet", "ReadDetAll", "ReadDetCount",
+  "ReadFusion", "ReadGrid", "ReadHigh", "ReadHighAction", "ReadHighLocal",
+  "ReadHighRegular", "ReadHighRestriction", "ReadHighSplit", "ReadLine", "ReadRLL",
+  "ReadRLLBase", "ReadRLLClosure", "ReadRLLScale", "ReadReflect", "ReadScatter",
+  "ReadScatterBase", "ReadScatterDomain", "ReadScatterFactors", "ReadScatterPair", "ReadScatterProduct",
+  "ReadShift", "ReadW", "ReadWFourier", "RealPart", "Result",
+  "Return", "SectorCS", "Shuffle", "Snoc", "Square",
+  "Static", "StringsIX.+", "Trajectory", "Triangle", "Uniform",
+  "UniformRefresh", "Variance", "VarianceLimit", "WeightedTrace", "Weights",
+  "WordWeight", "XXZ.+", "XXZProofs.+", "Zero", "ZeroEnds",
+  "ZeroGap",
+]

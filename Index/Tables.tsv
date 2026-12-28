@@ -1,0 +1,3 @@
+id	chapter	kind	numbers	labels	paper_location	pdf_page	role	implementation_names
+T1	4	table	1	tab:residues-37	thermal/08_arithmetic.tex:18-31	32	Residues, lengths and signs for α = 3/7	XXZ.AnnalsGibbs.TBA.Plane.example_arc XXZ.AnnalsGibbs.TBA.Plane.example_residues XXZ.AnnalsGibbs.TBA.Plane.table_three_sevenths
+T2	4	table	2	tab:pair-fourier	thermal/08_easyplane.tex:420-433	37	Contributions of a test pair in Fourier variables	XXZ.AnnalsGibbs.TBA.Main.equation_4_30 XXZ.AnnalsGibbs.TBA.Plane.Src.ft_bker XXZ.AnnalsGibbs.TBA.Plane.bs XXZ.AnnalsGibbs.TBA.Plane.planesource XXZ.AnnalsGibbs.TBA.Plane.rs XXZ.AnnalsGibbs.TBA.Plane.rs_other XXZ.AnnalsGibbs.TBA.Plane.rs_same
