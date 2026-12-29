@@ -17,8 +17,8 @@ pre{max-height:440px;overflow:auto;background:#f4f7f6;padding:12px;border-radius
 p{max-width:86ch;margin:7px 0}#count{margin-top:12px;font-weight:600}.note{color:#75511d}
 </style></head>
 <body><main><header><small>XXZ &nbsp; / &nbsp; LEAN 4 &nbsp; / &nbsp; PAPER INDEX</small><h1>The string hypothesis for the XXZ chain</h1>
-<p>Search a result, equation, TeX label, display ID or declaration. Expand a name to see its original Lean type and proof location. A display may use several lemmas.</p>
-<div class="small"><a href="../Guide/Notation.md">Notation</a> · <a href="README.md">Chapters</a> · 53 numbered items · 369 displays · 2 tables · 17 passages</div></header>
+<p>Search a result, equation, TeX label, display ID or declaration. Expand an indexed declaration to see its Lean type. Additional proof links open the source directly. A display may use several lemmas.</p>
+<div class="small"><a href="../Guide/Notation.md">Notation</a> · <a href="README.md">Chapters</a> · 53 numbered items · 371 displays · 2 tables · 18 passages</div></header>
 <nav><input id="query" type="search" aria-label="Search" placeholder="Try (3.27), 6.3, eq:abs, T1 or I15"><select id="section" aria-label="Chapter"><option value="">All chapters</option></select><select id="kind" aria-label="Kind"><option value="">All items</option><option value="result" selected>Results</option><option value="display">Displays</option><option value="table">Tables</option><option value="passage">Passages</option></select><button type="button" id="reset">Reset</button></nav>
 <div id="count" aria-live="polite"></div><div id="results"></div>
 <noscript>See README.md and the chapter tables for an index without JavaScript.</noscript>
@@ -31,7 +31,7 @@ const node=(parent,tag,text,cls)=>{const e=document.createElement(tag);if(text)e
 const link=(parent,text,pos)=>{const e=node(parent,'a',text);e.href='../'+pos.p+'#L'+pos.l;return e};
 for(const c of '1234567A')node(sect,'option',c==='A'?'Appendix A':'Chapter '+c).value=c;
 for(const r of records){
- r.search=[r.i,r.page?'page '+r.page:'',r.k==='table'?'table '+r.nums:'',r.title,r.nums,r.loc,r.label,r.note,...r.names,...r.names.flatMap(n=>proof[n].a||[]),...(r.public||[]).map(a=>entry[a].d)].join(' ').toLowerCase();
+ r.search=[r.i,r.page?'page '+r.page:'',r.k==='table'?'table '+r.nums:'',r.title,r.nums,r.loc,r.label,r.note,...(r.steps||[]).flatMap(s=>[s.n,s.d]),...r.names,...r.names.flatMap(n=>proof[n].a||[]),...(r.public||[]).map(a=>entry[a].d)].join(' ').toLowerCase();
 }
 function declaration(parent,n,focus){
  const p=proof[n],z=node(parent,'details'),a=focus||(p.a||[])[0];
@@ -52,6 +52,12 @@ function show(){
   node(box,'div',[r.page?'Page '+r.page:'',r.loc,r.label].filter(Boolean).join('   ·   '),'small');
   node(box,'h2',r.title||(r.k==='table'?'Table '+r.nums+' · '+r.i:((r.k==='display'?'Display ':'Passage ')+r.i+'   '+nums)));
   if(r.note)node(box,'p',r.note,r.k==='result'?'':'note');
+  if(r.steps){
+    const steps=node(box,'ul');
+    for(const s of r.steps){
+      const item=node(steps,'li');node(item,'span',s.d+' · ');link(item,s.n,s);
+    }
+  }
   const rest=r.names.filter(n=>!(r.public||[]).some(a=>entry[a].n===n));
   if(r.public){
     const d=node(box,'details');node(d,'summary',r.public.length+' annotated Lean '+(r.public.length===1?'entry':'entries'));
@@ -66,6 +72,10 @@ function show(){
 }
 query.oninput=()=>{kind.value='';show()};sect.onchange=kind.onchange=show;
 byId('reset').onclick=()=>{query.value=sect.value='';kind.value='result';show()};
-if(location.hash){query.value=decodeURIComponent(location.hash.slice(1));kind.value=''}
+function openHash(){
+ if(location.hash){query.value=decodeURIComponent(location.hash.slice(1));kind.value=sect.value=''}
+}
+window.addEventListener('hashchange',()=>{openHash();show()});
+openHash();
 show();
 </script></main></body></html>

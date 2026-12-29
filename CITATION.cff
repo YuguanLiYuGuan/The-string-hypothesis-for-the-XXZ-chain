@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this Lean formalization when using its proofs or verification tools."
+type: software
+title: "The string hypothesis for the XXZ chain: Lean formalization"
+authors:
+  - family-names: Li
+    given-names: Yuguan
+  - family-names: Batchelor
+    given-names: Murray T.
+repository-code: "https://github.com/YuguanLiYuGuan/The-string-hypothesis-for-the-XXZ-chain"
+keywords:
+  - Lean 4
+  - XXZ chain
+  - Bethe ansatz
+  - mathematical physics
+  - formal verification

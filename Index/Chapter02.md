@@ -63,7 +63,7 @@ The first link opens the index of supporting declarations. A proof link may lead
 
 | ID | Printed number | Page | Label or description | Manuscript source | Proof location |
 |---|---|---|---|---|---|
-| [D016](Find.html#D016) | (2.1) | 6 | eq:R | thermal/02_spectrum.tex:20-27 | [`fusion_on_the_quotient`](../Proofs/Chapter02/Supplement/FusionOnTheQuotient.lean#L70) |
+| [D016](Find.html#D016) | (2.1) | 7 | eq:R | thermal/02_spectrum.tex:20-27 | [`fusion_on_the_quotient`](../Proofs/Chapter02/Supplement/FusionOnTheQuotient.lean#L70) |
 | [D017](Find.html#D017) | — | — | — | thermal/02_spectrum.tex:33-38 | [`back`](../Proofs/Chapter02/Gibbs/OpenMixed.lean#L58) |
 | [D018](Find.html#D018) | — | — | — | thermal/02_spectrum.tex:42-45 | [`b`](../Proofs/Chapter02/Gibbs/LimitVIIMatrix.lean#L25) |
 | [D019](Find.html#D019) | (2.2) | 7 | eq:tau | thermal/02_spectrum.tex:48-53 | [`opFull`](../Proofs/Chapter02/Gibbs/LimitVIISpin.lean#L46) |

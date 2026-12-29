@@ -1,410 +1,392 @@
 former_id	former_number	former_labels	former_location	current_id	current_number	current_location	relation
-D001			sections/01_introduction.tex:8-11	D001		sections/01_introduction.tex:8-11	same formula
-D002			sections/01_introduction.tex:15-17	D002		sections/01_introduction.tex:15-17	same formula
-D003			sections/01_introduction.tex:79-81	D003		sections/01_introduction.tex:79-81	same formula
-D004	1.1	eq:model	thermal/01_statement.tex:7-18	D004	1.1	thermal/01_statement.tex:7-18	same formula
-D005			thermal/01_statement.tex:21-23	D005		thermal/01_statement.tex:21-23	same formula
-D006	1.2	eq:prob	thermal/01_statement.tex:37-40	D006	1.2	thermal/01_statement.tex:37-40	same formula
-D007	1.3	eq:measure	thermal/01_statement.tex:67-69	D007	1.3	thermal/01_statement.tex:67-69	same formula
-D008			thermal/01_statement.tex:107-110	D008		thermal/01_statement.tex:107-110	same formula
-D009	1.4	intro:angles	thermal/01_statement.tex:118-120	D009	1.4	thermal/01_statement.tex:118-120	same formula
-D010	1.5	eq:target	thermal/01_statement.tex:143-147	D010	1.5	thermal/01_statement.tex:143-147	same formula
-D011	1.6	eq:therm	thermal/01_statement.tex:173-179	D011	1.6	thermal/01_statement.tex:173-179	same formula
-D012			thermal/01_statement.tex:184-186	D012		thermal/01_statement.tex:184-186	same formula
-D013			thermal/01_statement.tex:220-224	D013		thermal/01_statement.tex:220-224	same formula
-D014			thermal/01_statement.tex:240-243	D014		thermal/01_statement.tex:240-243	same formula
-D015			thermal/01_statement.tex:275-277	D015		thermal/01_statement.tex:275-277	same formula
-D016	2.1	eq:R	thermal/02_spectrum.tex:20-27	D016	2.1	thermal/02_spectrum.tex:20-27	same formula
-D017			thermal/02_spectrum.tex:33-38	D017		thermal/02_spectrum.tex:33-38	same formula
-D018			thermal/02_spectrum.tex:42-45	D018		thermal/02_spectrum.tex:42-45	same formula
-D019	2.2	eq:tau	thermal/02_spectrum.tex:48-53	D019	2.2	thermal/02_spectrum.tex:48-53	same formula
-D020			thermal/02_spectrum.tex:67-70	D020		thermal/02_spectrum.tex:67-70	same formula
-D021			thermal/02_spectrum.tex:72-75	D021		thermal/02_spectrum.tex:72-75	same formula
-D022	2.3	eq:TQ	thermal/02_spectrum.tex:83-91	D022	2.3	thermal/02_spectrum.tex:83-91	same formula
-D023			thermal/02_spectrum.tex:103-111	D023		thermal/02_spectrum.tex:103-111	same formula
-D024			thermal/02_spectrum.tex:118-124	D024		thermal/02_spectrum.tex:118-124	same formula
-D025			thermal/02_spectrum.tex:129-135	D025		thermal/02_spectrum.tex:129-135	same formula
-D026			thermal/02_spectrum.tex:151-160				no separate display
-D027			thermal/02_spectrum.tex:168-170				no separate display
-D028			thermal/02_spectrum.tex:178-181				no separate display
-D029			thermal/02_spectrum.tex:190-194				no separate display
-D030			thermal/02_spectrum.tex:206-209				no separate display
-D031			thermal/02_spectrum.tex:216-227				no separate display
-D032			thermal/02_spectrum.tex:229-232				no separate display
-D033			thermal/02_spectrum.tex:238-240				no separate display
-D034			thermal/02_spectrum.tex:244-248				no separate display
-D035			thermal/02_spectrum.tex:298-301	D026		thermal/02_spectrum.tex:201-204	same formula
-D036			thermal/02_spectrum.tex:317-320	D027		thermal/02_spectrum.tex:220-223	same formula
-D037			thermal/02_spectrum.tex:355-358	D028		thermal/02_spectrum.tex:258-261	same formula
-D038	2.4	eq:edge	thermal/02_spectrum.tex:385-389	D029	2.4	thermal/02_spectrum.tex:288-292	same formula
-D039			thermal/02_spectrum.tex:394-403	D030		thermal/02_spectrum.tex:297-306	same formula
-D040			thermal/02_spectrum.tex:405-408	D031		thermal/02_spectrum.tex:308-311	same formula
-D041			thermal/02_spectrum.tex:413-416	D032		thermal/02_spectrum.tex:316-319	same formula
-D042	2.5	eq:finite	thermal/02_spectrum.tex:421-423	D033	2.5	thermal/02_spectrum.tex:324-326	same formula
-D043	2.6	eq:multiplier	thermal/02_spectrum.tex:457-463	D034	2.6	thermal/02_spectrum.tex:360-366	same formula
-D044	2.7	eq:wrons	thermal/02_spectrum.tex:495-502	D035	2.7	thermal/02_spectrum.tex:398-405	same formula
-D045	2.8	eq:negtau	thermal/02_spectrum.tex:576-583	D036	2.8	thermal/02_spectrum.tex:475-482	same formula
-D046	2.9	eq:L	thermal/02_spectrum.tex:622-629	D037	2.9	thermal/02_spectrum.tex:521-528	same formula
-D047			thermal/02_spectrum.tex:639-644	D038		thermal/02_spectrum.tex:538-543	same formula
-D048			thermal/02_spectrum.tex:646-649	D039		thermal/02_spectrum.tex:545-548	same formula
-D049	2.10	eq:fus-invL	thermal/02_spectrum.tex:657-659	D040	2.10	thermal/02_spectrum.tex:556-558	same formula
-D050	2.11	eq:fus-split	thermal/02_spectrum.tex:667-672	D041	2.11	thermal/02_spectrum.tex:566-571	same formula
-D051			thermal/02_spectrum.tex:674-677	D042		thermal/02_spectrum.tex:573-576	same formula
-D052	2.12	eq:fus-RLL	thermal/02_spectrum.tex:679-682	D043	2.12	thermal/02_spectrum.tex:578-581	same formula
-D053			thermal/02_spectrum.tex:688-694	D044		thermal/02_spectrum.tex:587-593	same formula
-D054			thermal/02_spectrum.tex:713-716	D045		thermal/02_spectrum.tex:612-615	same formula
-D055			thermal/02_spectrum.tex:733-736				no separate display
-D056			thermal/02_spectrum.tex:765-772	D046		thermal/02_spectrum.tex:659-666	same formula
-D057	2.13	eq:fuse	thermal/02_spectrum.tex:776-785	D047	2.13	thermal/02_spectrum.tex:670-679	same formula
-D058			thermal/02_spectrum.tex:803-806	D048		thermal/02_spectrum.tex:697-700	same formula
-D059			thermal/02_spectrum.tex:816-819	D049		thermal/02_spectrum.tex:710-713	same formula
-D060			thermal/02_spectrum.tex:821-824	D050		thermal/02_spectrum.tex:715-718	same formula
-D061			thermal/02_spectrum.tex:830-833	D051		thermal/02_spectrum.tex:724-727	same formula
-D062			thermal/02_spectrum.tex:836-840	D052		thermal/02_spectrum.tex:730-734	same formula
-D063			thermal/02_spectrum.tex:853-861	D053		thermal/02_spectrum.tex:747-755	revised display
-D064			thermal/02_spectrum.tex:867-870	D054		thermal/02_spectrum.tex:761-764	same formula
-D065			thermal/02_spectrum.tex:890-895	D055		thermal/02_spectrum.tex:784-789	same formula
-D066			thermal/03_gibbs.tex:3-6	D056		thermal/03_gibbs.tex:3-6	same formula
-D067			thermal/03_gibbs.tex:24-28	D057		thermal/03_gibbs.tex:24-28	same formula
-D068	3.1	eq:cut	thermal/03_gibbs.tex:42-49	D058	3.1	thermal/03_gibbs.tex:42-49	same formula
-D069	3.2	eq:comm-tail	thermal/03_gibbs.tex:55-62	D059	3.2	thermal/03_gibbs.tex:55-62	same formula
-D070			thermal/03_gibbs.tex:79-81	D060		thermal/03_gibbs.tex:76-78	same formula
-D071			thermal/03_gibbs.tex:86-90	D061		thermal/03_gibbs.tex:83-87	same formula
-D072	3.3	eq:free-pressure	thermal/03_gibbs.tex:106-108	D062	3.3	thermal/03_gibbs.tex:107-109	same formula
-D073			thermal/03_gibbs.tex:112-115	D063		thermal/03_gibbs.tex:113-116	same formula
-D074			thermal/03_gibbs.tex:117-119	D064		thermal/03_gibbs.tex:118-120	same formula
-D075	3.4	eq:localclt	thermal/03_gibbs.tex:123-127	D065	3.4	thermal/03_gibbs.tex:124-128	same formula
-D076			thermal/03_gibbs.tex:130-133	D066		thermal/03_gibbs.tex:131-134	same formula
-D077			thermal/03_gibbs.tex:139-142	D067		thermal/03_gibbs.tex:140-143	same formula
-D078	3.5a	eq:cluster	thermal/03_gibbs.tex:149-152	D068	3.5	thermal/03_gibbs.tex:147-150	same formula
-D079			thermal/03_gibbs.tex:164-167	D069		thermal/03_gibbs.tex:162-165	same formula
-D080			thermal/03_gibbs.tex:192-198	D070		thermal/03_gibbs.tex:190-196	same formula
-D081			thermal/03_gibbs.tex:202-207	D071		thermal/03_gibbs.tex:200-205	same formula
-D082			thermal/03_gibbs.tex:261-265	D072		thermal/03_gibbs.tex:259-263	same formula
-D083			thermal/03_gibbs.tex:290-294	D073		thermal/03_gibbs.tex:288-292	same formula
-D084			thermal/03_gibbs.tex:315-324	D074		thermal/03_gibbs.tex:313-322	same formula
-D085			thermal/03_gibbs.tex:338-349	D075		thermal/03_gibbs.tex:336-347	same formula
-D086	3.5b	eq:covariance	thermal/03_gibbs.tex:361-364	D076	3.6	thermal/03_gibbs.tex:359-362	same formula
-D087	3.6	eq:refresh	thermal/03_gibbs.tex:368-371	D077	3.7	thermal/03_gibbs.tex:366-369	same formula
-D088			thermal/03_gibbs.tex:398-403				no separate display
-D089			thermal/03_gibbs.tex:408-412				no separate display
-D090			thermal/03_gibbs.tex:427-433				no separate display
-D091			thermal/03_gibbs.tex:443-450	D078		thermal/03_gibbs.tex:383-390	same formula
-D092			thermal/03_gibbs.tex:457-461	D079		thermal/03_gibbs.tex:397-401	same formula
-D093	3.7	eq:CS	thermal/03_gibbs.tex:470-474	D080	3.8	thermal/03_gibbs.tex:410-414	same formula
-D094	3.8	eq:pD	thermal/04_inversion.tex:6-9	D081	3.9	thermal/04_inversion.tex:6-9	same formula
-D095			thermal/04_inversion.tex:26-30	D082		thermal/04_inversion.tex:34-38	same formula
-D096	3.9	eq:cond	thermal/04_inversion.tex:32-36	D083	3.10	thermal/04_inversion.tex:40-44	same formula
-D097			thermal/04_inversion.tex:51-53	D084		thermal/04_inversion.tex:59-61	same formula
-D098	3.10	eq:K	thermal/04_inversion.tex:59-63	D085	3.11	thermal/04_inversion.tex:67-71	same formula
-D099			thermal/04_inversion.tex:68-74				no separate display
-D100			thermal/04_inversion.tex:80-84	D086		thermal/04_inversion.tex:79-83	same formula
-D101	3.11	eq:fus-K	thermal/04_inversion.tex:94-96	D087	3.12	thermal/04_inversion.tex:93-95	same formula
-D102	3.12	eq:boundK	thermal/04_inversion.tex:106-109	D088	3.13	thermal/04_inversion.tex:105-108	same formula
-D103	3.13	eq:adjoint	thermal/04_inversion.tex:125-127	D089	3.14	thermal/04_inversion.tex:124-126	same formula
-D104			thermal/04_inversion.tex:134-137	D090		thermal/04_inversion.tex:133-136	same formula
-D105			thermal/04_inversion.tex:149-152	D091		thermal/04_inversion.tex:148-151	same formula
-D106			thermal/04_inversion.tex:165-169	D092		thermal/04_inversion.tex:164-168	same formula
-D107	3.14	eq:isometry	thermal/04_inversion.tex:177-180	D093	3.15	thermal/04_inversion.tex:176-179	same formula
-D108			thermal/04_inversion.tex:203-207	D094		thermal/04_inversion.tex:202-206	same formula
-D109			thermal/04_inversion.tex:223-225	D095		thermal/04_inversion.tex:222-224	same formula
-D110			thermal/04_inversion.tex:228-230	D096		thermal/04_inversion.tex:227-229	same formula
-D111			thermal/04_inversion.tex:254-258	D097		thermal/04_inversion.tex:253-257	same formula
-D112			thermal/04_inversion.tex:271-273	D098		thermal/04_inversion.tex:270-272	same formula
-D113			thermal/04_inversion.tex:276-279	D099		thermal/04_inversion.tex:275-278	same formula
-D114			thermal/04_inversion.tex:304-308	D100		thermal/04_inversion.tex:303-307	same formula
-D115			thermal/04_inversion.tex:337-339	D101		thermal/04_inversion.tex:336-338	same formula
-D116	3.15	eq:cycle	thermal/04_inversion.tex:364-367	D102	3.16	thermal/04_inversion.tex:363-366	same formula
-D117	3.16	eq:local	thermal/04_inversion.tex:386-390	D103	3.17	thermal/04_inversion.tex:385-389	same formula
-D118	3.17	eq:der	thermal/04_inversion.tex:397-401	D104	3.18	thermal/04_inversion.tex:396-400	same formula
-D119	3.18	eq:split	thermal/04_inversion.tex:458-462	D105	3.19	thermal/04_inversion.tex:457-461	same formula
-D120	3.19	eq:limitAB	thermal/04_inversion.tex:468-472	D106	3.20	thermal/04_inversion.tex:467-471	same formula
-D121			thermal/04_inversion.tex:474-477	D107		thermal/04_inversion.tex:473-476	same formula
-D122	3.20	eq:normal	thermal/04_inversion.tex:481-485	D108	3.21	thermal/04_inversion.tex:480-484	same formula
-D123			thermal/04_inversion.tex:500-505	D109		thermal/04_inversion.tex:499-504	same formula
-D124			thermal/05_column.tex:27-30	D110		thermal/05_column.tex:27-30	same formula
-D125	3.21	eq:pair	thermal/05_column.tex:33-36	D111	3.22	thermal/05_column.tex:33-36	same formula
-D126	3.22	eq:W	thermal/05_column.tex:49-56	D112	3.23	thermal/05_column.tex:49-56	same formula
-D127	3.23	eq:cumulant	thermal/05_column.tex:72-79	D113	3.24	thermal/05_column.tex:72-79	same formula
-D128			thermal/05_column.tex:91-102				no separate display
-D129			thermal/05_column.tex:128-131	D114		thermal/05_column.tex:112-115	same formula
-D130			thermal/05_column.tex:171-175	D115		thermal/05_column.tex:155-159	same formula
-D131			thermal/05_column.tex:209-213	D116		thermal/05_column.tex:193-197	same formula
-D132			thermal/05_column.tex:219-221	D117		thermal/05_column.tex:203-205	same formula
-D133			thermal/05_column.tex:226-229	D118		thermal/05_column.tex:210-213	same formula
-D134	3.24	eq:columnnormal	thermal/05_column.tex:238-247	D119	3.25	thermal/05_column.tex:222-231	same formula
-D135	3.25	eq:red	thermal/05_column.tex:249-254	D120	3.26	thermal/05_column.tex:233-238	same formula
-D136	3.26	eq:plucker	thermal/05_column.tex:259-262	D121	3.27	thermal/05_column.tex:243-246	same formula
-D137	3.27	eq:threeterm	thermal/05_column.tex:263-269	D122	3.28	thermal/05_column.tex:247-253	same formula
-D138	3.28	eq:vac	thermal/05_column.tex:271-274	D123	3.29	thermal/05_column.tex:255-258	same formula
-D139			thermal/05_column.tex:304-307	D124		thermal/05_column.tex:288-291	same formula
-D140			thermal/05_column.tex:311-314	D125		thermal/05_column.tex:295-298	same formula
-D141			thermal/05_column.tex:322-328	D126		thermal/05_column.tex:306-312	same formula
-D142			thermal/05_column.tex:341-345	I15		thermal/05_column.tex:321-333	prose
-D143			thermal/05_column.tex:349-353	I15		thermal/05_column.tex:321-333	prose
-D144	3.29	eq:shift	thermal/05_column.tex:383-386	D127	3.30	thermal/05_column.tex:358-361	same formula
-D145			thermal/05_column.tex:390-393	D128		thermal/05_column.tex:365-368	same formula
-D146	4.1	eq:axisK	thermal/06_hyperbolic.tex:13-17	D129	4.1	thermal/06_hyperbolic.tex:13-17	same formula
-D147			thermal/06_hyperbolic.tex:19-22	D130		thermal/06_hyperbolic.tex:19-22	same formula
-D148	4.2 4.3	eq:axisNL eq:axislin	thermal/06_hyperbolic.tex:37-44	D131	4.2 4.3	thermal/06_hyperbolic.tex:38-45	same formula
-D149	4.4	eq:asym	thermal/06_hyperbolic.tex:48-51	D132	4.4	thermal/06_hyperbolic.tex:49-52	same formula
-D150	4.5	eq:bounds	thermal/06_hyperbolic.tex:60-64	D133	4.5	thermal/06_hyperbolic.tex:61-65	same formula
-D151			thermal/06_hyperbolic.tex:88-90	D134		thermal/06_hyperbolic.tex:89-91	same formula
-D152			thermal/06_hyperbolic.tex:98-100	D135		thermal/06_hyperbolic.tex:99-101	same formula
-D153	4.6	eq:refholes	thermal/06_hyperbolic.tex:116-119	D136	4.6	thermal/06_hyperbolic.tex:118-121	same formula
-D154			thermal/06_hyperbolic.tex:125-127	D137		thermal/06_hyperbolic.tex:127-129	same formula
-D155			thermal/06_hyperbolic.tex:141-144	D138		thermal/06_hyperbolic.tex:143-146	same formula
-D156	4.7	eq:massaxis	thermal/06_hyperbolic.tex:151-154	D139	4.7	thermal/06_hyperbolic.tex:153-156	same formula
-D157	4.8	eq:energyaxis	thermal/06_hyperbolic.tex:156-162	D140	4.8	thermal/06_hyperbolic.tex:158-164	same formula
-D158	4.9	eq:varaxis	thermal/06_hyperbolic.tex:164-167	D141	4.9	thermal/06_hyperbolic.tex:166-169	same formula
-D159	4.10	eq:bdent	thermal/06_hyperbolic.tex:194-202	D142	4.10	thermal/06_hyperbolic.tex:196-204	same formula
-D160	4.11	eq:residual	thermal/07_thermal.tex:14-17	D143	4.11	thermal/07_thermal.tex:14-17	same formula
-D161			thermal/07_thermal.tex:22-26	D144		thermal/07_thermal.tex:22-26	same formula
-D162			thermal/07_thermal.tex:30-40	D145		thermal/07_thermal.tex:30-40	same formula
-D163	4.12	eq:axissource	thermal/07_thermal.tex:45-53	D146	4.12	thermal/07_thermal.tex:45-53	same formula
-D164	4.13	eq:massiver	thermal/07_thermal.tex:58-64	D147	4.13	thermal/07_thermal.tex:58-64	same formula
-D165			thermal/07_thermal.tex:84-87	D148		thermal/07_thermal.tex:84-87	same formula
-D166			thermal/07_thermal.tex:96-100	D149		thermal/07_thermal.tex:96-100	same formula
-D167			thermal/07_thermal.tex:106-109	D150		thermal/07_thermal.tex:106-109	same formula
-D168			thermal/07_thermal.tex:113-117	D151		thermal/07_thermal.tex:113-117	same formula
-D169			thermal/07_thermal.tex:137-139	D152		thermal/07_thermal.tex:137-139	same formula
-D170	4.14	eq:axisX	thermal/07_thermal.tex:141-147	D153	4.14	thermal/07_thermal.tex:141-147	same formula
-D171			thermal/07_thermal.tex:165-168	D154		thermal/07_thermal.tex:165-168	same formula
-D172			thermal/07_thermal.tex:178-182	D155		thermal/07_thermal.tex:178-182	same formula
-D173			thermal/07_thermal.tex:198-200	D156		thermal/07_thermal.tex:198-200	same formula
-D174			thermal/07_thermal.tex:215-217	D157		thermal/07_thermal.tex:215-217	same formula
-D175			thermal/08_arithmetic.tex:18-27	T1	1	thermal/08_arithmetic.tex:18-31	table
-D176	4.15	eq:fus-row	thermal/08_arithmetic.tex:36-42	D158	4.15	thermal/08_arithmetic.tex:40-46	same formula
-D177	4.16	eq:fus-width	thermal/08_arithmetic.tex:67-70	D159	4.16	thermal/08_arithmetic.tex:71-74	same formula
-D178	4.17	eq:fus-lattice	thermal/08_arithmetic.tex:81-84	D160	4.17	thermal/08_arithmetic.tex:85-88	same formula
-D179			thermal/08_arithmetic.tex:110-112	D161		thermal/08_arithmetic.tex:106-108	same formula
-D180	4.18 4.19	eq:angles eq:vertices	thermal/08_easyplane.tex:9-14	D162	4.18 4.19	thermal/08_easyplane.tex:9-14	same formula
-D181			thermal/08_easyplane.tex:27-30	D163		thermal/08_easyplane.tex:27-30	same formula
-D182			thermal/08_easyplane.tex:42-46	D164		thermal/08_easyplane.tex:42-46	same formula
-D183	4.20	therm:ka-fourier	thermal/08_easyplane.tex:51-55	D165	4.20	thermal/08_easyplane.tex:50-52	revised display
-D184	4.21 4.22	eq:planeK eq:planeNL	thermal/08_easyplane.tex:63-68	D166	4.21 4.22	thermal/08_easyplane.tex:60-65	same formula
-D185	4.23	eq:endtheta	thermal/08_easyplane.tex:75-82	D167	4.23	thermal/08_easyplane.tex:72-79	same formula
-D186	4.24	eq:plane0	thermal/08_easyplane.tex:87-91	D168	4.24	thermal/08_easyplane.tex:84-88	same formula
-D187	4.25	eq:planebounds	thermal/08_easyplane.tex:102-105	D169	4.25	thermal/08_easyplane.tex:99-102	same formula
-D188	4.26	eq:gap	thermal/08_easyplane.tex:123-128	D170	4.26	thermal/08_easyplane.tex:120-125	same formula
-D189			thermal/08_easyplane.tex:139-143	D171		thermal/08_easyplane.tex:136-140	same formula
-D190			thermal/08_easyplane.tex:159-162	D172		thermal/08_easyplane.tex:156-159	same formula
-D191			thermal/08_easyplane.tex:172-175	D173		thermal/08_easyplane.tex:169-172	same formula
-D192			thermal/08_easyplane.tex:183-186	D174		thermal/08_easyplane.tex:180-183	same formula
-D193	4.27	eq:backsub	thermal/08_easyplane.tex:191-193	D175	4.27	thermal/08_easyplane.tex:188-190	same formula
-D194	4.28	eq:closure	thermal/08_easyplane.tex:213-216	D176	4.28	thermal/08_easyplane.tex:211-214	same formula
-D195			thermal/08_easyplane.tex:231-237				no separate display
-D196			thermal/08_easyplane.tex:249-252	D177		thermal/08_easyplane.tex:242-245	same formula
-D197	4.29	eq:planeP	thermal/08_easyplane.tex:260-263	D178	4.29	thermal/08_easyplane.tex:253-256	same formula
-D198	4.30	eq:planeX	thermal/08_easyplane.tex:266-274	D179	4.30	thermal/08_easyplane.tex:259-267	same formula
-D199			thermal/08_easyplane.tex:284-288	D180		thermal/08_easyplane.tex:277-281	same formula
-D200			thermal/08_easyplane.tex:294-297	D181		thermal/08_easyplane.tex:285-289	revised display
-D201			thermal/08_easyplane.tex:331-340	D182		thermal/08_easyplane.tex:322-331	same formula
-D202			thermal/08_easyplane.tex:344-349	D183		thermal/08_easyplane.tex:335-340	same formula
-D203			thermal/08_easyplane.tex:351-358	D184		thermal/08_easyplane.tex:342-349	same formula
-D204			thermal/08_easyplane.tex:363-367	D185		thermal/08_easyplane.tex:354-358	same formula
-D205	4.31	eq:planesource	thermal/08_easyplane.tex:371-384	D186	4.31	thermal/08_easyplane.tex:361-367	revised display
-D206			thermal/08_easyplane.tex:389-391	D187		thermal/08_easyplane.tex:372-374	same formula
-D207			thermal/08_easyplane.tex:396-399	D188		thermal/08_easyplane.tex:379-382	same formula
-D208			thermal/08_easyplane.tex:429-433	D189		thermal/08_easyplane.tex:412-416	same formula
-D209			thermal/08_easyplane.tex:437-446	T2	2	thermal/08_easyplane.tex:420-433	table
-D210			thermal/08_easyplane.tex:448-451	D190		thermal/08_easyplane.tex:435-438	same formula
-D211			thermal/08_easyplane.tex:459-467	D191		thermal/08_easyplane.tex:446-450	revised display
-D212			thermal/08_easyplane.tex:495-497	D192		thermal/08_easyplane.tex:476-478	same formula
-D213			thermal/08_easyplane.tex:504-508	D193		thermal/08_easyplane.tex:486-490	same formula
-D214	4.32	eq:lengthrec	thermal/08_easyplane.tex:539-541	D194	4.32	thermal/08_easyplane.tex:521-523	same formula
-D215	4.33	eq:prefix	thermal/08_easyplane.tex:543-546	D195	4.33	thermal/08_easyplane.tex:525-528	same formula
-D216	4.34	eq:massplane	thermal/08_easyplane.tex:548-551	D196	4.34	thermal/08_easyplane.tex:530-533	same formula
-D217	4.35 4.36	eq:planeenergy eq:planevar	thermal/08_easyplane.tex:554-558	D197	4.35 4.36	thermal/08_easyplane.tex:536-540	same formula
-D218	4.37	eq:row	thermal/08_easyplane.tex:564-566	D198	4.37	thermal/08_easyplane.tex:546-548	same formula
-D219	4.38	eq:endrow	thermal/08_easyplane.tex:569-572	D199	4.38	thermal/08_easyplane.tex:551-554	same formula
-D220	4.39	eq:commonW	thermal/08_easyplane.tex:574-576	D200	4.39	thermal/08_easyplane.tex:556-558	same formula
-D221			thermal/08_easyplane.tex:586-589	D201		thermal/08_easyplane.tex:568-571	same formula
-D222			thermal/08_easyplane.tex:606-609	D202		thermal/08_easyplane.tex:588-591	same formula
-D223			thermal/08_easyplane.tex:616-619	D203		thermal/08_easyplane.tex:598-601	same formula
-D224			thermal/08_easyplane.tex:632-635	D204		thermal/08_easyplane.tex:614-617	same formula
-D225			thermal/08_easyplane.tex:640-646	D205		thermal/08_easyplane.tex:622-628	same formula
-D226	4.40	eq:irrclass	thermal/08_easyplane.tex:666-668	D206	4.40	thermal/08_easyplane.tex:648-650	same formula
-D227	4.41	eq:irrmass	thermal/08_easyplane.tex:674-676	D207	4.41	thermal/08_easyplane.tex:656-658	same formula
-D228	4.42	eq:switch	thermal/08_easyplane.tex:712-715	D208	4.42	thermal/08_easyplane.tex:694-697	same formula
-D229			thermal/08_easyplane.tex:718-720	D209		thermal/08_easyplane.tex:700-702	same formula
-D230			thermal/08_easyplane.tex:733-736	D210		thermal/08_easyplane.tex:715-718	same formula
-D231			thermal/08_easyplane.tex:763-766	D211		thermal/08_easyplane.tex:745-748	same formula
-D232			thermal/08_easyplane.tex:769-773	D212		thermal/08_easyplane.tex:751-755	same formula
-D233			thermal/08_easyplane.tex:786-789	D213		thermal/08_easyplane.tex:768-771	same formula
-D234	5.1	eq:pot	thermal/09_segments.tex:6-11	D214	5.1	thermal/09_segments.tex:6-11	same formula
-D235			thermal/09_segments.tex:23-26	D215		thermal/09_segments.tex:23-26	same formula
-D236	5.2	eq:lap	thermal/09_segments.tex:34-37	D216	5.2	thermal/09_segments.tex:34-37	same formula
-D237			thermal/09_segments.tex:74-78	D217		thermal/09_segments.tex:72-76	same formula
-D238	5.3	eq:diff	thermal/09_segments.tex:84-86	D218	5.3	thermal/09_segments.tex:82-84	same formula
-D239			thermal/09_segments.tex:95-98	D219		thermal/09_segments.tex:93-96	same formula
-D240			thermal/09_segments.tex:100-104	D220		thermal/09_segments.tex:98-102	same formula
-D241	5.4	eq:children	thermal/09_segments.tex:110-117	D221	5.4	thermal/09_segments.tex:108-115	same formula
-D242			thermal/09_segments.tex:126-128	D222		thermal/09_segments.tex:124-126	same formula
-D243			thermal/09_segments.tex:138-142	D223		thermal/09_segments.tex:136-140	same formula
-D244			thermal/09_segments.tex:147-149	D224		thermal/09_segments.tex:145-147	same formula
-D245			thermal/09_segments.tex:151-155	D225		thermal/09_segments.tex:149-153	same formula
-D246			thermal/09_segments.tex:161-164	D226		thermal/09_segments.tex:159-162	same formula
-D247			thermal/09_segments.tex:173-176	D227		thermal/09_segments.tex:171-174	same formula
-D248			thermal/09_segments.tex:195-198	D228		thermal/09_segments.tex:193-196	same formula
-D249			thermal/09_segments.tex:224-227				no separate display
-D250			thermal/10_axisroots.tex:7-9	D229		thermal/10_axisroots.tex:7-9	same formula
-D251	5.5	eq:gn	thermal/10_axisroots.tex:17-20	D230	5.5	thermal/10_axisroots.tex:17-20	same formula
-D252			thermal/10_axisroots.tex:27-29	D231		thermal/10_axisroots.tex:27-29	same formula
-D253	5.6	eq:wrong	thermal/10_axisroots.tex:49-51	D232	5.6	thermal/10_axisroots.tex:49-51	same formula
-D254			thermal/10_axisroots.tex:56-58				no separate display
-D255	5.7	eq:wrongX	thermal/10_axisroots.tex:61-65	D233	5.7	thermal/10_axisroots.tex:57-61	same formula
-D256	5.8	eq:comparison	thermal/10_axisroots.tex:80-84	D234	5.8	thermal/10_axisroots.tex:76-80	same formula
-D257	5.9	eq:lowerwrong	thermal/10_axisroots.tex:87-90	D235	5.9	thermal/10_axisroots.tex:83-86	same formula
-D258			thermal/10_axisroots.tex:92-94	D236		thermal/10_axisroots.tex:88-90	same formula
-D259	5.10	eq:logquad	thermal/10_axisroots.tex:110-114	D237	5.10	thermal/10_axisroots.tex:106-110	same formula
-D260	5.11	eq:logprim	thermal/10_axisroots.tex:121-125	D238	5.11	thermal/10_axisroots.tex:117-121	same formula
-D261	5.12	eq:quaddiff	thermal/10_axisroots.tex:133-136	D239	5.12	thermal/10_axisroots.tex:129-132	same formula
-D262	5.13	eq:axisjump	thermal/10_axisroots.tex:158-161	D240	5.13	thermal/10_axisroots.tex:154-157	same formula
-D263			thermal/10_axisroots.tex:177-183	D241		thermal/10_axisroots.tex:173-179	same formula
-D264			thermal/10_axisroots.tex:198-200	D242		thermal/10_axisroots.tex:193-195	same formula
-D265			thermal/11_resonance.tex:20-23	D243		thermal/11_resonance.tex:21-24	same formula
-D266	5.14	eq:M	thermal/11_resonance.tex:28-38	D244	5.14	thermal/11_resonance.tex:29-39	same formula
-D267	5.15	eq:N	thermal/11_resonance.tex:44-54	D245	5.15	thermal/11_resonance.tex:45-55	same formula
-D268	5.16	eq:NP	thermal/11_resonance.tex:57-59	D246	5.16	thermal/11_resonance.tex:58-60	same formula
-D269			thermal/11_resonance.tex:65-72	D247		thermal/11_resonance.tex:66-73	same formula
-D270			thermal/11_resonance.tex:82-87	D248		thermal/11_resonance.tex:83-88	same formula
-D271			thermal/11_resonance.tex:91-95	D249		thermal/11_resonance.tex:92-96	same formula
-D272			thermal/11_resonance.tex:101-110	D250		thermal/11_resonance.tex:102-111	same formula
-D273	5.17	eq:mu	thermal/11_resonance.tex:120-129	D251	5.17	thermal/11_resonance.tex:121-130	same formula
-D274	5.18	eq:m1limit	thermal/11_resonance.tex:141-143	D252	5.18	thermal/11_resonance.tex:142-144	same formula
-D275	5.19	eq:sand	thermal/11_resonance.tex:146-149	D253	5.19	thermal/11_resonance.tex:147-150	same formula
-D276			thermal/11_resonance.tex:151-155	D254		thermal/11_resonance.tex:152-156	same formula
-D277	5.20	eq:Nav	thermal/11_resonance.tex:159-161	D255	5.20	thermal/11_resonance.tex:160-162	same formula
-D278	5.21	eq:sum	thermal/11_resonance.tex:163-165	D256	5.21	thermal/11_resonance.tex:164-166	same formula
-D279	5.22	eq:targetP	thermal/11_resonance.tex:166-168	D257	5.22	thermal/11_resonance.tex:167-169	same formula
-D280			thermal/11_resonance.tex:182-186	D258		thermal/11_resonance.tex:183-187	same formula
-D281			thermal/11_resonance.tex:199-202	D259		thermal/11_resonance.tex:200-203	same formula
-D282			thermal/11_resonance.tex:225-228	D260		thermal/11_resonance.tex:226-229	same formula
-D283			thermal/11_resonance.tex:252-256	D261		thermal/11_resonance.tex:253-257	same formula
-D284	5.23	eq:Pconv	thermal/11_resonance.tex:268-271	D262	5.23	thermal/11_resonance.tex:270-273	same formula
-D285	5.24	eq:periodprod	thermal/11_resonance.tex:282-285	D263	5.24	thermal/11_resonance.tex:284-287	same formula
-D286			thermal/11_resonance.tex:297-300	D264		thermal/11_resonance.tex:299-302	same formula
-D287			thermal/11_resonance.tex:303-307	D265		thermal/11_resonance.tex:305-309	same formula
-D288			thermal/11_resonance.tex:331-336				no separate display
-D289			thermal/11_resonance.tex:345-349	D266		thermal/11_resonance.tex:339-343	same formula
-D290			thermal/12_endpoints.tex:19-23	D267		thermal/12_endpoints.tex:23-27	same formula
-D291			thermal/12_endpoints.tex:33-42	D268		thermal/12_endpoints.tex:37-46	same formula
-D292			thermal/12_endpoints.tex:46-51	D269		thermal/12_endpoints.tex:50-55	same formula
-D293			thermal/12_endpoints.tex:60-64	D270		thermal/12_endpoints.tex:64-68	same formula
-D294			thermal/12_endpoints.tex:67-70	D271		thermal/12_endpoints.tex:71-74	same formula
-D295			thermal/12_endpoints.tex:78-83	D272		thermal/12_endpoints.tex:82-87	same formula
-D296	5.25	eq:oddtaylor	thermal/12_endpoints.tex:86-89	D273	5.25	thermal/12_endpoints.tex:90-93	same formula
-D297			thermal/12_endpoints.tex:100-103	D274		thermal/12_endpoints.tex:104-107	same formula
-D298			thermal/12_endpoints.tex:109-113	D275		thermal/12_endpoints.tex:113-117	same formula
-D299			thermal/12_endpoints.tex:116-119	D276		thermal/12_endpoints.tex:120-123	same formula
-D300			thermal/12_endpoints.tex:134-137	D277		thermal/12_endpoints.tex:136-139	same formula
-D301			thermal/12_endpoints.tex:144-147	D278		thermal/12_endpoints.tex:146-149	same formula
-D302			thermal/12_endpoints.tex:161-164	D279		thermal/12_endpoints.tex:163-166	same formula
-D303			thermal/12_endpoints.tex:174-177	D280		thermal/12_endpoints.tex:176-179	same formula
-D304			thermal/12_endpoints.tex:198-202	D281		thermal/12_endpoints.tex:200-204	same formula
-D305	5.26	eq:odd	thermal/12_endpoints.tex:231-235	D282	5.26	thermal/12_endpoints.tex:233-237	same formula
-D306			thermal/12_endpoints.tex:237-240	D283		thermal/12_endpoints.tex:239-242	same formula
-D307	5.27	eq:primitive	thermal/12_endpoints.tex:242-245	D284	5.27	thermal/12_endpoints.tex:244-247	same formula
-D308	5.28	eq:abs	thermal/12_endpoints.tex:247-251	D285	5.28	thermal/12_endpoints.tex:249-253	same formula
-D309			thermal/12_endpoints.tex:263-267				no separate display
-D310			thermal/12_endpoints.tex:275-281	D286		thermal/12_endpoints.tex:271-277	same formula
-D311			thermal/12_endpoints.tex:287-290	D287		thermal/12_endpoints.tex:283-286	same formula
-D312			thermal/12_endpoints.tex:298-306	D288		thermal/12_endpoints.tex:294-302	same formula
-D313			thermal/12_endpoints.tex:313-316	D289		thermal/12_endpoints.tex:309-312	same formula
-D314			thermal/12_endpoints.tex:333-338	D290		thermal/12_endpoints.tex:329-334	same formula
-D315			thermal/12_endpoints.tex:344-347	D291		thermal/12_endpoints.tex:340-343	same formula
-D316			thermal/12_endpoints.tex:349-352	D292		thermal/12_endpoints.tex:345-348	same formula
-D317			thermal/12_endpoints.tex:369-373				no separate display
-D318			thermal/12_endpoints.tex:377-383	D293		thermal/12_endpoints.tex:364-370	same formula
-D319			thermal/12_endpoints.tex:388-394	D294		thermal/12_endpoints.tex:375-381	same formula
-D320			thermal/12_endpoints.tex:412-416	D295		thermal/12_endpoints.tex:399-403	same formula
-D321			thermal/13_matching.tex:5-8	D296		thermal/13_matching.tex:5-8	same formula
-D322	5.29	eq:edgejump	thermal/13_matching.tex:13-16	D297	5.29	thermal/13_matching.tex:13-16	same formula
-D323	5.30	eq:jump	thermal/13_matching.tex:27-34	D298	5.30	thermal/13_matching.tex:27-34	same formula
-D324	5.31	eq:terminal	thermal/13_matching.tex:38-44	D299	5.31	thermal/13_matching.tex:38-44	same formula
-D325			thermal/13_matching.tex:52-58	D300		thermal/13_matching.tex:52-58	revised display
-D326			thermal/13_matching.tex:74-79	D301		thermal/13_matching.tex:74-79	same formula
-D327			thermal/13_matching.tex:85-88	D302		thermal/13_matching.tex:85-88	same formula
-D328			thermal/13_matching.tex:94-97	D303		thermal/13_matching.tex:94-97	same formula
-D329			thermal/13_matching.tex:133-136	D304		thermal/13_matching.tex:133-136	same formula
-D330			thermal/13b_precision.tex:16-19	D305		thermal/13b_precision.tex:16-19	same formula
-D331			thermal/13b_precision.tex:27-30	D306		thermal/13b_precision.tex:27-30	same formula
-D332			thermal/13b_precision.tex:36-42	D307		thermal/13b_precision.tex:36-42	same formula
-D333			thermal/13b_precision.tex:48-50	D308		thermal/13b_precision.tex:48-50	same formula
-D334	6.1	eq:position	thermal/13b_precision.tex:54-56	D309	6.1	thermal/13b_precision.tex:54-56	same formula
-D335	6.2	eq:separate	thermal/13b_precision.tex:75-77	D310	6.2	thermal/13b_precision.tex:75-77	same formula
-D336	6.3	eq:psi	thermal/13b_precision.tex:101-109	D311	6.3	thermal/13b_precision.tex:101-109	same formula
-D337			thermal/13b_precision.tex:114-117	D312		thermal/13b_precision.tex:114-117	same formula
-D338			thermal/13b_precision.tex:135-139	D313		thermal/13b_precision.tex:135-139	same formula
-D339			thermal/13b_precision.tex:147-149	D314		thermal/13b_precision.tex:147-149	same formula
-D340			thermal/13b_precision.tex:179-183				no separate display
-D341			thermal/13b_precision.tex:185-188	D315		thermal/13b_precision.tex:180-183	same formula
-D342			thermal/13b_precision.tex:215-219	D316		thermal/13b_precision.tex:210-214	same formula
-D343			thermal/13b_precision.tex:229-233	D317		thermal/13b_precision.tex:224-228	same formula
-D344			thermal/13b_precision.tex:237-240	D318		thermal/13b_precision.tex:232-235	same formula
-D345			thermal/13b_precision.tex:258-260	D319		thermal/13b_precision.tex:253-255	same formula
-D346			thermal/13b_precision.tex:264-267	D320		thermal/13b_precision.tex:259-262	same formula
-D347			thermal/13b_precision.tex:286-289	D321		thermal/13b_precision.tex:281-284	same formula
-D348	6.4	eq:divisible	thermal/13b_precision.tex:323-325	D322	6.4	thermal/13b_precision.tex:318-320	same formula
-D349			thermal/13b_precision.tex:361-364	D323		thermal/13b_precision.tex:350-353	same formula
-D350			thermal/13b_precision.tex:382-386	D324		thermal/13b_precision.tex:371-375	same formula
-D351	6.5	eq:alloc	thermal/13b_precision.tex:398-400	D325	6.5	thermal/13b_precision.tex:387-389	same formula
-D352			thermal/13b_precision.tex:403-408	D326		thermal/13b_precision.tex:392-397	same formula
-D353	6.6	eq:winding	thermal/13b_precision.tex:426-428	D327	6.6	thermal/13b_precision.tex:413-415	same formula
-D354			thermal/13b_precision.tex:491-493	D328		thermal/13b_precision.tex:478-480	same formula
-D355	6.7	eq:defsite	thermal/13c_distinct.tex:18-23	D329	6.7	thermal/13c_distinct.tex:18-23	same formula
-D356			thermal/13c_distinct.tex:26-30	D330		thermal/13c_distinct.tex:26-30	same formula
-D357			thermal/13c_distinct.tex:40-43	D331		thermal/13c_distinct.tex:40-43	same formula
-D358			thermal/13c_distinct.tex:49-54	D332		thermal/13c_distinct.tex:49-54	same formula
-D359	6.8	eq:defimp	thermal/13c_distinct.tex:62-66	D333	6.8	thermal/13c_distinct.tex:62-66	same formula
-D360	6.9	eq:impseries	thermal/13c_distinct.tex:74-78	D334	6.9	thermal/13c_distinct.tex:74-78	same formula
-D361			thermal/13c_distinct.tex:84-86	D335		thermal/13c_distinct.tex:84-86	same formula
-D362			thermal/13c_distinct.tex:115-118	D336		thermal/13c_distinct.tex:115-118	same formula
-D363			thermal/13c_distinct.tex:125-129				no separate display
-D364			thermal/13c_distinct.tex:140-142	D337		thermal/13c_distinct.tex:132-134	same formula
-D365	6.10	eq:plimp	thermal/13c_distinct.tex:150-154	D338	6.10	thermal/13c_distinct.tex:142-146	same formula
-D366	6.11	eq:Zone	thermal/13c_distinct.tex:156-161	D339	6.11	thermal/13c_distinct.tex:148-153	same formula
-D367	6.12	eq:Yimp	thermal/13c_distinct.tex:166-171	D340	6.12	thermal/13c_distinct.tex:158-163	same formula
-D368			thermal/13c_distinct.tex:194-197	D341		thermal/13c_distinct.tex:186-189	same formula
-D369			thermal/13c_distinct.tex:207-211	D342		thermal/13c_distinct.tex:199-203	same formula
-D370	6.13	eq:stationary	thermal/13c_distinct.tex:225-228	D344	6.13	thermal/13c_distinct.tex:219-222	same formula
-D371			thermal/13c_distinct.tex:233-237	D345		thermal/13c_distinct.tex:227-231	same formula
-D372			thermal/13c_distinct.tex:244-247	D346		thermal/13c_distinct.tex:238-241	same formula
-D373			thermal/13c_distinct.tex:255-257	D347		thermal/13c_distinct.tex:248-250	revised display
-D374			thermal/13c_distinct.tex:260-263				no separate display
-D375			thermal/13c_distinct.tex:266-268				no separate display
-D376			thermal/13c_distinct.tex:278-282	D348		thermal/13c_distinct.tex:257-261	same formula
-D377			thermal/13c_distinct.tex:325-327	D349		thermal/13c_distinct.tex:304-306	same formula
-D378			thermal/13c_distinct.tex:351-353	D350		thermal/13c_distinct.tex:330-332	same formula
-D379			thermal/14_limits.tex:14-18				no separate display
-D380			thermal/14_limits.tex:83-85				no separate display
-D381			thermal/14_limits.tex:95-98				no separate display
-D382	7.1	eq:bareE	thermal/14_limits.tex:119-123	D351	7.1	thermal/14_limits.tex:94-98	same formula
-D383			thermal/14_limits.tex:127-132	D352		thermal/14_limits.tex:102-107	same formula
-D384			thermal/14_limits.tex:157-164				no separate display
-D385	7.2 7.3	eq:rawak eq:rawB	thermal/14o_scattering.tex:16-24	D353	7.2 7.3	thermal/14o_scattering.tex:16-24	same formula
-D386	7.4	eq:rawtheta	thermal/14o_scattering.tex:40-47	D354	7.4	thermal/14o_scattering.tex:35-42	same formula
-D387			thermal/14o_scattering.tex:60-64	D355		thermal/14o_scattering.tex:55-59	same formula
-D388	7.5	eq:scatterinv	thermal/14o_scattering.tex:74-77	D356	7.5	thermal/14o_scattering.tex:69-72	same formula
-D389	7.6	eq:scgreen	thermal/14o_scattering.tex:96-98				no separate display
-D390	7.7	eq:sWr	thermal/14o_scattering.tex:102-105				no separate display
-D391	7.8	eq:Gmerge	thermal/14o_scattering.tex:111-113				no separate display
-D392			thermal/14o_scattering.tex:124-126				no separate display
-D393	7.9	eq:scend	thermal/14o_scattering.tex:136-138	D357	7.6	thermal/14o_scattering.tex:114-116	same formula
-D394			thermal/14o_scattering.tex:144-147				no separate display
-D395	7.10 7.11 7.12	eq:coupledD eq:coupledL eq:coupledP	thermal/14o_scattering.tex:165-170	D358	7.7 7.8 7.9	thermal/14o_scattering.tex:123-128	same formula
-D396	7.13	eq:reduceK	thermal/14o_scattering.tex:192-195	D359	7.10	thermal/14o_scattering.tex:150-153	same formula
-D397	7.14	eq:MH	thermal/14o_scattering.tex:198-200	D360	7.11	thermal/14o_scattering.tex:156-158	revised display
-D398	7.15	eq:scbound	thermal/14o_scattering.tex:223-225	D361	7.12	thermal/14o_scattering.tex:181-183	same formula
-D399			thermal/14o_scattering.tex:234-236	D362		thermal/14o_scattering.tex:194-197	revised display
-D400			thermal/14o_scattering.tex:251-255				no separate display
-D401			appendices/fus_roots.tex:15-17	D363		appendices/fus_roots.tex:16-18	same formula
-D402			appendices/fus_roots.tex:21-24	D364		appendices/fus_roots.tex:22-25	same formula
-D403			appendices/fus_roots.tex:27-30	D365		appendices/fus_roots.tex:28-31	same formula
-D404	A.1	eq:fus-arg	appendices/fus_roots.tex:41-43	D366	8.1	appendices/fus_roots.tex:41-43	same formula
-D405			appendices/fus_roots.tex:53-56				no separate display
-D406	A.2	eq:fus-away	appendices/fus_roots.tex:79-82	D367	8.2	appendices/fus_roots.tex:75-78	same formula
-D407			appendices/fus_roots.tex:89-91	D368		appendices/fus_roots.tex:84-86	same formula
-D408			appendices/fus_roots.tex:106-108	D369		appendices/fus_roots.tex:99-102	revised display
-				D343		thermal/13c_distinct.tex:212-216	new display
+D001			sections/01_introduction.tex:8-11	D001		sections/01_introduction.tex:8-11	same location
+D002			sections/01_introduction.tex:15-17	D002		sections/01_introduction.tex:15-17	same location
+D003			sections/01_introduction.tex:79-81	D003		sections/01_introduction.tex:79-81	same location
+D004	1.1	eq:model	thermal/01_statement.tex:7-18	D004	1.1	thermal/01_statement.tex:7-18	same location
+D005			thermal/01_statement.tex:21-23	D005		thermal/01_statement.tex:21-23	same location
+D006	1.2	eq:prob	thermal/01_statement.tex:37-40	D006	1.2	thermal/01_statement.tex:37-40	same location
+D007	1.3	eq:measure	thermal/01_statement.tex:67-69	D007	1.3	thermal/01_statement.tex:67-69	same location
+D008			thermal/01_statement.tex:107-110	D008		thermal/01_statement.tex:107-110	same location
+D009	1.4	intro:angles	thermal/01_statement.tex:118-120	D009	1.4	thermal/01_statement.tex:118-120	same location
+D010	1.5	eq:target	thermal/01_statement.tex:143-147	D010	1.5	thermal/01_statement.tex:143-147	same location
+D011	1.6	eq:therm	thermal/01_statement.tex:173-179	D011	1.6	thermal/01_statement.tex:173-179	same location
+D012			thermal/01_statement.tex:184-186	D012		thermal/01_statement.tex:184-186	same location
+D013			thermal/01_statement.tex:220-224	D013		thermal/01_statement.tex:220-224	same location
+D014			thermal/01_statement.tex:240-243	D014		thermal/01_statement.tex:240-243	same location
+D015			thermal/01_statement.tex:275-277	D015		thermal/01_statement.tex:275-277	same location
+D016	2.1	eq:R	thermal/02_spectrum.tex:20-27	D016	2.1	thermal/02_spectrum.tex:20-27	same location
+D017			thermal/02_spectrum.tex:33-38	D017		thermal/02_spectrum.tex:33-38	same location
+D018			thermal/02_spectrum.tex:42-45	D018		thermal/02_spectrum.tex:42-45	same location
+D019	2.2	eq:tau	thermal/02_spectrum.tex:48-53	D019	2.2	thermal/02_spectrum.tex:48-53	same location
+D020			thermal/02_spectrum.tex:67-70	D020		thermal/02_spectrum.tex:67-70	same location
+D021			thermal/02_spectrum.tex:72-75	D021		thermal/02_spectrum.tex:72-75	same location
+D022	2.3	eq:TQ	thermal/02_spectrum.tex:83-91	D022	2.3	thermal/02_spectrum.tex:83-91	same location
+D023			thermal/02_spectrum.tex:103-111	D023		thermal/02_spectrum.tex:103-111	same location
+D024			thermal/02_spectrum.tex:118-124	D024		thermal/02_spectrum.tex:118-124	same location
+D025			thermal/02_spectrum.tex:129-135	D025		thermal/02_spectrum.tex:129-135	same location
+D026			thermal/02_spectrum.tex:201-204	D026		thermal/02_spectrum.tex:201-204	same location
+D027			thermal/02_spectrum.tex:220-223	D027		thermal/02_spectrum.tex:220-223	same location
+D028			thermal/02_spectrum.tex:258-261	D028		thermal/02_spectrum.tex:258-261	same location
+D029	2.4	eq:edge	thermal/02_spectrum.tex:288-292	D029	2.4	thermal/02_spectrum.tex:288-292	same location
+D030			thermal/02_spectrum.tex:297-306	D030		thermal/02_spectrum.tex:297-306	same location
+D031			thermal/02_spectrum.tex:308-311	D031		thermal/02_spectrum.tex:308-311	same location
+D032			thermal/02_spectrum.tex:316-319	D032		thermal/02_spectrum.tex:316-319	same location
+D033	2.5	eq:finite	thermal/02_spectrum.tex:324-326	D033	2.5	thermal/02_spectrum.tex:324-326	same location
+D034	2.6	eq:multiplier	thermal/02_spectrum.tex:360-366	D034	2.6	thermal/02_spectrum.tex:360-366	same location
+D035	2.7	eq:wrons	thermal/02_spectrum.tex:398-405	D035	2.7	thermal/02_spectrum.tex:398-405	same location
+D036	2.8	eq:negtau	thermal/02_spectrum.tex:475-482	D036	2.8	thermal/02_spectrum.tex:475-482	same location
+D037	2.9	eq:L	thermal/02_spectrum.tex:521-528	D037	2.9	thermal/02_spectrum.tex:521-528	same location
+D038			thermal/02_spectrum.tex:538-543	D038		thermal/02_spectrum.tex:538-543	same location
+D039			thermal/02_spectrum.tex:545-548	D039		thermal/02_spectrum.tex:545-548	same location
+D040	2.10	eq:fus-invL	thermal/02_spectrum.tex:556-558	D040	2.10	thermal/02_spectrum.tex:556-558	same location
+D041	2.11	eq:fus-split	thermal/02_spectrum.tex:566-571	D041	2.11	thermal/02_spectrum.tex:566-571	same location
+D042			thermal/02_spectrum.tex:573-576	D042		thermal/02_spectrum.tex:573-576	same location
+D043	2.12	eq:fus-RLL	thermal/02_spectrum.tex:578-581	D043	2.12	thermal/02_spectrum.tex:578-581	same location
+D044			thermal/02_spectrum.tex:587-593	D044		thermal/02_spectrum.tex:587-593	same location
+D045			thermal/02_spectrum.tex:612-615	D045		thermal/02_spectrum.tex:612-615	same location
+D046			thermal/02_spectrum.tex:659-666	D046		thermal/02_spectrum.tex:659-666	same location
+D047	2.13	eq:fuse	thermal/02_spectrum.tex:670-679	D047	2.13	thermal/02_spectrum.tex:670-679	same location
+D048			thermal/02_spectrum.tex:697-700	D048		thermal/02_spectrum.tex:697-700	same location
+D049			thermal/02_spectrum.tex:710-713	D049		thermal/02_spectrum.tex:710-713	same location
+D050			thermal/02_spectrum.tex:715-718	D050		thermal/02_spectrum.tex:715-718	same location
+D051			thermal/02_spectrum.tex:724-727	D051		thermal/02_spectrum.tex:724-727	same location
+D052			thermal/02_spectrum.tex:730-734	D052		thermal/02_spectrum.tex:730-734	same location
+D053			thermal/02_spectrum.tex:747-755	D053		thermal/02_spectrum.tex:747-755	same location
+D054			thermal/02_spectrum.tex:761-764	D054		thermal/02_spectrum.tex:761-764	same location
+D055			thermal/02_spectrum.tex:784-789	D055		thermal/02_spectrum.tex:784-789	same location
+D056			thermal/03_gibbs.tex:3-6	D056		thermal/03_gibbs.tex:3-6	same location
+D057			thermal/03_gibbs.tex:24-28	D057		thermal/03_gibbs.tex:24-28	same location
+D058	3.1	eq:cut	thermal/03_gibbs.tex:42-49	D058	3.1	thermal/03_gibbs.tex:42-49	same location
+D059	3.2	eq:comm-tail	thermal/03_gibbs.tex:55-62	D059	3.2	thermal/03_gibbs.tex:55-62	same location
+D060			thermal/03_gibbs.tex:76-78	D060		thermal/03_gibbs.tex:76-78	same location
+D061			thermal/03_gibbs.tex:83-87	D061		thermal/03_gibbs.tex:83-87	same location
+D062	3.3	eq:free-pressure	thermal/03_gibbs.tex:107-109	D062	3.3	thermal/03_gibbs.tex:107-109	same location
+D063			thermal/03_gibbs.tex:113-116	D063		thermal/03_gibbs.tex:113-116	same location
+D064			thermal/03_gibbs.tex:118-120	D064		thermal/03_gibbs.tex:118-120	same location
+D065	3.4	eq:localclt	thermal/03_gibbs.tex:124-128	D065	3.4	thermal/03_gibbs.tex:124-128	same location
+D066			thermal/03_gibbs.tex:131-134	D066		thermal/03_gibbs.tex:131-134	same location
+D067			thermal/03_gibbs.tex:140-143	D067		thermal/03_gibbs.tex:140-143	same location
+D068	3.5	eq:cluster	thermal/03_gibbs.tex:147-150	D068	3.5	thermal/03_gibbs.tex:147-150	same location
+D069			thermal/03_gibbs.tex:162-165	D069		thermal/03_gibbs.tex:162-165	same location
+D070			thermal/03_gibbs.tex:190-196	D070		thermal/03_gibbs.tex:190-196	same location
+D071			thermal/03_gibbs.tex:200-205	D071		thermal/03_gibbs.tex:200-205	same location
+D072			thermal/03_gibbs.tex:259-263	D072		thermal/03_gibbs.tex:259-263	same location
+D073			thermal/03_gibbs.tex:288-292	D073		thermal/03_gibbs.tex:288-292	same location
+D074			thermal/03_gibbs.tex:313-322	D074		thermal/03_gibbs.tex:313-322	same location
+D075			thermal/03_gibbs.tex:336-347	D075		thermal/03_gibbs.tex:336-347	same location
+D076	3.6	eq:covariance	thermal/03_gibbs.tex:359-362	D076	3.6	thermal/03_gibbs.tex:359-362	same location
+D077	3.7	eq:refresh	thermal/03_gibbs.tex:366-369	D077	3.7	thermal/03_gibbs.tex:366-369	same location
+D078			thermal/03_gibbs.tex:383-390	D078		thermal/03_gibbs.tex:383-390	same location
+D079			thermal/03_gibbs.tex:397-401	D079		thermal/03_gibbs.tex:397-401	same location
+D080	3.8	eq:CS	thermal/03_gibbs.tex:410-414	D080	3.8	thermal/03_gibbs.tex:410-414	same location
+D081	3.9	eq:pD	thermal/04_inversion.tex:6-9	D081	3.9	thermal/04_inversion.tex:6-9	same location
+D082			thermal/04_inversion.tex:34-38	D082		thermal/04_inversion.tex:34-38	same location
+D083	3.10	eq:cond	thermal/04_inversion.tex:40-44	D083	3.10	thermal/04_inversion.tex:40-44	same location
+D084			thermal/04_inversion.tex:59-61	D084		thermal/04_inversion.tex:59-61	same location
+D085	3.11	eq:K	thermal/04_inversion.tex:67-71	D085	3.11	thermal/04_inversion.tex:67-71	same location
+D086			thermal/04_inversion.tex:79-83	D086		thermal/04_inversion.tex:79-83	same location
+D087	3.12	eq:fus-K	thermal/04_inversion.tex:93-95	D087	3.12	thermal/04_inversion.tex:93-95	same location
+D088	3.13	eq:boundK	thermal/04_inversion.tex:105-108	D088	3.13	thermal/04_inversion.tex:105-108	same location
+D089	3.14	eq:adjoint	thermal/04_inversion.tex:124-126	D089	3.14	thermal/04_inversion.tex:124-126	same location
+D090			thermal/04_inversion.tex:133-136	D090		thermal/04_inversion.tex:133-136	same location
+D091			thermal/04_inversion.tex:148-151	D091		thermal/04_inversion.tex:148-151	same location
+D092			thermal/04_inversion.tex:164-168	D092		thermal/04_inversion.tex:164-168	same location
+D093	3.15	eq:isometry	thermal/04_inversion.tex:176-179	D093	3.15	thermal/04_inversion.tex:176-179	same location
+D094			thermal/04_inversion.tex:202-206	D094		thermal/04_inversion.tex:202-206	same location
+D095			thermal/04_inversion.tex:222-224	D095		thermal/04_inversion.tex:222-224	same location
+D096			thermal/04_inversion.tex:227-229	D096		thermal/04_inversion.tex:227-229	same location
+D097			thermal/04_inversion.tex:253-257	D097		thermal/04_inversion.tex:253-257	same location
+D098			thermal/04_inversion.tex:270-272	D098		thermal/04_inversion.tex:270-272	same location
+D099			thermal/04_inversion.tex:275-278	D099		thermal/04_inversion.tex:275-278	same location
+D100			thermal/04_inversion.tex:303-307	D100		thermal/04_inversion.tex:303-307	same location
+D101			thermal/04_inversion.tex:336-338	D101		thermal/04_inversion.tex:336-338	same location
+D102	3.16	eq:cycle	thermal/04_inversion.tex:363-366	D102	3.16	thermal/04_inversion.tex:363-366	same location
+D103	3.17	eq:local	thermal/04_inversion.tex:385-389	D103	3.17	thermal/04_inversion.tex:385-389	same location
+D104	3.18	eq:der	thermal/04_inversion.tex:396-400	D104	3.18	thermal/04_inversion.tex:396-400	same location
+D105	3.19	eq:split	thermal/04_inversion.tex:457-461	D105	3.19	thermal/04_inversion.tex:457-461	same location
+D106	3.20	eq:limitAB	thermal/04_inversion.tex:467-471	D106	3.20	thermal/04_inversion.tex:467-471	same location
+D107			thermal/04_inversion.tex:473-476	D107		thermal/04_inversion.tex:473-476	same location
+D108	3.21	eq:normal	thermal/04_inversion.tex:480-484	D108	3.21	thermal/04_inversion.tex:480-484	same location
+D109			thermal/04_inversion.tex:499-504	D109		thermal/04_inversion.tex:499-504	same location
+D110			thermal/05_column.tex:27-30	D110		thermal/05_column.tex:27-30	same location
+D111	3.22	eq:pair	thermal/05_column.tex:33-36	D111	3.22	thermal/05_column.tex:33-36	same location
+D112	3.23	eq:W	thermal/05_column.tex:49-56	D112	3.23	thermal/05_column.tex:49-56	same location
+D113	3.24	eq:cumulant	thermal/05_column.tex:72-79	D113	3.24	thermal/05_column.tex:72-79	same location
+D114			thermal/05_column.tex:112-115	D114		thermal/05_column.tex:112-115	same location
+D115			thermal/05_column.tex:155-159	D115		thermal/05_column.tex:155-159	same location
+D116			thermal/05_column.tex:193-197	D116		thermal/05_column.tex:193-197	same location
+D117			thermal/05_column.tex:203-205	D117		thermal/05_column.tex:203-205	same location
+D118			thermal/05_column.tex:210-213	D118		thermal/05_column.tex:210-213	same location
+D119	3.25	eq:columnnormal	thermal/05_column.tex:222-231	D119	3.25	thermal/05_column.tex:222-231	same location
+D120	3.26	eq:red	thermal/05_column.tex:233-238	D120	3.26	thermal/05_column.tex:233-238	same location
+D121	3.27	eq:plucker	thermal/05_column.tex:243-246	D121	3.27	thermal/05_column.tex:243-246	same location
+D122	3.28	eq:threeterm	thermal/05_column.tex:247-253	D122	3.28	thermal/05_column.tex:247-253	same location
+D123	3.29	eq:vac	thermal/05_column.tex:255-258	D123	3.29	thermal/05_column.tex:255-258	same location
+D124			thermal/05_column.tex:288-291	D124		thermal/05_column.tex:288-291	same location
+D125			thermal/05_column.tex:295-298	D125		thermal/05_column.tex:295-298	same location
+D126			thermal/05_column.tex:306-312	D126		thermal/05_column.tex:306-312	same location
+D127	3.30	eq:shift	thermal/05_column.tex:358-361	D127	3.30	thermal/05_column.tex:358-361	same location
+D128			thermal/05_column.tex:365-368	D128		thermal/05_column.tex:365-368	same location
+D129	4.1	eq:axisK	thermal/06_hyperbolic.tex:13-17	D129	4.1	thermal/06_hyperbolic.tex:13-17	same location
+D130			thermal/06_hyperbolic.tex:19-22	D130		thermal/06_hyperbolic.tex:19-22	same location
+D131	4.2 4.3	eq:axisNL eq:axislin	thermal/06_hyperbolic.tex:38-45	D131	4.2 4.3	thermal/06_hyperbolic.tex:38-45	same location
+D132	4.4	eq:asym	thermal/06_hyperbolic.tex:49-52	D132	4.4	thermal/06_hyperbolic.tex:49-52	same location
+D133	4.5	eq:bounds	thermal/06_hyperbolic.tex:61-65	D133	4.5	thermal/06_hyperbolic.tex:61-65	same location
+D134			thermal/06_hyperbolic.tex:89-91	D134		thermal/06_hyperbolic.tex:89-91	same location
+D135			thermal/06_hyperbolic.tex:99-101	D135		thermal/06_hyperbolic.tex:99-101	same location
+D136	4.6	eq:refholes	thermal/06_hyperbolic.tex:118-121	D136	4.6	thermal/06_hyperbolic.tex:118-121	same location
+D137			thermal/06_hyperbolic.tex:127-129	D137		thermal/06_hyperbolic.tex:127-129	same location
+D138			thermal/06_hyperbolic.tex:143-146	D138		thermal/06_hyperbolic.tex:143-146	same location
+D139	4.7	eq:massaxis	thermal/06_hyperbolic.tex:153-156	D139	4.7	thermal/06_hyperbolic.tex:153-156	same location
+D140	4.8	eq:energyaxis	thermal/06_hyperbolic.tex:158-164	D140	4.8	thermal/06_hyperbolic.tex:158-164	same location
+D141	4.9	eq:varaxis	thermal/06_hyperbolic.tex:166-169	D141	4.9	thermal/06_hyperbolic.tex:166-169	same location
+D142	4.10	eq:bdent	thermal/06_hyperbolic.tex:196-204	D142	4.10	thermal/06_hyperbolic.tex:196-204	same location
+D143	4.11	eq:residual	thermal/07_thermal.tex:14-17	D143	4.11	thermal/07_thermal.tex:14-17	same location
+D144			thermal/07_thermal.tex:22-26	D144		thermal/07_thermal.tex:22-26	same location
+D145			thermal/07_thermal.tex:30-40	D145		thermal/07_thermal.tex:30-40	same location
+D146	4.12	eq:axissource	thermal/07_thermal.tex:45-53	D146	4.12	thermal/07_thermal.tex:45-53	same location
+D147	4.13	eq:massiver	thermal/07_thermal.tex:58-64	D147	4.13	thermal/07_thermal.tex:58-64	same location
+D148			thermal/07_thermal.tex:84-87	D148		thermal/07_thermal.tex:84-87	same location
+D149			thermal/07_thermal.tex:96-100	D149		thermal/07_thermal.tex:96-100	same location
+D150			thermal/07_thermal.tex:106-109	D150		thermal/07_thermal.tex:106-109	same location
+D151			thermal/07_thermal.tex:113-117	D151		thermal/07_thermal.tex:113-117	same location
+D152			thermal/07_thermal.tex:137-139	D152		thermal/07_thermal.tex:137-139	same location
+D153	4.14	eq:axisX	thermal/07_thermal.tex:141-147	D153	4.14	thermal/07_thermal.tex:141-147	same location
+D154			thermal/07_thermal.tex:165-168	D154		thermal/07_thermal.tex:165-168	same location
+D155			thermal/07_thermal.tex:178-182	D155		thermal/07_thermal.tex:178-182	same location
+D156			thermal/07_thermal.tex:198-200	D156		thermal/07_thermal.tex:198-200	same location
+D157			thermal/07_thermal.tex:215-217	D157		thermal/07_thermal.tex:215-217	same location
+D158	4.15	eq:fus-row	thermal/08_arithmetic.tex:40-46	D158	4.15	thermal/08_arithmetic.tex:40-46	same location
+D159	4.16	eq:fus-width	thermal/08_arithmetic.tex:71-74	D159	4.16	thermal/08_arithmetic.tex:71-74	same location
+D160	4.17	eq:fus-lattice	thermal/08_arithmetic.tex:85-88	D160	4.17	thermal/08_arithmetic.tex:85-88	same location
+D161			thermal/08_arithmetic.tex:106-108	D161		thermal/08_arithmetic.tex:106-108	same location
+D162	4.18 4.19	eq:angles eq:vertices	thermal/08_easyplane.tex:9-14	D162	4.18 4.19	thermal/08_easyplane.tex:9-14	same location
+D163			thermal/08_easyplane.tex:27-30	D163		thermal/08_easyplane.tex:27-30	same location
+D164			thermal/08_easyplane.tex:42-46	D164		thermal/08_easyplane.tex:42-46	same location
+D165	4.20	therm:ka-fourier	thermal/08_easyplane.tex:50-52	D165	4.20	thermal/08_easyplane.tex:50-52	same location
+D166	4.21 4.22	eq:planeK eq:planeNL	thermal/08_easyplane.tex:60-65	D166	4.21 4.22	thermal/08_easyplane.tex:60-65	same location
+D167	4.23	eq:endtheta	thermal/08_easyplane.tex:72-79	D167	4.23	thermal/08_easyplane.tex:72-79	same location
+D168	4.24	eq:plane0	thermal/08_easyplane.tex:84-88	D168	4.24	thermal/08_easyplane.tex:84-88	same location
+D169	4.25	eq:planebounds	thermal/08_easyplane.tex:99-102	D169	4.25	thermal/08_easyplane.tex:99-102	same location
+D170	4.26	eq:gap	thermal/08_easyplane.tex:120-125	D170	4.26	thermal/08_easyplane.tex:120-125	same location
+D171			thermal/08_easyplane.tex:136-140	D171		thermal/08_easyplane.tex:136-140	same location
+D172			thermal/08_easyplane.tex:156-159	D172		thermal/08_easyplane.tex:156-159	same location
+D173			thermal/08_easyplane.tex:169-172	D173		thermal/08_easyplane.tex:169-172	same location
+D174			thermal/08_easyplane.tex:180-183	D174		thermal/08_easyplane.tex:180-183	same location
+D175	4.27	eq:backsub	thermal/08_easyplane.tex:188-190	D175	4.27	thermal/08_easyplane.tex:188-190	same location
+D176	4.28	eq:closure	thermal/08_easyplane.tex:211-214	D176	4.28	thermal/08_easyplane.tex:211-214	same location
+D177			thermal/08_easyplane.tex:242-245	D177		thermal/08_easyplane.tex:242-245	same location
+D178	4.29	eq:planeP	thermal/08_easyplane.tex:253-256	D178	4.29	thermal/08_easyplane.tex:253-256	same location
+D179	4.30	eq:planeX	thermal/08_easyplane.tex:259-267	D179	4.30	thermal/08_easyplane.tex:259-267	same location
+D180			thermal/08_easyplane.tex:277-281	D180		thermal/08_easyplane.tex:277-281	same location
+D181			thermal/08_easyplane.tex:285-289	D181		thermal/08_easyplane.tex:285-289	same location
+D182			thermal/08_easyplane.tex:322-331	D182		thermal/08_easyplane.tex:322-331	same location
+D183			thermal/08_easyplane.tex:335-340	D183		thermal/08_easyplane.tex:335-340	same location
+D184			thermal/08_easyplane.tex:342-349	D184		thermal/08_easyplane.tex:342-349	same location
+D185			thermal/08_easyplane.tex:354-358	D185		thermal/08_easyplane.tex:354-358	same location
+D186	4.31	eq:planesource	thermal/08_easyplane.tex:361-367	D186	4.31	thermal/08_easyplane.tex:361-367	same location
+D187			thermal/08_easyplane.tex:372-374	D187		thermal/08_easyplane.tex:372-374	same location
+D188			thermal/08_easyplane.tex:379-382	D188		thermal/08_easyplane.tex:379-382	same location
+D189			thermal/08_easyplane.tex:412-416	D189		thermal/08_easyplane.tex:412-416	same location
+D190			thermal/08_easyplane.tex:435-438	D190		thermal/08_easyplane.tex:435-438	same location
+D191			thermal/08_easyplane.tex:446-450	D191		thermal/08_easyplane.tex:446-450	same location
+D192			thermal/08_easyplane.tex:476-478	D192		thermal/08_easyplane.tex:476-478	same location
+D193			thermal/08_easyplane.tex:486-490	D193		thermal/08_easyplane.tex:486-490	same location
+D194	4.32	eq:lengthrec	thermal/08_easyplane.tex:521-523	D194	4.32	thermal/08_easyplane.tex:521-523	same location
+D195	4.33	eq:prefix	thermal/08_easyplane.tex:525-528	D195	4.33	thermal/08_easyplane.tex:525-528	same location
+D196	4.34	eq:massplane	thermal/08_easyplane.tex:530-533	D196	4.34	thermal/08_easyplane.tex:530-533	same location
+D197	4.35 4.36	eq:planeenergy eq:planevar	thermal/08_easyplane.tex:536-540	D197	4.35 4.36	thermal/08_easyplane.tex:536-540	same location
+D198	4.37	eq:row	thermal/08_easyplane.tex:546-548	D198	4.37	thermal/08_easyplane.tex:546-548	same location
+D199	4.38	eq:endrow	thermal/08_easyplane.tex:551-554	D199	4.38	thermal/08_easyplane.tex:551-554	same location
+D200	4.39	eq:commonW	thermal/08_easyplane.tex:556-558	D200	4.39	thermal/08_easyplane.tex:556-558	same location
+D201			thermal/08_easyplane.tex:568-571	D201		thermal/08_easyplane.tex:568-571	same location
+D202			thermal/08_easyplane.tex:588-591	D202		thermal/08_easyplane.tex:588-591	same location
+D203			thermal/08_easyplane.tex:598-601	D203		thermal/08_easyplane.tex:598-601	same location
+D204			thermal/08_easyplane.tex:614-617	D204		thermal/08_easyplane.tex:614-617	same location
+D205			thermal/08_easyplane.tex:622-628	D205		thermal/08_easyplane.tex:622-628	same location
+D206	4.40	eq:irrclass	thermal/08_easyplane.tex:648-650	D206	4.40	thermal/08_easyplane.tex:648-650	same location
+D207	4.41	eq:irrmass	thermal/08_easyplane.tex:656-658	D207	4.41	thermal/08_easyplane.tex:656-658	same location
+D208	4.42	eq:switch	thermal/08_easyplane.tex:694-697	D208	4.42	thermal/08_easyplane.tex:694-697	same location
+D209			thermal/08_easyplane.tex:700-702	D209		thermal/08_easyplane.tex:700-702	same location
+D210			thermal/08_easyplane.tex:715-718	D210		thermal/08_easyplane.tex:715-718	same location
+D211			thermal/08_easyplane.tex:745-748	D211		thermal/08_easyplane.tex:745-748	same location
+D212			thermal/08_easyplane.tex:751-755	D212		thermal/08_easyplane.tex:751-755	same location
+D213			thermal/08_easyplane.tex:768-771	D213		thermal/08_easyplane.tex:768-771	same location
+D214	5.1	eq:pot	thermal/09_segments.tex:6-11	D214	5.1	thermal/09_segments.tex:6-11	same location
+D215			thermal/09_segments.tex:23-26	D215		thermal/09_segments.tex:23-26	same location
+D216	5.2	eq:lap	thermal/09_segments.tex:34-37	D216	5.2	thermal/09_segments.tex:34-37	same location
+D217			thermal/09_segments.tex:72-76	D217		thermal/09_segments.tex:72-76	same location
+D218	5.3	eq:diff	thermal/09_segments.tex:82-84	D218	5.3	thermal/09_segments.tex:82-84	same location
+D219			thermal/09_segments.tex:93-96	D219		thermal/09_segments.tex:93-96	same location
+D220			thermal/09_segments.tex:98-102	D220		thermal/09_segments.tex:98-102	same location
+D221	5.4	eq:children	thermal/09_segments.tex:108-115	D221	5.4	thermal/09_segments.tex:108-115	same location
+D222			thermal/09_segments.tex:124-126	D222		thermal/09_segments.tex:124-126	same location
+D223			thermal/09_segments.tex:136-140	D223		thermal/09_segments.tex:136-140	same location
+D224			thermal/09_segments.tex:145-147	D224		thermal/09_segments.tex:145-147	same location
+D225			thermal/09_segments.tex:149-153	D225		thermal/09_segments.tex:149-153	same location
+D226			thermal/09_segments.tex:159-162	D226		thermal/09_segments.tex:159-162	same location
+D227			thermal/09_segments.tex:171-174	D227		thermal/09_segments.tex:171-174	same location
+D228			thermal/09_segments.tex:193-196	D228		thermal/09_segments.tex:193-196	same location
+D229			thermal/10_axisroots.tex:7-9	D229		thermal/10_axisroots.tex:7-9	same location
+D230	5.5	eq:gn	thermal/10_axisroots.tex:17-20	D230	5.5	thermal/10_axisroots.tex:17-20	same location
+D231			thermal/10_axisroots.tex:27-29	D231		thermal/10_axisroots.tex:27-29	same location
+D232	5.6	eq:wrong	thermal/10_axisroots.tex:49-51	D232	5.6	thermal/10_axisroots.tex:49-51	same location
+D233	5.7	eq:wrongX	thermal/10_axisroots.tex:57-61	D233	5.7	thermal/10_axisroots.tex:57-61	same location
+D234	5.8	eq:comparison	thermal/10_axisroots.tex:76-80	D234	5.8	thermal/10_axisroots.tex:76-80	same location
+D235	5.9	eq:lowerwrong	thermal/10_axisroots.tex:83-86	D235	5.9	thermal/10_axisroots.tex:83-86	same location
+D236			thermal/10_axisroots.tex:88-90	D236		thermal/10_axisroots.tex:88-90	same location
+D237	5.10	eq:logquad	thermal/10_axisroots.tex:106-110	D237	5.10	thermal/10_axisroots.tex:106-110	same location
+D238	5.11	eq:logprim	thermal/10_axisroots.tex:117-121	D238	5.11	thermal/10_axisroots.tex:117-121	same location
+D239	5.12	eq:quaddiff	thermal/10_axisroots.tex:129-132	D239	5.12	thermal/10_axisroots.tex:129-132	same location
+D240	5.13	eq:axisjump	thermal/10_axisroots.tex:154-157	D240	5.13	thermal/10_axisroots.tex:154-157	same location
+D241			thermal/10_axisroots.tex:173-179	D241		thermal/10_axisroots.tex:173-179	same location
+D242			thermal/10_axisroots.tex:193-195	D242		thermal/10_axisroots.tex:193-195	same location
+D243			thermal/11_resonance.tex:21-24	D243		thermal/11_resonance.tex:21-24	same location
+D244	5.14	eq:M	thermal/11_resonance.tex:29-39	D244	5.14	thermal/11_resonance.tex:29-39	same location
+D245	5.15	eq:N	thermal/11_resonance.tex:45-55	D245	5.15	thermal/11_resonance.tex:45-55	same location
+D246	5.16	eq:NP	thermal/11_resonance.tex:58-60	D246	5.16	thermal/11_resonance.tex:58-60	same location
+D247			thermal/11_resonance.tex:66-73	D247		thermal/11_resonance.tex:66-73	same location
+D248			thermal/11_resonance.tex:83-88	D248		thermal/11_resonance.tex:83-88	same location
+D249			thermal/11_resonance.tex:92-96	D249		thermal/11_resonance.tex:92-96	same location
+D250			thermal/11_resonance.tex:102-111	D250		thermal/11_resonance.tex:102-111	same location
+D251	5.17	eq:mu	thermal/11_resonance.tex:121-130	D251	5.17	thermal/11_resonance.tex:121-130	same location
+D252	5.18	eq:m1limit	thermal/11_resonance.tex:142-144	D252	5.18	thermal/11_resonance.tex:142-144	same location
+D253	5.19	eq:sand	thermal/11_resonance.tex:147-150	D253	5.19	thermal/11_resonance.tex:147-150	same location
+D254			thermal/11_resonance.tex:152-156	D254		thermal/11_resonance.tex:152-156	same location
+D255	5.20	eq:Nav	thermal/11_resonance.tex:160-162	D255	5.20	thermal/11_resonance.tex:160-162	same location
+D256	5.21	eq:sum	thermal/11_resonance.tex:164-166	D256	5.21	thermal/11_resonance.tex:164-166	same location
+D257	5.22	eq:targetP	thermal/11_resonance.tex:167-169	D257	5.22	thermal/11_resonance.tex:167-169	same location
+D258			thermal/11_resonance.tex:183-187	D258		thermal/11_resonance.tex:183-187	same location
+D259			thermal/11_resonance.tex:200-203	D259		thermal/11_resonance.tex:200-203	same location
+D260			thermal/11_resonance.tex:226-229	D260		thermal/11_resonance.tex:226-229	same location
+D261			thermal/11_resonance.tex:253-257	D261		thermal/11_resonance.tex:253-257	same location
+D262	5.23	eq:Pconv	thermal/11_resonance.tex:270-273	D262	5.23	thermal/11_resonance.tex:270-273	same location
+D263	5.24	eq:periodprod	thermal/11_resonance.tex:284-287	D263	5.24	thermal/11_resonance.tex:284-287	same location
+D264			thermal/11_resonance.tex:299-302	D264		thermal/11_resonance.tex:299-302	same location
+D265			thermal/11_resonance.tex:305-309	D265		thermal/11_resonance.tex:305-309	same location
+D266			thermal/11_resonance.tex:339-343	D266		thermal/11_resonance.tex:339-343	same location
+D267			thermal/12_endpoints.tex:23-27	D267		thermal/12_endpoints.tex:23-27	same location
+D268			thermal/12_endpoints.tex:37-46	D268		thermal/12_endpoints.tex:37-46	same location
+D269			thermal/12_endpoints.tex:50-55	D269		thermal/12_endpoints.tex:50-55	same location
+D270			thermal/12_endpoints.tex:64-68	D270		thermal/12_endpoints.tex:64-68	same location
+D271			thermal/12_endpoints.tex:71-74	D271		thermal/12_endpoints.tex:71-74	same location
+D272			thermal/12_endpoints.tex:82-87	D272		thermal/12_endpoints.tex:82-87	same location
+D273	5.25	eq:oddtaylor	thermal/12_endpoints.tex:90-93	D273	5.25	thermal/12_endpoints.tex:90-93	same location
+D274			thermal/12_endpoints.tex:104-107	D274		thermal/12_endpoints.tex:104-107	same location
+D275			thermal/12_endpoints.tex:113-117	D275		thermal/12_endpoints.tex:113-117	same location
+D276			thermal/12_endpoints.tex:120-123	D276		thermal/12_endpoints.tex:120-123	same location
+D277			thermal/12_endpoints.tex:136-139	D277		thermal/12_endpoints.tex:136-139	same location
+D278			thermal/12_endpoints.tex:146-149	D278		thermal/12_endpoints.tex:146-149	same location
+D279			thermal/12_endpoints.tex:163-166	D279		thermal/12_endpoints.tex:163-166	same location
+D280			thermal/12_endpoints.tex:176-179	D280		thermal/12_endpoints.tex:176-179	same location
+D281			thermal/12_endpoints.tex:200-204	D281		thermal/12_endpoints.tex:200-204	same location
+D282	5.26	eq:odd	thermal/12_endpoints.tex:233-237	D282	5.26	thermal/12_endpoints.tex:233-237	same location
+D283			thermal/12_endpoints.tex:239-242	D283		thermal/12_endpoints.tex:239-242	same location
+D284	5.27	eq:primitive	thermal/12_endpoints.tex:244-247	D284	5.27	thermal/12_endpoints.tex:244-247	same location
+D285	5.28	eq:abs	thermal/12_endpoints.tex:249-253	D285	5.28	thermal/12_endpoints.tex:249-253	same location
+D286			thermal/12_endpoints.tex:271-277	D286		thermal/12_endpoints.tex:271-277	same location
+D287			thermal/12_endpoints.tex:283-286	D287		thermal/12_endpoints.tex:283-286	same location
+D288			thermal/12_endpoints.tex:294-302	D288		thermal/12_endpoints.tex:294-302	same location
+D289			thermal/12_endpoints.tex:309-312	D289		thermal/12_endpoints.tex:309-312	same location
+D290			thermal/12_endpoints.tex:329-334	D290		thermal/12_endpoints.tex:329-334	same location
+D291			thermal/12_endpoints.tex:340-343	D291		thermal/12_endpoints.tex:340-343	same location
+D292			thermal/12_endpoints.tex:345-348	D292		thermal/12_endpoints.tex:345-348	same location
+D293			thermal/12_endpoints.tex:364-370	D293		thermal/12_endpoints.tex:364-370	same location
+D294			thermal/12_endpoints.tex:375-381	D294		thermal/12_endpoints.tex:375-381	same location
+D295			thermal/12_endpoints.tex:399-403	D295		thermal/12_endpoints.tex:399-403	same location
+D296			thermal/13_matching.tex:5-8	D296		thermal/13_matching.tex:5-8	same location
+D297	5.29	eq:edgejump	thermal/13_matching.tex:13-16	D297	5.29	thermal/13_matching.tex:13-16	same location
+D298	5.30	eq:jump	thermal/13_matching.tex:27-34	D298	5.30	thermal/13_matching.tex:27-34	same location
+D299	5.31	eq:terminal	thermal/13_matching.tex:38-44	D299	5.31	thermal/13_matching.tex:38-44	same location
+D300			thermal/13_matching.tex:52-58	D300		thermal/13_matching.tex:52-58	same location
+D301			thermal/13_matching.tex:74-79	D301		thermal/13_matching.tex:74-79	same location
+D302			thermal/13_matching.tex:85-88	D302		thermal/13_matching.tex:85-88	same location
+D303			thermal/13_matching.tex:94-97	D303		thermal/13_matching.tex:94-97	same location
+D304			thermal/13_matching.tex:133-136	D304		thermal/13_matching.tex:133-136	same location
+D305			thermal/13b_precision.tex:16-19	D305		thermal/13b_precision.tex:16-19	same location
+D306			thermal/13b_precision.tex:27-30	D306		thermal/13b_precision.tex:27-30	same location
+D307			thermal/13b_precision.tex:36-42	D307		thermal/13b_precision.tex:36-42	same location
+D308			thermal/13b_precision.tex:48-50	D308		thermal/13b_precision.tex:48-50	same location
+D309	6.1	eq:position	thermal/13b_precision.tex:54-56	D309	6.1	thermal/13b_precision.tex:54-56	same location
+D310	6.2	eq:separate	thermal/13b_precision.tex:75-77	D310	6.2	thermal/13b_precision.tex:77-79	updated location
+D311	6.3	eq:psi	thermal/13b_precision.tex:101-109	D311	6.3	thermal/13b_precision.tex:103-111	updated location
+D312			thermal/13b_precision.tex:114-117	D312		thermal/13b_precision.tex:116-119	updated location
+D313			thermal/13b_precision.tex:135-139	D313		thermal/13b_precision.tex:137-141	updated location
+D314			thermal/13b_precision.tex:147-149	D314		thermal/13b_precision.tex:149-151	updated location
+D315			thermal/13b_precision.tex:180-183	D315		thermal/13b_precision.tex:182-185	updated location
+D316			thermal/13b_precision.tex:210-214	D316		thermal/13b_precision.tex:212-216	updated location
+D317			thermal/13b_precision.tex:224-228	D317		thermal/13b_precision.tex:226-230	updated location
+D318			thermal/13b_precision.tex:232-235	D318		thermal/13b_precision.tex:234-237	updated location
+D319			thermal/13b_precision.tex:253-255	D319		thermal/13b_precision.tex:255-257	updated location
+D320			thermal/13b_precision.tex:259-262	D320		thermal/13b_precision.tex:261-264	updated location
+D321			thermal/13b_precision.tex:281-284	D321		thermal/13b_precision.tex:283-286	updated location
+				D370		thermal/13b_precision.tex:338-340	added
+				D371		thermal/13b_precision.tex:370-373	added
+D322	6.4	eq:divisible	thermal/13b_precision.tex:318-320	D322	6.4	thermal/13b_precision.tex:388-390	updated location
+D323			thermal/13b_precision.tex:350-353	D323		thermal/13b_precision.tex:420-423	updated location
+D324			thermal/13b_precision.tex:371-375	D324		thermal/13b_precision.tex:441-445	updated location
+D325	6.5	eq:alloc	thermal/13b_precision.tex:387-389	D325	6.5	thermal/13b_precision.tex:457-459	updated location
+D326			thermal/13b_precision.tex:392-397	D326		thermal/13b_precision.tex:462-467	updated location
+D327	6.6	eq:winding	thermal/13b_precision.tex:413-415	D327	6.6	thermal/13b_precision.tex:483-485	updated location
+D328			thermal/13b_precision.tex:478-480	D328		thermal/13b_precision.tex:552-554	updated location
+D329	6.7	eq:defsite	thermal/13c_distinct.tex:18-23	D329	6.7	thermal/13c_distinct.tex:18-23	same location
+D330			thermal/13c_distinct.tex:26-30	D330		thermal/13c_distinct.tex:26-30	same location
+D331			thermal/13c_distinct.tex:40-43	D331		thermal/13c_distinct.tex:40-43	same location
+D332			thermal/13c_distinct.tex:49-54	D332		thermal/13c_distinct.tex:49-54	same location
+D333	6.8	eq:defimp	thermal/13c_distinct.tex:62-66	D333	6.8	thermal/13c_distinct.tex:62-66	same location
+D334	6.9	eq:impseries	thermal/13c_distinct.tex:74-78	D334	6.9	thermal/13c_distinct.tex:74-78	same location
+D335			thermal/13c_distinct.tex:84-86	D335		thermal/13c_distinct.tex:84-86	same location
+D336			thermal/13c_distinct.tex:115-118	D336		thermal/13c_distinct.tex:115-118	same location
+D337			thermal/13c_distinct.tex:132-134	D337		thermal/13c_distinct.tex:132-134	same location
+D338	6.10	eq:plimp	thermal/13c_distinct.tex:142-146	D338	6.10	thermal/13c_distinct.tex:142-146	same location
+D339	6.11	eq:Zone	thermal/13c_distinct.tex:148-153	D339	6.11	thermal/13c_distinct.tex:148-153	same location
+D340	6.12	eq:Yimp	thermal/13c_distinct.tex:158-163	D340	6.12	thermal/13c_distinct.tex:158-163	same location
+D341			thermal/13c_distinct.tex:186-189	D341		thermal/13c_distinct.tex:186-189	same location
+D342			thermal/13c_distinct.tex:199-203	D342		thermal/13c_distinct.tex:199-203	same location
+D343			thermal/13c_distinct.tex:212-216	D343		thermal/13c_distinct.tex:212-216	same location
+D344	6.13	eq:stationary	thermal/13c_distinct.tex:219-222	D344	6.13	thermal/13c_distinct.tex:219-222	same location
+D345			thermal/13c_distinct.tex:227-231	D345		thermal/13c_distinct.tex:227-231	same location
+D346			thermal/13c_distinct.tex:238-241	D346		thermal/13c_distinct.tex:238-241	same location
+D347			thermal/13c_distinct.tex:248-250	D347		thermal/13c_distinct.tex:248-250	same location
+D348			thermal/13c_distinct.tex:257-261	D348		thermal/13c_distinct.tex:257-261	same location
+D349			thermal/13c_distinct.tex:304-306	D349		thermal/13c_distinct.tex:304-306	same location
+D350			thermal/13c_distinct.tex:330-332	D350		thermal/13c_distinct.tex:330-332	same location
+D351	7.1	eq:bareE	thermal/14_limits.tex:94-98	D351	7.1	thermal/14_limits.tex:94-98	same location
+D352			thermal/14_limits.tex:102-107	D352		thermal/14_limits.tex:105-110	updated location
+D353	7.2 7.3	eq:rawak eq:rawB	thermal/14o_scattering.tex:16-24	D353	7.2 7.3	thermal/14o_scattering.tex:18-26	updated location
+D354	7.4	eq:rawtheta	thermal/14o_scattering.tex:35-42	D354	7.4	thermal/14o_scattering.tex:37-44	updated location
+D355			thermal/14o_scattering.tex:55-59	D355		thermal/14o_scattering.tex:57-61	updated location
+D356	7.5	eq:scatterinv	thermal/14o_scattering.tex:69-72	D356	7.5	thermal/14o_scattering.tex:71-74	updated location
+D357	7.6	eq:scend	thermal/14o_scattering.tex:114-116	D357	7.6	thermal/14o_scattering.tex:116-118	updated location
+D358	7.7 7.8 7.9	eq:coupledD eq:coupledL eq:coupledP	thermal/14o_scattering.tex:123-128	D358	7.7 7.8 7.9	thermal/14o_scattering.tex:125-130	updated location
+D359	7.10	eq:reduceK	thermal/14o_scattering.tex:150-153	D359	7.10	thermal/14o_scattering.tex:152-155	updated location
+D360	7.11	eq:MH	thermal/14o_scattering.tex:156-158	D360	7.11	thermal/14o_scattering.tex:158-160	updated location
+D361	7.12	eq:scbound	thermal/14o_scattering.tex:181-183	D361	7.12	thermal/14o_scattering.tex:183-185	updated location
+D362			thermal/14o_scattering.tex:194-197	D362		thermal/14o_scattering.tex:196-199	updated location
+D363			appendices/fus_roots.tex:16-18	D363		appendices/fus_roots.tex:16-18	same location
+D364			appendices/fus_roots.tex:22-25	D364		appendices/fus_roots.tex:22-25	same location
+D365			appendices/fus_roots.tex:28-31	D365		appendices/fus_roots.tex:28-31	same location
+D366	8.1	eq:fus-arg	appendices/fus_roots.tex:41-43	D366	8.1	appendices/fus_roots.tex:41-43	same location
+D367	8.2	eq:fus-away	appendices/fus_roots.tex:75-78	D367	8.2	appendices/fus_roots.tex:75-78	same location
+D368			appendices/fus_roots.tex:84-86	D368		appendices/fus_roots.tex:84-86	same location
+D369			appendices/fus_roots.tex:99-102	D369		appendices/fus_roots.tex:99-102	same location
+T1	1	tab:residues-37	thermal/08_arithmetic.tex:18-31	T1	1	thermal/08_arithmetic.tex:18-31	same location
+T2	2	tab:pair-fourier	thermal/08_easyplane.tex:420-433	T2	2	thermal/08_easyplane.tex:420-433	same location
+I01			abstract.tex:7-16	I01		abstract.tex:8-17	updated location
+I02			sections/01_introduction.tex:57-58	I02		sections/01_introduction.tex:57-58	same location
+I03			sections/01_introduction.tex:62-78	I03		sections/01_introduction.tex:62-78	same location
+I04			sections/01_introduction.tex:82-86	I04		sections/01_introduction.tex:82-86	same location
+I05			sections/01_introduction.tex:88-89	I05		sections/01_introduction.tex:88-89	same location
+I06			sections/01_introduction.tex:90-96	I06		sections/01_introduction.tex:90-96	same location
+I07			sections/01_introduction.tex:99-101	I07		sections/01_introduction.tex:99-101	same location
+I08			sections/01_introduction.tex:102-107	I08		sections/01_introduction.tex:102-107	same location
+I09			sections/01_introduction.tex:107-113	I09		sections/01_introduction.tex:107-113	same location
+I10			thermal/01_statement.tex:125-132	I10		thermal/01_statement.tex:125-132	same location
+I11			thermal/01_statement.tex:201-205	I11		thermal/01_statement.tex:201-205	same location
+I12			thermal/02_spectrum.tex:57-58	I12		thermal/02_spectrum.tex:57-58	same location
+I13			thermal/13b_precision.tex:456-460	I13		thermal/13b_precision.tex:526-534	updated location
+I14			thermal/04_inversion.tex:12-14	I14		thermal/04_inversion.tex:12-14	same location
+I15			thermal/05_column.tex:321-333	I15		thermal/05_column.tex:321-333	same location
+I16			thermal/13b_precision.tex:339-341	I16		thermal/13b_precision.tex:409-411	updated location
+I17			thermal/14o_scattering.tex:139-141	I17		thermal/14o_scattering.tex:141-143	updated location
+				I18		thermal/14_limits.tex:143-150	added

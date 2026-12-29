@@ -47,6 +47,17 @@ for r in rows("EntryPoints"):
     require(leaf in text.splitlines()[line-1], a)
     entry[a] = dict(n=n,p=p,l=line,d=" ".join(doc[:-2].split()))
     proof[n].setdefault("a",[]).append(a)
+# Keep the audited Lean files byte-identical, including their historical Paper lines.
+previous = {r["id"]:r for r in rows("History/StatementLocations")}
+steps = {}
+for s in rows("ProofSteps"):
+    file, line, name = s["file"], int(s["line"]), s["source_name"]
+    require(file in sources or file in {v["p"] for v in entry.values()},file)
+    lines = read(file).splitlines()
+    require(1 <= line <= len(lines) and name in lines[line-1], (file,line,name))
+    for ref in s["items"].split():
+        steps.setdefault(ref,[]).append(dict(p=file,l=line,n=name,d=s["role"]))
+references = {n:set() for n in proof}
 records = []
 keys = set()
 for group,typ in [("Statements","result"),("Formulas","display"),("Tables","table"),("Prose","passage")]:
@@ -58,34 +69,54 @@ for group,typ in [("Statements","result"),("Formulas","display"),("Tables","tabl
         require(all(n in proof for n in names) and bool(names)==(key!="D001"), key)
         row=dict(i=key,c=r["chapter"],k=typ,nums=r["numbers"],label=r["labels"],
                  loc=r["paper_location"],page=r["pdf_page"],names=names)
+        for n in names:
+            references[n].add(key)
+        if key in steps:
+            row["steps"]=steps[key]
         if typ=="result":
             text=read(r["entry"])
             desc=text.split("/-!",1)[1].split("Paper:",1)[0].strip().splitlines()
             require(key+"." in desc[0] and desc[0].endswith(". "+r["title"]), key)
-            require("Paper: "+r["paper_location"]+" ("+r["labels"].split()[0]+")." in text, key)
+            require(previous[key]["labels"]==r["labels"], key)
+            require("Paper: "+previous[key]["paper_location"]+" ("+r["labels"].split()[0]+")." in text, key)
             require(bool(row["page"]), key)
             row.update(title=desc[0].lstrip("# "),note=" ".join(" ".join(desc[1:]).split()),
                        public=r["declarations"].split())
             require(all(entry[a]["n"] in names for a in row["public"]), key)
         elif key=="D001":
             row["note"]="The introduction quotes the historical conjecture. This display is not asserted as a Lean theorem."
-        elif key in ("D121","D122"):
-            row["note"]="This identity is a field of ColFusion. See Proposition 3.10 for the realisation of that structure."
+        elif key in ("D121","D122","D123"):
+            row["note"]="The identity is a field of ColFusion. The links below distinguish the statement from the proofs for temperature pairs and for an additional test pair."
         elif r["role"]!="supporting declarations":
             row["note"]=r["role"]
         records.append(row)
+require(steps.keys() <= keys, "unknown source reference")
+require(set(previous)=={r["i"] for r in records if r["k"]=="result"}, "statement history")
+for r in rows("Declarations"):
+    require(references[r["name"]]==set(r["references"].split()), r["name"])
 require(set(proof)=={n for r in records for n in r["names"]},"unused source")
 require(set(entry)=={a for r in records for a in r.get("public",[])},"unused entry")
-require(len(records)==441 and len(entry)==227 and len(proof)==2596,"index counts changed")
-for kind, number in [("result",53),("display",369),("table",2),("passage",17)]:
+require(len(records)==444 and len(entry)==227 and len(proof)==2596,"index counts changed")
+for kind, number in [("result",53),("display",371),("table",2),("passage",18)]:
     require(sum(r["k"]==kind for r in records)==number,kind)
 equations=[(label,num) for r in records if r["k"]=="display"
            for label,num in zip(r["label"].split(),r["nums"].split(),strict=True)]
 require(len(set(k for k,_ in equations))==149, "equation labels")
 require([n for _,n in equations]==[f"{c}.{i}" for c,total in enumerate(
     [6,13,30,42,31,13,12,2],1) for i in range(1,total+1)], "equation sequence")
-require({r["current_id"] for r in rows("Revision") if r["current_id"]}==
-        {r["i"] for r in records if r["k"] in ("display","table")}|{"I15"}, "revision map")
+changes=rows("Revision")
+require(len(changes)==len(keys)-len(previous), "revision count")
+require({r["current_id"]:r["current_location"] for r in changes}==
+        {r["i"]:r["loc"] for r in records if r["k"]!="result"}, "revision map")
+for r in records:
+    name = "AppendixA" if r["c"]=="A" else "Chapter"+r["c"].zfill(2)
+    chapter = read(index / (name+".md"))
+    if r["k"]=="result":
+        require("Page "+r["page"]+" · "+chr(96)+r["loc"]+chr(96) in chapter, r["i"])
+    else:
+        hit = [s for s in chapter.splitlines() if s.startswith("| ["+r["i"]+"]")]
+        require(len(hit)==1 and hit[0].split(" | ")[4]==r["loc"]
+                and hit[0].split(" | ")[2]==(r["page"] or "—"), r["i"])
 for p in list(index.glob("*.md"))+list((root/"Guide").glob("*.md")):
     for url in re.findall(r"\]\(([^)]+)\)",p.read_text(encoding="utf8")):
         loc,_,frag=url.partition("#")

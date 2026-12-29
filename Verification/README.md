@@ -1,8 +1,14 @@
 # Verification record
 
-This snapshot uses Lean 4.36.0 (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`) and the exact revisions in [lake-manifest.json](../lake-manifest.json). The [manuscript record](../Index/Manuscript.json) gives the paper revision and its TeX hashes. The proof baseline was selected at local commit `cbf0082a90a815bc93361629d0ae1d5915058763`.
+This snapshot uses Lean 4.36.0 (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`) and the exact revisions in [lake-manifest.json](../lake-manifest.json). The [current index](../Index/Manuscript.json) covers the 70-page edition. The independent run used the same Lean sources with the [previous manuscript record](../Index/History/Manuscript.json). Reproduction requires only this repository and its pinned dependencies. The proof baseline was selected at local commit `cbf0082a90a815bc93361629d0ae1d5915058763`.
 
-## Scope of the checks
+## Full independent run
+
+[Results and instructions](Independent.md) · [Full evidence archive](Independent.zip) · [Comparison of declarations](Comparison.txt)
+
+All 4,833 project modules were compiled from an empty output directory and passed kernel replay and the transitive axiom audit. The full run covered the same mathematical sources and reader-facing statements as the earlier check. The earlier tables are retained below for comparison.
+
+## Earlier incremental checks
 
 | Check | Result | Evidence |
 |---|---|---|
@@ -59,7 +65,7 @@ python -I -B -X utf8 tools/check_paper.py PATH_TO_LOCAL_MANUSCRIPT_REPOSITORY
 
 The preparation script reconstructs the private import paths under `.lake/implementation`. The project sources in `Proofs/` are organised for reading. Use [XXZString.lean](../XXZString.lean) as the aggregate import in Lean.
 
-For a future independent build, provide the pinned packages, prepare the sources as above and run the following commands. A first build requires substantial resources. On a machine with limited memory, set `LEAN_NUM_THREADS=1` and `MIMALLOC_ARENA_EAGER_COMMIT=0` before running Lake.
+For a standard Lake build and the smaller incremental replay, provide the pinned packages, prepare the sources as above and run the following commands. A first build requires substantial resources. On a machine with limited memory, set `LEAN_NUM_THREADS=1` and `MIMALLOC_ARENA_EAGER_COMMIT=0` before running Lake.
 
 ```text
 lake build XXZString
@@ -67,4 +73,4 @@ lake env lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false tools/CheckNa
 lake env lean -j1 --run tools/Replay.lean .lake/guide/imports.txt .lake/guide/modules.txt .lake/guide/prior.txt
 ```
 
-These commands describe a future build. The present verification used the inherited implementation cache and incremental Lean invocations. No clean build of the whole package was performed for this edition. The replay command checks the incremental set over its imports. Reproducing the source hashes does not require reproducing platform-specific binary hashes.
+This replay command checks only the incremental set over its imports. Follow the [independent build instructions](Independent.md#reproducing-this-run) for full project replay. Reproducing the source hashes does not require reproducing platform-specific binary hashes.

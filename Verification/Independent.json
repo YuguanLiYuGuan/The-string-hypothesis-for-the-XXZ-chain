@@ -1,0 +1,38 @@
+{
+  "artifacts": "6ad3116ccdb747fb539108bdd251df72b9fbab7633c426fdb3e5b8091b7562f9",
+  "attempts": 4833,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled": "2026-12-29T08:52:40+1100",
+  "end": "ExternalEnd.1798495176541891600.tsv",
+  "external": "39c704e269715be2adf6cdc7fa0239a1602dbdbca76415aa886e0c9997e8b2dd",
+  "failed_attempts": 0,
+  "finished": "2026-12-29T09:00:51+1100",
+  "helpers": 116,
+  "identical_earlier_olean": 4506,
+  "incrementalModules": 79,
+  "incrementalRecords": 271,
+  "logs": {
+    "Axioms": "8dbf93234eace1cf1c2b3d4d453e1ae7f3789ed6bd89529f74d3ac111e93ba4d",
+    "Names": "417a44f28531fff208ed43fff91902719b50110fc6c4f15e294b707ecac29191",
+    "Replay": "1f6ce91eeac80eece03bf80c54782145abcdc87593026e8d94496d9d227438c3"
+  },
+  "min_commit_free_mib_sampled": 29438,
+  "min_ram_available_mib_sampled": 31749,
+  "modules": 4833,
+  "peak_lean_private_mib_sampled": 40210,
+  "peak_process_ws_mib_sampled": 3718,
+  "peak_workers_sampled": 6,
+  "records": 92543,
+  "referenceChecks": 3094,
+  "resource_retries": 0,
+  "shared": 349,
+  "started": "2026-12-29T04:09:54+1100",
+  "theorems": 73145,
+  "unique": 92194,
+  "warning_files": 372,
+  "warnings": 1033
+}

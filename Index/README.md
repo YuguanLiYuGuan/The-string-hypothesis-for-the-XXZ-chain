@@ -1,6 +1,6 @@
 # Results in paper order
 
-The links go to the public Lean statements and their proof sources. Page numbers are for the 69-page English text at revision `5be1c75`. A display number in parentheses is the printed equation number. D, I and T identifiers belong to this revision only.
+The links go to the public Lean statements and their proof sources. Page numbers are for the 70-page English text at revision `513ffaa`. A display number in parentheses is the printed equation number. The display, passage and table identifiers are stable across the 69- and 70-page editions. The new items D370, D371 and I18 appear in paper order.
 
 | Section | Results | Displays | Printed equations | Tables | Passages | Public names |
 |---|---:|---:|---:|---:|---:|---:|
@@ -9,14 +9,22 @@ The links go to the public Lean statements and their proof sources. Page numbers
 | [3](Chapter03.md) | 11 | 73 | 30 | 0 | 2 | 48 |
 | [4](Chapter04.md) | 11 | 85 | 42 | 2 | 0 | 39 |
 | [5](Chapter05.md) | 11 | 91 | 31 | 0 | 0 | 33 |
-| [6](Chapter06.md) | 6 | 46 | 13 | 0 | 2 | 31 |
-| [7](Chapter07.md) | 3 | 12 | 12 | 0 | 1 | 20 |
+| [6](Chapter06.md) | 6 | 48 | 13 | 0 | 2 | 31 |
+| [7](Chapter07.md) | 3 | 12 | 12 | 0 | 2 | 20 |
 | [A](AppendixA.md) | 2 | 7 | 2 | 0 | 0 | 9 |
-| **Total** | 53 | 369 | 149 | 2 | 17 | 227 |
+| **Total** | 53 | 371 | 149 | 2 | 18 | 227 |
 
 The 53 items include Definition 1.1. D001 records the historical conjecture. The two-dimensional vector argument is now in the prose at [I15](Find.html#I15). A single display can contain several numbered equations. Appendix A prints (8.1) and (8.2). The linked declarations include auxiliary results with hypotheses. Read them with the applications in the same chapter.
 
-[Search](Find.html) · [Statements](Statements.tsv) · [Displays](Formulas.tsv) · [Tables](Tables.tsv) · [Prose](Prose.tsv) · [Old to new displays](Revision.tsv) · [Public names](EntryPoints.tsv) · [Types and source lines](Declarations.tsv) · [Module hashes](ProofSources.tsv)
+[Search](Find.html) · [Statements](Statements.tsv) · [Displays](Formulas.tsv) · [Tables](Tables.tsv) · [Prose](Prose.tsv) · [Changes since the 69-page edition](Revision.tsv) · [Earlier display numbers](History/Revision.tsv) · [Selected proof steps](ProofSteps.tsv) · [Public names](EntryPoints.tsv) · [Types and source lines](Declarations.tsv) · [Module hashes](ProofSources.tsv)
+
+## Reading the index
+
+The [current record](Manuscript.json) identifies the English PDF and TeX files. The `Paper:` comments inside Lean retain the [source locations](History/StatementLocations.tsv) of the [69-page edition](History/Manuscript.json) used for the independent build. Use the pages and lines in these tables for the 70-page edition. The Lean sources are identical in both cases.
+
+* [Proposition 3.10](Chapter03.md) distinguishes the identities in `ColFusion` from their proofs for the two column configurations.
+* [Theorem 6.3(3)](Chapter06.md) includes the two new displays on endpoint estimates. [Proposition 7.1(2)](Chapter07.md) explains the sign for negative anisotropy.
+* On GitHub, use the chapter tables below. To search by label, number or Lean name, open [Find.html](Find.html) locally after downloading the repository.
 
 ## [Chapter 1](Chapter01.md)
 

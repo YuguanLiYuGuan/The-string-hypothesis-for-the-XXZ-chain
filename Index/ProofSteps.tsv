@@ -1,0 +1,32 @@
+items	role	source_name	file	line
+D121	Statement	fused_column_t_system	XXZString/Chapter03/Proposition10FusedColumnTransferMatrices.lean	60
+D122	Statement	fused_column_three_term_recurrence	XXZString/Chapter03/Proposition10FusedColumnTransferMatrices.lean	72
+D121	Identity on a common eigenline	line_plucker	Proofs/Chapter03/Bridge/FusedColumnTSystem.lean	88
+D122	Identity on a common eigenline	forward	Proofs/Chapter03/Strings/ImpReflect.lean	56
+D123	Vacuum factor	q_vacuum	Proofs/Chapter03/Strings/ImpCommon.lean	166
+D123	Vacuum factor with a test pair	line_vacuum	Proofs/Chapter03/Bridge/ExtraAxisFusion.lean	194
+D121 D122 D123	Temperature pairs	fusion_thermal	Proofs/Chapter03/Bridge/FusedColumnTSystem.lean	124
+D121 D122 D123	Additional test pair	fusion_extra	Proofs/Chapter03/Bridge/FusedColumnTSystem.lean	301
+3.10	Eigenline for the linear weight	lead_isotropic	Proofs/Chapter03/Bridge/StepsColLine.lean	144
+3.10	Eigenline for the sine weight	lead_easyAxis	Proofs/Chapter03/Bridge/StepsColLine.lean	153
+D370	Cross multiplication	crossPhase	Proofs/Chapter06/PotentialAndMeasures/Cross.lean	25
+D370	Analyticity	cross_analytic	Proofs/Chapter06/PotentialAndMeasures/Cross.lean	44
+D370	Upper bound	cross_upper	Proofs/Chapter06/PotentialAndMeasures/Cross.lean	49
+D370	Available positions yield zeros	cross_zero	Proofs/Chapter06/PotentialAndMeasures/Cross.lean	67
+D370 D371	Lower bound at the centre	cross_peak	Proofs/Chapter06/PotentialAndMeasures/Cross.lean	117
+D371	Jensen’s formula	jensen_position_count	Proofs/Chapter06/PotentialAndMeasures/Jensen.lean	62
+D371	Endpoint count	endpoint_count	Proofs/Chapter06/PotentialAndMeasures/Jensen.lean	94
+D371	Including the origin	EndEstimate.small	Proofs/Chapter06/PotentialAndMeasures/CountsAtTheEndpoint.lean	42
+6.3 D371	Definition of tightness	EndpointTight	Proofs/Chapter06/PotentialAndMeasures/TailLocal.lean	22
+6.3 D371	Tightness for the chain	tight_isotropic	Proofs/Chapter06/Endpoints/Tight.lean	20
+6.3 D371	Tightness for the chain	tight_easyAxis	Proofs/Chapter06/Endpoints/Tight.lean	39
+6.3 D371	Tightness for the chain	tight_irrational	Proofs/Chapter06/Endpoints/Tight.lean	62
+6.3 D371	Tightness for the chain	tight_rational	Proofs/Chapter06/Endpoints/Tight.lean	83
+6.3 D371	Tightness for the chain	tight_irrational_large	Proofs/Chapter06/Endpoints/Tight.lean	108
+6.3 D371	Tightness for the chain	tight_rational_large	Proofs/Chapter06/Endpoints/Tight.lean	127
+7.1 D351 I18	Change of sign of the Hamiltonian	boldH_turned	Proofs/Chapter02/Bridge/Lines.lean	382
+D351 I18	Reflection of the bare energy	bare_mirror	Proofs/Library/Bridge/StepsEnergyBase.lean	104
+D351 I18	Invariance of the cutoff	cut_mirror	Proofs/Library/Bridge/StepsEnergyBase.lean	115
+I18	Energy limit	energy_isotropic	Proofs/Chapter07/Bridge/IsotropicBareEnergyLimit.lean	49
+I18	Energy limit	energy_easyAxis	Proofs/Chapter07/Bridge/IsotropicBareEnergyLimit.lean	87
+I18	Energy limit	energy_easyPlane_large	Proofs/Chapter07/Bridge/IsotropicBareEnergyLimit.lean	161

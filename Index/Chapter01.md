@@ -36,7 +36,7 @@ Page 4 · `thermal/01_statement.tex:134-190`
 
 ### [Corollary 1.3. Exponential accuracy at fixed discarded fraction](../XXZString/Chapter01/Corollary03ExponentialAccuracy.lean)
 
-Page 4 · `thermal/01_statement.tex:195-200`
+Page 5 · `thermal/01_statement.tex:195-200`
 
 - [`exponential_accuracy_isotropic`](../XXZString/Chapter01/Corollary03ExponentialAccuracy.lean#L20) · [proof source](../Proofs/Chapter01/Supplement/ExponentialAccuracyIsotropic.lean#L25)
 - [`exponential_accuracy_easy_axis`](../XXZString/Chapter01/Corollary03ExponentialAccuracy.lean#L24) · [proof source](../Proofs/Chapter01/Supplement/ExponentialAccuracyIsotropic.lean#L48)
@@ -71,7 +71,7 @@ The first link opens the index of supporting declarations. A proof link may lead
 
 | ID | Printed number | Page | Label or description | Manuscript source | Proof location |
 |---|---|---|---|---|---|
-| [I01](Find.html#I01) | — | 1 | Subexponential accuracy and exponential accuracy with a fixed discarded fraction | abstract.tex:7-16 | [`uniform_both`](../Proofs/Chapter01/Supplement/UniformBoundsForBothSigns.lean#L16) |
+| [I01](Find.html#I01) | — | 1 | Subexponential accuracy and exponential accuracy with a fixed discarded fraction | abstract.tex:8-17 | [`uniform_both`](../Proofs/Chapter01/Supplement/UniformBoundsForBothSigns.lean#L16) |
 | [I02](Find.html#I02) | — | 2 | The probability of the two-down-spin sector tends to zero under uniform sampling | sections/01_introduction.tex:57-58 | [`uniform_two_down`](../Proofs/Chapter01/Supplement/SamplingUniform.lean#L22) |
 | [I03](Find.html#I03) | — | 2 | Joint eigenbases, prescribed Baxter polynomials and accuracy exp(−√L) for open ends | sections/01_introduction.tex:62-78 | [`almost_all_isotropic`](../Proofs/Chapter01/Bridge/SixChainAll.lean#L70) |
 | [I04](Find.html#I04) | — | 2 | Uniform sampling with at least L/3 minority spins and the fraction of covered roots | sections/01_introduction.tex:82-86 | [`uniform_fraction`](../Proofs/Chapter01/Supplement/SamplingUniform.lean#L65) |

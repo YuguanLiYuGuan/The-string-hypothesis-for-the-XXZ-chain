@@ -1,0 +1,54 @@
+id	labels	paper_location	pdf_page
+1.1	def:rows intro:angles	thermal/01_statement.tex:104-123	4
+1.2	thm:main eq:target eq:therm	thermal/01_statement.tex:134-190	4
+1.3	cor:fraction	thermal/01_statement.tex:195-200	4
+2.1	lem:Q eq:TQ	thermal/02_spectrum.tex:79-96	7
+2.2	lem:determinant eq:edge eq:finite	thermal/02_spectrum.tex:284-329	9
+2.3	p:selection	thermal/02_spectrum.tex:373-388	10
+2.4	lem:negative eq:negtau	thermal/02_spectrum.tex:469-487	11
+2.5	lem:auxiliary eq:fus-invL eq:fus-split eq:fus-RLL	thermal/02_spectrum.tex:551-600	12
+2.6	p:fusion eq:fuse	thermal/02_spectrum.tex:655-682	13
+3.1	lem:cut eq:cut eq:comm-tail	thermal/03_gibbs.tex:36-65	14
+3.2	prop:pressure eq:free-pressure eq:localclt eq:cluster	thermal/03_gibbs.tex:102-154	15
+3.3	prop:cluster eq:covariance eq:refresh	thermal/03_gibbs.tex:354-371	17
+3.4	cor:CS eq:CS	thermal/03_gibbs.tex:405-415	18
+3.5	lem:product eq:boundK	thermal/04_inversion.tex:102-111	19
+3.6	prop:p	thermal/04_inversion.tex:267-279	21
+3.7	lem:insertion eq:local eq:der	thermal/04_inversion.tex:382-402	22
+3.8	prop:separation eq:split eq:limitAB eq:normal	thermal/04_inversion.tex:450-488	22
+3.9	prop:column eq:pair eq:W eq:cumulant	thermal/05_column.tex:24-81	23
+3.10	prop:columnfusion eq:columnnormal eq:red eq:plucker eq:threeterm eq:vac	thermal/05_column.tex:191-266	25
+3.11	lem:strip eq:shift	thermal/05_column.tex:355-372	27
+4.1	lem:halfline eq:bounds	thermal/06_hyperbolic.tex:56-66	27
+4.2	lem:lower	thermal/06_hyperbolic.tex:109-113	28
+4.3	prop:varaxis eq:massaxis eq:energyaxis eq:varaxis	thermal/06_hyperbolic.tex:151-173	28
+4.4	lem:collog eq:residual eq:axissource eq:massiver	thermal/07_thermal.tex:9-65	29
+4.5	prop:axisid eq:axisX	thermal/07_thermal.tex:135-150	31
+4.6	lem:fus-arithmetic eq:fus-width	thermal/08_arithmetic.tex:58-76	32
+4.7	lem:plane eq:planebounds	thermal/08_easyplane.tex:94-106	34
+4.8	lem:closure eq:closure	thermal/08_easyplane.tex:206-215	35
+4.9	prop:planeP eq:planeP eq:planeX	thermal/08_easyplane.tex:250-270	35
+4.10	prop:planemass eq:lengthrec eq:prefix eq:massplane eq:planeenergy eq:planevar eq:row eq:endrow eq:commonW	thermal/08_easyplane.tex:518-559	37
+4.11	prop:irrational eq:irrclass eq:irrmass	thermal/08_easyplane.tex:644-664	39
+5.1	lem:xi	thermal/09_segments.tex:117-121	41
+5.2	prop:segments	thermal/09_segments.tex:185-189	42
+5.3	lem:propagate	thermal/10_axisroots.tex:25-31	43
+5.4	lem:logquad eq:logquad	thermal/10_axisroots.tex:102-111	43
+5.5	prop:axisroots eq:axisjump	thermal/10_axisroots.tex:149-160	44
+5.6	lem:identity eq:N eq:NP	thermal/11_resonance.tex:43-62	45
+5.7	prop:m1 eq:m1limit eq:sand eq:Nav eq:sum eq:targetP	thermal/11_resonance.tex:138-170	46
+5.8	cor:Qlimit eq:Pconv	thermal/11_resonance.tex:265-276	47
+5.9	lem:extra eq:oddtaylor	thermal/12_endpoints.tex:57-95	48
+5.10	prop:odd eq:odd eq:primitive eq:abs	thermal/12_endpoints.tex:229-255	50
+5.11	prop:matching eq:jump eq:terminal	thermal/13_matching.tex:22-48	52
+6.1	lem:phase eq:separate	thermal/13b_precision.tex:62-79	54
+6.2	lem:dominance	thermal/13b_precision.tex:144-155	55
+6.3	thm:strong	thermal/13b_precision.tex:293-310	56
+6.4	lem:imp eq:impseries	thermal/13c_distinct.tex:68-79	59
+6.5	lem:different	thermal/13c_distinct.tex:177-181	60
+6.6	thm:fixed	thermal/13c_distinct.tex:281-289	61
+7.1	prop:typical eq:bareE	thermal/14_limits.tex:81-111	63
+7.2	lem:scatterinv eq:scatterinv	thermal/14o_scattering.tex:67-73	64
+7.3	thm:coupled eq:coupledD eq:coupledL eq:coupledP	thermal/14o_scattering.tex:119-137	64
+A.1	lem:local-count	appendices/fus_roots.tex:10-35	66
+A.2	lem:phase-zeros eq:fus-away	appendices/fus_roots.tex:58-80	66

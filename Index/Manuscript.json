@@ -1,16 +1,16 @@
 {
   "files": {
-    "abstract.tex": "8920de57d9cd5af44c67e22bcd62f087d6bba2c0cd218547b9a0db97c497ca56",
+    "abstract.tex": "ccb98d0eb032a6df827b2dd13dc65210faaeb4824c33068553569aec2c4dff0f",
     "appendices/fus_roots.tex": "8b15e4a0e80138a2630b3249331fc637ed605ccac15efba23fc03e7a0478e4b6",
-    "main.tex": "de31e6b0289a194e7358d4ccb388ed5057232a05f382f605cc5ca779915a7088",
-    "preamble.tex": "08bd1334c654b686203d6df12cc58fdfc78905fc1f3ffa956379eb119a218ae9",
+    "main.tex": "669444386b1500bb9d040d9834afdcb13c77c9d91f74449fe306304e64920c5e",
+    "preamble.tex": "caa4c0c1159b9482f8fd9604a81b5890ba3622813f19ed85cc38826afe8bf161",
     "sections/01_introduction.tex": "f86cedea89760a1389788ddf1ede41eb8ed5ba57d1cb19ccaba6b3ae04e87baa",
-    "thermal/01_statement.tex": "37746f083a87699d7fd49bce9b3707f93e7fb26e9a03d622b8a81c365cc5ca5d",
+    "thermal/01_statement.tex": "af71895bf3d7367eda12e2b99918b1886ab097be23e625b42ab7fadccb93da6e",
     "thermal/02_spectrum.tex": "648c7b6ba5b543137b9bd7297ae81a86d47b0965adf768cf47a1b9db8068eb05",
     "thermal/03_gibbs.tex": "66afbc187cb77ed348aa68cb485d8a27a014c05903df562a4e993ae6cab25e37",
     "thermal/04_inversion.tex": "e6e620c4570e4129247db6467883090c842a2c709b205af327aecdaff65bafe5",
     "thermal/05_column.tex": "1f03f059e10ce81dc3ac094d1ce6ae8062e5857b01c35da61f2bac3179c1ecc9",
-    "thermal/06_hyperbolic.tex": "f887d9640991a5750e81c03041708da861d8fa9932970ad61a718a026cb82bca",
+    "thermal/06_hyperbolic.tex": "1103b7fa23e50b15527d431c5c633f6a1cfe695a8fe7c667e09cdd33c3ace9a4",
     "thermal/07_thermal.tex": "8069fc739b99b684eb45363345d872c156c47b7d22d7f6212e5292860d9ccebb",
     "thermal/08_arithmetic.tex": "c5b024e40071a94e6d81ee14b91c453f71b81d42ab7555aa5ca479ed0359f5b0",
     "thermal/08_easyplane.tex": "329ff9dfcbe69c16c2a813ae17efaa0adc6a0ff0078f1459b9fc153479b3714c",
@@ -19,13 +19,14 @@
     "thermal/11_resonance.tex": "eaba75e781f884afc1e02df258f56c60eac3a683dac41b06ccf9ea6f3444cfa4",
     "thermal/12_endpoints.tex": "5d2543bb3c0d2c2fbc3f7eca99183814700b854c4661a3a9febb7a4cea00f6cd",
     "thermal/13_matching.tex": "54879d3dca387e33fa1537c006fa02cb65a79b568469482efaf4de7066169cba",
-    "thermal/13b_precision.tex": "2064abba1cdac0e48f47f8db8493c93b835bc5b1811ae2f0462759449ef9cf26",
+    "thermal/13b_precision.tex": "bef9ec762cdabcf9a3d170ef70261ccc9809603030e423f8501a28fb3d37847f",
     "thermal/13c_distinct.tex": "a565dd63f01030c8aa5e7897f835438e67944cf8317047e0723630b1e5485237",
-    "thermal/14_limits.tex": "30a3cbe3152645981057aedda2641bfef763db4e3cfac0d1753eab5c7755abb2",
-    "thermal/14o_scattering.tex": "3b3fc0ab4be6d9f4fe1be53b41883d018606625229345d7046ef64424f251b37",
+    "thermal/14_limits.tex": "a13b9c581b579f0a1698a3490332e63f3a9d2631a4f9038aa44f99ffd3871876",
+    "thermal/14o_scattering.tex": "ff3adacfb803b366d0d1e71113a06da0839f003c145785bf959fe6366674acd0",
     "thermal/notation.tex": "e43311692770fb33c0a35955fadbb8d25b58d1f36a289a282654775bbdbb0830"
   },
-  "pdf_sha256": "1df163be20ba005d83946b25c846a9d99383d36cd41f62f5c80b00731cbb8ddd",
+  "pdf_sha256": "510c7c401a4d604187e36dc16fe71cda308fd8d749bc3fe95081ba85e172c434",
   "prefix": "output/pdf/XXZ_I_String_Hypothesis/source/",
-  "rev": "5be1c7563a02e35d191ac677d1eea6905436cbe9"
+  "previous_manuscript": "History/Manuscript.json",
+  "rev": "513ffaa7e19c4e3b161837ddb71b9e3806781c08"
 }

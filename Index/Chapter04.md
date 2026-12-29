@@ -6,7 +6,7 @@
 
 ### [Lemma 4.1. Equilibrium equations on the half-line of string lengths](../XXZString/Chapter04/Lemma01HalfLineEquilibrium.lean)
 
-Page 27 · `thermal/06_hyperbolic.tex:56-66`
+Page 28 · `thermal/06_hyperbolic.tex:56-66`
 
 - [`isotropic_equilibrium`](../XXZString/Chapter04/Lemma01HalfLineEquilibrium.lean#L22) · [proof source](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L196)
 - [`easy_axis_equilibrium`](../XXZString/Chapter04/Lemma01HalfLineEquilibrium.lean#L26) · [proof source](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230)
@@ -22,7 +22,7 @@ Page 28 · `thermal/06_hyperbolic.tex:109-113`
 
 ### [Proposition 4.3. The Yang–Yang variational principle for Δ ≥ 1](../XXZString/Chapter04/Proposition03YangYangPrinciple.lean)
 
-Page 28 · `thermal/06_hyperbolic.tex:151-173`
+Page 29 · `thermal/06_hyperbolic.tex:151-173`
 
 - [`isotropic_particle_mass`](../XXZString/Chapter04/Proposition03YangYangPrinciple.lean#L21) · [proof source](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicParticleMass.lean#L280)
 - [`easy_axis_particle_mass`](../XXZString/Chapter04/Proposition03YangYangPrinciple.lean#L26) · [proof source](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicParticleMass.lean#L290)
@@ -31,7 +31,7 @@ Page 28 · `thermal/06_hyperbolic.tex:151-173`
 
 ### [Lemma 4.4. Logarithms of the reduced column eigenvalues](../XXZString/Chapter04/Lemma04ColumnLogarithms.lean)
 
-Page 29 · `thermal/07_thermal.tex:9-65`
+Page 30 · `thermal/07_thermal.tex:9-65`
 
 - [`isotropic_column_logarithm`](../XXZString/Chapter04/Lemma04ColumnLogarithms.lean#L21) · [proof source](../Proofs/Chapter04/Supplement/IsotropicColumnLogarithm.lean#L59)
 - [`easy_axis_column_logarithm`](../XXZString/Chapter04/Lemma04ColumnLogarithms.lean#L25) · [proof source](../Proofs/Chapter04/Supplement/IsotropicColumnLogarithm.lean#L64)
@@ -82,7 +82,7 @@ Page 35 · `thermal/08_easyplane.tex:250-270`
 
 ### [Proposition 4.10. Particle number, energy and entropy at rational angles](../XXZString/Chapter04/Proposition10PlaneVariationalPrinciple.lean)
 
-Page 37 · `thermal/08_easyplane.tex:518-559`
+Page 38 · `thermal/08_easyplane.tex:518-559`
 
 - [`particle_mass_and_energy`](../XXZString/Chapter04/Proposition10PlaneVariationalPrinciple.lean#L25) · [proof source](../Proofs/Chapter04/ThermodynamicBetheAnsatz/ParticleMassAndEnergy.lean#L50)
 - [`easy_plane_variational_principle`](../XXZString/Chapter04/Proposition10PlaneVariationalPrinciple.lean#L30) · [proof source](../Proofs/Chapter04/ThermodynamicBetheAnsatz/ParticleMassAndEnergy.lean#L97)
@@ -106,19 +106,19 @@ The first link opens the index of supporting declarations. A proof link may lead
 |---|---|---|---|---|---|
 | [D129](Find.html#D129) | (4.1) | 27 | eq:axisK | thermal/06_hyperbolic.tex:13-17 | [`aCir`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L49) |
 | [D130](Find.html#D130) | — | — | — | thermal/06_hyperbolic.tex:19-22 | [`aCir`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L49) |
-| [D131](Find.html#D131) | (4.2), (4.3) | 27 | eq:axisNL eq:axislin | thermal/06_hyperbolic.tex:38-45 | [`easy_axis_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230) |
-| [D132](Find.html#D132) | (4.4) | 27 | eq:asym | thermal/06_hyperbolic.tex:49-52 | [`easy_axis_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230) |
-| [D133](Find.html#D133) | (4.5) | 27 | eq:bounds | thermal/06_hyperbolic.tex:61-65 | [`easy_axis_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230) |
+| [D131](Find.html#D131) | (4.2), (4.3) | 28 | eq:axisNL eq:axislin | thermal/06_hyperbolic.tex:38-45 | [`easy_axis_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230) |
+| [D132](Find.html#D132) | (4.4) | 28 | eq:asym | thermal/06_hyperbolic.tex:49-52 | [`easy_axis_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230) |
+| [D133](Find.html#D133) | (4.5) | 28 | eq:bounds | thermal/06_hyperbolic.tex:61-65 | [`easy_axis_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L230) |
 | [D134](Find.html#D134) | — | — | — | thermal/06_hyperbolic.tex:89-91 | [`defect_bound`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/Lemma41.lean#L203) |
 | [D135](Find.html#D135) | — | — | — | thermal/06_hyperbolic.tex:99-101 | [`increment_contraction`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/GapA13_IncrementContraction.lean#L282) |
 | [D136](Find.html#D136) | (4.6) | 28 | eq:refholes | thermal/06_hyperbolic.tex:118-121 | [`easy_axis_hole_bound_for_large_lengths`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L313) |
 | [D137](Find.html#D137) | — | — | — | thermal/06_hyperbolic.tex:127-129 | [`eq_4_6_easyAxis`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicEquilibrium.lean#L336) |
 | [D138](Find.html#D138) | — | — | — | thermal/06_hyperbolic.tex:143-146 | [`easy_axis_pressure`](../Proofs/Chapter04/Bridge/IsotropicPressure.lean#L53) |
-| [D139](Find.html#D139) | (4.7) | 28 | eq:massaxis | thermal/06_hyperbolic.tex:153-156 | [`easy_axis_particle_mass`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicParticleMass.lean#L290) |
-| [D140](Find.html#D140) | (4.8) | 28 | eq:energyaxis | thermal/06_hyperbolic.tex:158-164 | [`easy_axis_pressure`](../Proofs/Chapter04/Bridge/IsotropicPressure.lean#L53) |
+| [D139](Find.html#D139) | (4.7) | 29 | eq:massaxis | thermal/06_hyperbolic.tex:153-156 | [`easy_axis_particle_mass`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicParticleMass.lean#L290) |
+| [D140](Find.html#D140) | (4.8) | 29 | eq:energyaxis | thermal/06_hyperbolic.tex:158-164 | [`easy_axis_pressure`](../Proofs/Chapter04/Bridge/IsotropicPressure.lean#L53) |
 | [D141](Find.html#D141) | (4.9) | 29 | eq:varaxis | thermal/06_hyperbolic.tex:166-169 | [`easy_axis_pressure`](../Proofs/Chapter04/Bridge/IsotropicPressure.lean#L53) |
 | [D142](Find.html#D142) | (4.10) | 29 | eq:bdent | thermal/06_hyperbolic.tex:196-204 | [`eq_4_10_easyAxis`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/IsotropicParticleMass.lean#L358) |
-| [D143](Find.html#D143) | (4.11) | 29 | eq:residual | thermal/07_thermal.tex:14-17 | [`easy_axis_column_elimination`](../Proofs/Chapter04/Bridge/IsotropicColumnElimination.lean#L212) |
+| [D143](Find.html#D143) | (4.11) | 30 | eq:residual | thermal/07_thermal.tex:14-17 | [`easy_axis_column_elimination`](../Proofs/Chapter04/Bridge/IsotropicColumnElimination.lean#L212) |
 | [D144](Find.html#D144) | — | — | — | thermal/07_thermal.tex:22-26 | [`easy_axis_column_logarithm`](../Proofs/Chapter04/Supplement/IsotropicColumnLogarithm.lean#L64) |
 | [D145](Find.html#D145) | — | — | — | thermal/07_thermal.tex:30-40 | [`easy_axis_column_elimination`](../Proofs/Chapter04/Bridge/IsotropicColumnElimination.lean#L212) |
 | [D146](Find.html#D146) | (4.12) | 30 | eq:axissource | thermal/07_thermal.tex:45-53 | [`easy_axis_column_elimination`](../Proofs/Chapter04/Bridge/IsotropicColumnElimination.lean#L212) |
@@ -143,14 +143,14 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D165](Find.html#D165) | (4.20) | 33 | therm:ka-fourier | thermal/08_easyplane.tex:50-52 | [`fourier_transform_on_the_line`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FourierTransformOnTheLine.lean#L99) |
 | [D166](Find.html#D166) | (4.21), (4.22) | 33 | eq:planeK eq:planeNL | thermal/08_easyplane.tex:60-65 | [`finite_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FiniteEquilibrium.lean#L188) |
 | [D167](Find.html#D167) | (4.23) | 33 | eq:endtheta | thermal/08_easyplane.tex:72-79 | [`eq_4_23`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/MainE4_Eq423.lean#L25) |
-| [D168](Find.html#D168) | (4.24) | 33 | eq:plane0 | thermal/08_easyplane.tex:84-88 | [`eq_4_24`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/MainE4_Eq423.lean#L52) |
+| [D168](Find.html#D168) | (4.24) | 34 | eq:plane0 | thermal/08_easyplane.tex:84-88 | [`eq_4_24`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/MainE4_Eq423.lean#L52) |
 | [D169](Find.html#D169) | (4.25) | 34 | eq:planebounds | thermal/08_easyplane.tex:99-102 | [`finite_equilibrium`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FiniteEquilibrium.lean#L188) |
 | [D170](Find.html#D170) | (4.26) | 34 | eq:gap | thermal/08_easyplane.tex:120-125 | [`form_coercive`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/Gap_HasDerivAtHPZ.lean#L396) |
 | [D171](Find.html#D171) | — | — | — | thermal/08_easyplane.tex:136-140 | [`Phi`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/GapB11_ContractionConstants.lean#L134) |
 | [D172](Find.html#D172) | — | — | — | thermal/08_easyplane.tex:156-159 | [`KopP`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FiniteEquilibrium.lean#L39) |
 | [D173](Find.html#D173) | — | — | — | thermal/08_easyplane.tex:169-172 | [`Hmax`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/GapB5_FirstRunMultiplier.lean#L310) |
 | [D174](Find.html#D174) | — | — | — | thermal/08_easyplane.tex:180-183 | [`Hmax`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/GapB5_FirstRunMultiplier.lean#L310) |
-| [D175](Find.html#D175) | (4.27) | 34 | eq:backsub | thermal/08_easyplane.tex:188-190 | [`Hmax`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/GapB5_FirstRunMultiplier.lean#L310) |
+| [D175](Find.html#D175) | (4.27) | 35 | eq:backsub | thermal/08_easyplane.tex:188-190 | [`Hmax`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/GapB5_FirstRunMultiplier.lean#L310) |
 | [D176](Find.html#D176) | (4.28) | 35 | eq:closure | thermal/08_easyplane.tex:211-214 | [`closure_for_column_eigenvalues`](../Proofs/Chapter04/Bridge/ClosureForColumnEigenvalues.lean#L127) |
 | [D177](Find.html#D177) | — | — | — | thermal/08_easyplane.tex:242-245 | [`by_trace`](../Proofs/Chapter04/Strings/QtmCloseDet.lean#L107) |
 | [D178](Find.html#D178) | (4.29) | 35 | eq:planeP | thermal/08_easyplane.tex:253-256 | [`easy_plane_pressure`](../Proofs/Chapter04/Bridge/IsotropicPressure.lean#L59) |
@@ -169,8 +169,8 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D191](Find.html#D191) | — | — | — | thermal/08_easyplane.tex:446-450 | [`triple_one`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/Source.lean#L45) |
 | [D192](Find.html#D192) | — | — | — | thermal/08_easyplane.tex:476-478 | [`fourier_formula_for_normal_derivative`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FourierFormulaForNormalDerivative.lean#L171) |
 | [D193](Find.html#D193) | — | — | — | thermal/08_easyplane.tex:486-490 | [`easy_plane_pressure`](../Proofs/Chapter04/Bridge/IsotropicPressure.lean#L59) |
-| [D194](Find.html#D194) | (4.32) | 37 | eq:lengthrec | thermal/08_easyplane.tex:521-523 | [`ordinary_and_terminal_jump_identities`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FourierFormulaForNormalDerivative.lean#L202) |
-| [D195](Find.html#D195) | (4.33) | 37 | eq:prefix | thermal/08_easyplane.tex:525-528 | [`particle_mass_and_energy`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/ParticleMassAndEnergy.lean#L50) |
+| [D194](Find.html#D194) | (4.32) | 38 | eq:lengthrec | thermal/08_easyplane.tex:521-523 | [`ordinary_and_terminal_jump_identities`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FourierFormulaForNormalDerivative.lean#L202) |
+| [D195](Find.html#D195) | (4.33) | 38 | eq:prefix | thermal/08_easyplane.tex:525-528 | [`particle_mass_and_energy`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/ParticleMassAndEnergy.lean#L50) |
 | [D196](Find.html#D196) | (4.34) | 38 | eq:massplane | thermal/08_easyplane.tex:530-533 | [`particle_mass_and_energy`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/ParticleMassAndEnergy.lean#L50) |
 | [D197](Find.html#D197) | (4.35), (4.36) | 38 | eq:planeenergy eq:planevar | thermal/08_easyplane.tex:536-540 | [`ordinary_and_terminal_jump_identities`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FourierFormulaForNormalDerivative.lean#L202) |
 | [D198](Find.html#D198) | (4.37) | 38 | eq:row | thermal/08_easyplane.tex:546-548 | [`ordinary_and_terminal_jump_identities`](../Proofs/Chapter04/ThermodynamicBetheAnsatz/FourierFormulaForNormalDerivative.lean#L202) |

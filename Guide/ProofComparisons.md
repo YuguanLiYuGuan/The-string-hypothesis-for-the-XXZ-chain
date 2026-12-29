@@ -1,6 +1,14 @@
 # Comparing the proofs in Chapters 6 and 7
 
-Line numbers refer to manuscript `5be1c75`. Links open the corresponding Lean sources. Internal names such as `lemma_6_4` and `thm_7_1_easyPlane` retain earlier numbering.
+Line numbers refer to manuscript `513ffaa`. Links open the corresponding Lean sources. Internal names such as `lemma_6_4` and `thm_7_1_easyPlane` retain earlier numbering.
+
+## Endpoint counts
+
+[Theorem 6.3(3)](../XXZString/Chapter06/Theorem03DisjointStringsAndCountingMeasures.lean) · `thermal/13b_precision.tex`, lines 317–381
+
+The total number of roots controls the occupied positions. To control vacancies as well, [`crossPhase`](../Proofs/Chapter06/PotentialAndMeasures/Cross.lean#L25) forms $G=PH^*-P^*H$ with $f^*(\xi)=\overline{f(\bar\xi)}$. [`cross_zero`](../Proofs/Chapter06/PotentialAndMeasures/Cross.lean#L67) includes common zeros of $P$ and $H$. The [upper bound](../Proofs/Chapter06/PotentialAndMeasures/Cross.lean#L49) and the [value at a suitable centre](../Proofs/Chapter06/PotentialAndMeasures/Cross.lean#L117) allow [Jensen’s formula](../Proofs/Chapter06/PotentialAndMeasures/Jensen.lean#L62) to bound the count.
+
+The [endpoint lemma](../Proofs/Chapter06/PotentialAndMeasures/Jensen.lean#L94) permits $|\xi_*|\le 2\delta$ and uses radii $3\delta$ and $R/2$. The paper takes $|\xi_*|\le\delta$. Both yield the denominator $\log(R/(6\delta))$. Lean accounts for a possible extra point at zero in [`EndEstimate.small`](../Proofs/Chapter06/PotentialAndMeasures/CountsAtTheEndpoint.lean#L42). The displayed estimate D371 is split across these steps. For each prescribed error, choose $\delta$ sufficiently small and then $L$ sufficiently large, taking the limit in $L$ first. The [proofs for the chain](../Proofs/Chapter06/Endpoints/Tight.lean) supply tightness for the [global limits](../Proofs/Chapter06/Endpoints/Global.lean).
 
 ## Lemma 6.5. Comparing two total densities
 
@@ -64,9 +72,15 @@ $$
 * **Irrational easy plane.** [`Imp.regR_shift` and `isolated_aux`](../Proofs/Chapter06/ThermodynamicBetheAnsatz/DerivativeOfTheImpurityTerm.lean#L158) use strict increase of $u+2v$ and irrationality to keep the earlier row regular at the later endpoint. [`Bridge.ImpZ.impurity`](../Proofs/Chapter06/Bridge/IrrationalAngleTotalDensitiesIndependent.lean#L78) supplies the impurity identities for the chain in `lemma_6_4`.
 * **Line and circle.** The [two public proofs](../Proofs/Chapter06/ThermodynamicBetheAnsatz/BoundWithSeparateMassAtInfinity.lean#L126) take `Class44`, `Eq42`, `BddRows` and `Eq43`. The paper uses the later endpoint $(k+2)\eta$ for $j<k$. [`Smooth.LineSol.not_prop`](../Proofs/Library/ThermodynamicBetheAnsatz/Diff.lean#L364) uses the earlier row at $\mathrm ijt$, with $t=1$ or $t=\operatorname{arcosh}\Delta$. Along $x+\mathrm ijt$ as $x\downarrow0$, the continued $Y_j=e^{l_j}$ stays bounded and $|Y_jT_j|$ diverges, while $T_k$ is regular there. [`Smooth.Climb.top_row` and `not_prop`](../Proofs/Library/ThermodynamicBetheAnsatz/Climb.lean#L278) index this row by $j-1$. Separate [`Bridge.Steps.no_log_isotropic` and `no_log_easyAxis`](../Proofs/Chapter06/Bridge/StepsStat.lean#L208) prove the impurity obstruction for $b\ne0$ and $d\ge2$.
 
+## Negative anisotropy
+
+[Proposition 7.1(2)](../XXZString/Chapter07/Proposition01TypicalEigenstatesAndBareEnergy.lean) · `thermal/14_limits.tex`, lines 93–114 and 143–150
+
+For $\Delta\le -1$, the [Hamiltonian transformation](../Proofs/Chapter02/Bridge/Lines.lean#L382) changes the sign of the energy. The [isotropic](../Proofs/Chapter07/Bridge/IsotropicBareEnergyLimit.lean#L49) and [easy-axis](../Proofs/Chapter07/Bridge/IsotropicBareEnergyLimit.lean#L87) proofs compare the transformed energy with the integral at $-\Delta$. This is equivalent to comparing the original energy with the negative of that integral. For $-1<\Delta<0$, [`bare_mirror`](../Proofs/Library/Bridge/StepsEnergyBase.lean#L104) changes the sign of the bare energy under reflection and [`cut_mirror`](../Proofs/Library/Bridge/StepsEnergyBase.lean#L115) preserves the cutoff. The two signs cancel in the [original coordinates](../Proofs/Chapter07/Bridge/IsotropicBareEnergyLimit.lean#L161).
+
 ## Lemma 7.2. Cancellation and inversion
 
-[Public statements](../XXZString/Chapter07/Lemma02NearestNeighbourInversion.lean) · `thermal/14o_scattering.tex`, lines 1–117
+[Public statements](../XXZString/Chapter07/Lemma02NearestNeighbourInversion.lean) · `thermal/14o_scattering.tex`, lines 1–119
 
 **Scattering phases.** The derivative in `eq:rawak` is $-F'(x)/(2\pi\mathrm i F(x))$ for a nonvanishing analytic representative $F$ of the quotient. [`Scatter.Reduced`](../Proofs/Library/Chain/ReadScatterBase.lean#L18) requires agreement on a punctured complex neighbourhood. This avoids choosing a branch of the logarithm. [`Scatter.members_kernel` and the six elementary and product identities](../Proofs/Chapter07/Chain/ReadScatter.lean#L36) include $x=0$ with the longer string listed first. The distinction matters for two length-two isotropic strings. [`Scatter.two_two`](../Proofs/Chapter07/Chain/ReadScatter.lean#L94) gives $B_{22}(0)=2a_2(0)+a_4(0)=5/(4\pi)$, whereas direct evaluation of the uncancelled product in Lean gives zero.
 
@@ -86,7 +100,7 @@ $$
 
 ## Theorem 7.3. Logarithms and summability
 
-[Public statements](../XXZString/Chapter07/Theorem03BetheTakahashiEquations.lean) · `thermal/14o_scattering.tex`, lines 49–65 and 119–224
+[Public statements](../XXZString/Chapter07/Theorem03BetheTakahashiEquations.lean) · `thermal/14o_scattering.tex`, lines 51–67 and 121–226
 
 For real $b$ and $z\le0$, [`Main.ellP` and `softP`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/EasyPlaneBetheTakahashiEquations.lean#L42) are the real logarithms $\ell_i=\log((T_i-\rho_i)/\rho_i)$ and $R_i=\log(1+e^{-\ell_i})$. Their [line and circle counterparts](../Proofs/Chapter07/ThermodynamicBetheAnsatz/IsotropicBetheTakahashiEquations.lean#L35) are `potL` and `potR`. At termination $\ell_\pm=\pm l_{J_*}-sz/2$, so [`Plane.hE_split`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatL.lean#L49) gives $h_{J_*}=\ell_++R_++R_-$. The reduced occupied density is $\rho_+-\rho_-$. At $t=\pi/2$, [`Plane.B_half` and `example_half`](../Proofs/Library/ThermodynamicBetheAnsatz/Half.lean#L27) prove $B_{ij}=0$, $T_\pm=1/(2\pi\cosh x)$ and $\ell_\pm=\pm2b/\cosh x-z$. The field has the same sign in both equations.
 
@@ -97,7 +111,7 @@ $$
 \log(1+v/u_0)-\log(1+v/u_n).
 $$
 
-The [row and run estimates](../Proofs/Chapter07/ThermodynamicBetheAnsatz/RunLogarithms.lean#L28) give the difference of logarithms in the display on lines 194–197 and the bound $C\log(1+v/u_0)$ for a whole run. [`Plane.rates`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatX.lean#L523) gives a bound $C(1+\log(1+v))$ for the run. [`Plane.v_fib`](../Proofs/Library/ThermodynamicBetheAnsatz/GapD8_TerminalTransforms.lean#L205) proves the growth estimate at interchanges.
+The [row and run estimates](../Proofs/Chapter07/ThermodynamicBetheAnsatz/RunLogarithms.lean#L28) give the difference of logarithms in the display on lines 196–199 and the bound $C\log(1+v/u_0)$ for a whole run. [`Plane.rates`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatX.lean#L523) gives a bound $C(1+\log(1+v))$ for the run. [`Plane.v_fib`](../Proofs/Library/ThermodynamicBetheAnsatz/GapD8_TerminalTransforms.lean#L205) proves the growth estimate at interchanges.
 
 The proof of [`Plane.summable_L`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatL.lean#L420) uses a second sum that also works across interchanges. With $\psi_j=1/u+1/v+1/(u+v)$ either successor gives $\psi_j-\psi_{j+1}=1/u-1/(u+2v)$. Since $A_j\le1/v$, [`Plane.summable_A_rat`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatL.lean#L372) bounds $A_j r(u,v)$ by half this difference. Together with [`Plane.BR_decay`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatD.lean#L116), $|B_{ij}(x)|\le C_i A_j/\cosh x$ for $j>i$, this gives a summable uniform bound. [`Plane.truncated_limit`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/GapD14_CrossingVanishD.lean#L84) controls the two crossing terms at run ends. [`Plane.hasSum_P`](../Proofs/Chapter07/ThermodynamicBetheAnsatz/ScatL.lean#L612) obtains the pressure sum from finite sums and their boundary terms.
 

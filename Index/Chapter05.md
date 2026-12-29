@@ -29,7 +29,7 @@ Page 43 · `thermal/10_axisroots.tex:25-31`
 
 ### [Lemma 5.4. An integral bound for planar logarithmic potentials](../XXZString/Chapter05/Lemma04LogarithmicPotentialBound.lean)
 
-Page 43 · `thermal/10_axisroots.tex:102-111`
+Page 44 · `thermal/10_axisroots.tex:102-111`
 
 - [`bound_on_the_compactified_plane`](../XXZString/Chapter05/Lemma04LogarithmicPotentialBound.lean#L23) · [proof source](../Proofs/Chapter05/ThermodynamicBetheAnsatz/BoundOnTheCompactifiedPlane.lean#L446)
 - [`bound_with_separate_mass_at_infinity`](../XXZString/Chapter05/Lemma04LogarithmicPotentialBound.lean#L28) · [proof source](../Proofs/Chapter06/ThermodynamicBetheAnsatz/BoundWithSeparateMassAtInfinity.lean#L103)
@@ -68,7 +68,7 @@ Page 47 · `thermal/11_resonance.tex:265-276`
 
 ### [Lemma 5.9. Fusion at the extra site and temperature derivatives](../XXZString/Chapter05/Lemma09ExtraSite.lean)
 
-Page 48 · `thermal/12_endpoints.tex:57-95`
+Page 49 · `thermal/12_endpoints.tex:57-95`
 
 - [`fusion_on_the_interior_subspace`](../XXZString/Chapter05/Lemma09ExtraSite.lean#L22) · [proof source](../Proofs/Chapter05/Chain/FusionOnTheInteriorSubspace.lean#L37)
 - [`weights_on_the_quotient`](../XXZString/Chapter05/Lemma09ExtraSite.lean#L26) · [proof source](../Proofs/Chapter05/Chain/WeightsOnTheQuotient.lean#L64)
@@ -100,7 +100,7 @@ The first link opens the index of supporting declarations. A proof link may lead
 |---|---|---|---|---|---|
 | [D214](Find.html#D214) | (5.1) | 40 | eq:pot | thermal/09_segments.tex:6-11 | [`VC`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/Wrong.lean#L203) |
 | [D215](Find.html#D215) | — | — | — | thermal/09_segments.tex:23-26 | [`pair`](../Proofs/Chapter05/Strings/SelectLift.lean#L19) |
-| [D216](Find.html#D216) | (5.2) | 40 | eq:lap | thermal/09_segments.tex:34-37 | [`eq_5_2_cylinder`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GradS.lean#L53) |
+| [D216](Find.html#D216) | (5.2) | 41 | eq:lap | thermal/09_segments.tex:34-37 | [`eq_5_2_cylinder`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GradS.lean#L53) |
 | [D217](Find.html#D217) | — | — | — | thermal/09_segments.tex:72-76 | [`Wr`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/SegmentIdentities.lean#L61) |
 | [D218](Find.html#D218) | (5.3) | 41 | eq:diff | thermal/09_segments.tex:82-84 | [`convergence_of_potential_differences_in_measure`](../Proofs/Chapter05/Bridge/ConvergenceOfPotentialDifferencesInMeasure.lean#L166) |
 | [D219](Find.html#D219) | — | — | — | thermal/09_segments.tex:93-96 | [`children_plane`](../Proofs/Chapter05/Bridge/StepsChildren.lean#L325) |
@@ -121,7 +121,7 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D234](Find.html#D234) | (5.8) | 43 | eq:comparison | thermal/10_axisroots.tex:76-80 | [`fC`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GrowC.lean#L23) |
 | [D235](Find.html#D235) | (5.9) | 43 | eq:lowerwrong | thermal/10_axisroots.tex:83-86 | [`circ_lowerwrong`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GrowC.lean#L27) |
 | [D236](Find.html#D236) | — | — | — | thermal/10_axisroots.tex:88-90 | [`circ_no_growth`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GapC19_CircWrongNull.lean#L374) |
-| [D237](Find.html#D237) | (5.10) | 43 | eq:logquad | thermal/10_axisroots.tex:106-110 | [`bound_with_separate_mass_at_infinity`](../Proofs/Chapter06/ThermodynamicBetheAnsatz/BoundWithSeparateMassAtInfinity.lean#L103) |
+| [D237](Find.html#D237) | (5.10) | 44 | eq:logquad | thermal/10_axisroots.tex:106-110 | [`bound_with_separate_mass_at_infinity`](../Proofs/Chapter06/ThermodynamicBetheAnsatz/BoundWithSeparateMassAtInfinity.lean#L103) |
 | [D238](Find.html#D238) | (5.11) | 44 | eq:logprim | thermal/10_axisroots.tex:117-121 | [`prim_eq`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GapC9_IntegralPairF.lean#L259) |
 | [D239](Find.html#D239) | (5.12) | 44 | eq:quaddiff | thermal/10_axisroots.tex:129-132 | [`err_le`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/BoundsForPairsAndPrimitives.lean#L143) |
 | [D240](Find.html#D240) | (5.13) | 44 | eq:axisjump | thermal/10_axisroots.tex:154-157 | [`easy_axis_measure_on_each_line`](../Proofs/Chapter01/RootDistribution/IsotropicMeasureOnEachLine.lean#L126) |
@@ -169,7 +169,7 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D282](Find.html#D282) | (5.26) | 50 | eq:odd | thermal/12_endpoints.tex:233-237 | [`returns524_actual`](../Proofs/Chapter05/Bridge/TermActual.lean#L231) |
 | [D283](Find.html#D283) | — | — | — | thermal/12_endpoints.tex:239-242 | [`terminal_density_at_b_zero`](../Proofs/Chapter05/Chain/TerminalDensityAtBZero.lean#L95) |
 | [D284](Find.html#D284) | (5.27) | 50 | eq:primitive | thermal/12_endpoints.tex:244-247 | [`GP`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GapC6_CoshNormPos.lean#L33) |
-| [D285](Find.html#D285) | (5.28) | 50 | eq:abs | thermal/12_endpoints.tex:249-253 | [`pointwise_potential_for_both_signs`](../Proofs/Chapter05/PotentialAndMeasures/PointwisePotentialForBothSigns.lean#L35) |
+| [D285](Find.html#D285) | (5.28) | 51 | eq:abs | thermal/12_endpoints.tex:249-253 | [`pointwise_potential_for_both_signs`](../Proofs/Chapter05/PotentialAndMeasures/PointwisePotentialForBothSigns.lean#L35) |
 | [D286](Find.html#D286) | — | — | — | thermal/12_endpoints.tex:271-277 | [`common_eigenline_with_extra_site`](../Proofs/Chapter05/Supplement/CommonEigenlineWithExtraSite.lean#L15) |
 | [D287](Find.html#D287) | — | — | — | thermal/12_endpoints.tex:283-286 | [`FF`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/TermE_FFLogDeriv.lean#L31) |
 | [D288](Find.html#D288) | — | — | — | thermal/12_endpoints.tex:294-302 | [`common_eigenline_with_extra_site`](../Proofs/Chapter05/Supplement/CommonEigenlineWithExtraSite.lean#L15) |
@@ -182,8 +182,8 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D295](Find.html#D295) | — | — | — | thermal/12_endpoints.tex:399-403 | [`convolution_zero`](../Proofs/Chapter05/Chain/ReadWFourier.lean#L182) |
 | [D296](Find.html#D296) | — | — | — | thermal/13_matching.tex:5-8 | [`lineM`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/LineM.lean#L229) |
 | [D297](Find.html#D297) | (5.29) | 52 | eq:edgejump | thermal/13_matching.tex:13-16 | [`exists_row`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/RelationsOffTheRows.lean#L291) |
-| [D298](Find.html#D298) | (5.30) | 52 | eq:jump | thermal/13_matching.tex:27-34 | [`ordinary_exit_and_entrance_jumps`](../Proofs/Chapter01/Bridge/OrdinaryExitAndEntranceJumps.lean#L259) |
-| [D299](Find.html#D299) | (5.31) | 52 | eq:terminal | thermal/13_matching.tex:38-44 | [`terminal_line_measures`](../Proofs/Chapter01/Bridge/OrdinaryExitAndEntranceJumps.lean#L356) |
+| [D298](Find.html#D298) | (5.30) | 53 | eq:jump | thermal/13_matching.tex:27-34 | [`ordinary_exit_and_entrance_jumps`](../Proofs/Chapter01/Bridge/OrdinaryExitAndEntranceJumps.lean#L259) |
+| [D299](Find.html#D299) | (5.31) | 53 | eq:terminal | thermal/13_matching.tex:38-44 | [`terminal_line_measures`](../Proofs/Chapter01/Bridge/OrdinaryExitAndEntranceJumps.lean#L356) |
 | [D300](Find.html#D300) | — | — | — | thermal/13_matching.tex:52-58 | [`exit_table`](../Proofs/Chapter01/RootDistribution/EdgeJump.lean#L66) |
 | [D301](Find.html#D301) | — | — | — | thermal/13_matching.tex:74-79 | [`exitN`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GapC7_TerminalNormal.lean#L30) |
 | [D302](Find.html#D302) | — | — | — | thermal/13_matching.tex:85-88 | [`X_endrow`](../Proofs/Chapter05/ThermodynamicBetheAnsatz/GapC7_TerminalNormal.lean#L166) |

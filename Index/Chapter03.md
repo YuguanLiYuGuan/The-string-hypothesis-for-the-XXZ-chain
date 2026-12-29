@@ -24,7 +24,7 @@ Page 15 · `thermal/03_gibbs.tex:102-154`
 
 ### [Proposition 3.3. Decay of correlations and partial traces](../XXZString/Chapter03/Proposition03CorrelationsAndPartialTraces.lean)
 
-Page 17 · `thermal/03_gibbs.tex:354-371`
+Page 18 · `thermal/03_gibbs.tex:354-371`
 
 - [`exponential_decay_of_covariance`](../XXZString/Chapter03/Proposition03CorrelationsAndPartialTraces.lean#L22) · [proof source](../Proofs/Chapter03/Supplement/ExponentialDecayOfCovariance.lean#L27)
 - [`covariance_of_centred_operators`](../XXZString/Chapter03/Proposition03CorrelationsAndPartialTraces.lean#L27) · [proof source](../Proofs/Chapter03/Derivations/CovarianceOfCentredOperators.lean#L101)
@@ -78,7 +78,7 @@ Page 22 · `thermal/04_inversion.tex:450-488`
 
 ### [Proposition 3.9. The Hamiltonian and the Taylor coefficients](../XXZString/Chapter03/Proposition09HamiltonianAndTaylorCoefficients.lean)
 
-Page 23 · `thermal/05_column.tex:24-81`
+Page 24 · `thermal/05_column.tex:24-81`
 
 - [`hamiltonian_from_shift_derivative`](../XXZString/Chapter03/Proposition09HamiltonianAndTaylorCoefficients.lean#L23) · [proof source](../Proofs/Chapter03/Bridge/HamiltonianFromShiftDerivative.lean#L124)
 - [`column_trace_identity`](../XXZString/Chapter03/Proposition09HamiltonianAndTaylorCoefficients.lean#L27) · [proof source](../Proofs/Chapter03/Bridge/ColumnTraceIdentity.lean#L359)
@@ -98,6 +98,8 @@ Page 25 · `thermal/05_column.tex:191-266`
 - [`fused_column_t_system`](../XXZString/Chapter03/Proposition10FusedColumnTransferMatrices.lean#L60) · [proof source](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L72)
 - [`fused_column_three_term_recurrence`](../XXZString/Chapter03/Proposition10FusedColumnTransferMatrices.lean#L72) · [proof source](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L81)
 
+**Equations (3.27) and (3.28).** The two statements above read the `plucker` and `three` fields of `ColFusion`. The proofs on a common eigenline are [`line_plucker`](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L88) and [`Frame.Line.forward`](../Proofs/Chapter03/Strings/ImpReflect.lean#L56). The [temperature pairs](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L124) and the [additional test pair](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L301) require separate constructions of `ColFusion`. For the hypotheses on the test eigenline, see [the linear weight](../Proofs/Chapter03/Bridge/StepsColLine.lean#L144) and [the sine weight](../Proofs/Chapter03/Bridge/StepsColLine.lean#L153).
+
 ### [Lemma 3.11. Boundary values in a strip and Fourier convention](../XXZString/Chapter03/Lemma11StripBoundaryValues.lean)
 
 Page 27 · `thermal/05_column.tex:355-372`
@@ -115,7 +117,7 @@ The first link opens the index of supporting declarations. A proof link may lead
 |---|---|---|---|---|---|
 | [D056](Find.html#D056) | — | — | — | thermal/03_gibbs.tex:3-6 | [`limits_of_logarithmic_moduli`](../Proofs/Chapter03/ThermodynamicBetheAnsatz/LimitsOfLogarithmicModuli.lean#L290) |
 | [D057](Find.html#D057) | — | — | — | thermal/03_gibbs.tex:24-28 | [`gibbs_operator_comparison`](../Proofs/Chapter03/Chain/GibbsOperatorComparison.lean#L112) |
-| [D058](Find.html#D058) | (3.1) | 14 | eq:cut | thermal/03_gibbs.tex:42-49 | [`gibbs_operator_comparison`](../Proofs/Chapter03/Chain/GibbsOperatorComparison.lean#L112) |
+| [D058](Find.html#D058) | (3.1) | 15 | eq:cut | thermal/03_gibbs.tex:42-49 | [`gibbs_operator_comparison`](../Proofs/Chapter03/Chain/GibbsOperatorComparison.lean#L112) |
 | [D059](Find.html#D059) | (3.2) | 15 | eq:comm-tail | thermal/03_gibbs.tex:55-62 | [`factorial_tail_for_local_conjugation`](../Proofs/Chapter03/Supplement/FactorialTailForLocalConjugation.lean#L35) |
 | [D060](Find.html#D060) | — | — | — | thermal/03_gibbs.tex:76-78 | [`comm_tail`](../Proofs/Chapter03/Supplement/CommutatorSeriesTail.lean#L77) |
 | [D061](Find.html#D061) | — | — | — | thermal/03_gibbs.tex:83-87 | [`bounded_inverse_of_theta`](../Proofs/Chapter03/Supplement/BoundedInverseOfTheta.lean#L52) |
@@ -133,14 +135,14 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D073](Find.html#D073) | — | — | — | thermal/03_gibbs.tex:288-292 | [`arc_bounds`](../Proofs/Chapter03/Chain/FourierLimit.lean#L48) |
 | [D074](Find.html#D074) | — | — | — | thermal/03_gibbs.tex:313-322 | [`gaussian`](../Proofs/Chapter03/Chain/Envelope.lean#L33) |
 | [D075](Find.html#D075) | — | — | — | thermal/03_gibbs.tex:336-347 | [`all_positions`](../Proofs/Chapter03/Chain/FnEndCluster.lean#L40) |
-| [D076](Find.html#D076) | (3.6) | 17 | eq:covariance | thermal/03_gibbs.tex:359-362 | [`exponential_decay_of_covariance`](../Proofs/Chapter03/Supplement/ExponentialDecayOfCovariance.lean#L27) |
+| [D076](Find.html#D076) | (3.6) | 18 | eq:covariance | thermal/03_gibbs.tex:359-362 | [`exponential_decay_of_covariance`](../Proofs/Chapter03/Supplement/ExponentialDecayOfCovariance.lean#L27) |
 | [D077](Find.html#D077) | (3.7) | 18 | eq:refresh | thermal/03_gibbs.tex:366-369 | [`exponential_decay_of_covariance`](../Proofs/Chapter03/Supplement/ExponentialDecayOfCovariance.lean#L27) |
 | [D078](Find.html#D078) | — | — | — | thermal/03_gibbs.tex:383-390 | [`centred_pauli`](../Proofs/Chapter03/Chain/PauliGibbs.lean#L69) |
 | [D079](Find.html#D079) | — | — | — | thermal/03_gibbs.tex:397-401 | [`finite_refresh`](../Proofs/Chapter03/Gibbs/ShiftRate.lean#L57) |
 | [D080](Find.html#D080) | (3.8) | 18 | eq:CS | thermal/03_gibbs.tex:410-414 | [`gibbs_operator_comparison`](../Proofs/Chapter03/Chain/GibbsOperatorComparison.lean#L112) |
 | [D081](Find.html#D081) | (3.9) | 18 | eq:pD | thermal/04_inversion.tex:6-9 | [`edge_ne`](../Proofs/Chapter03/Gibbs/FuseVIIEdges.lean#L72) |
 | [D082](Find.html#D082) | — | — | — | thermal/04_inversion.tex:34-38 | [`pt`](../Proofs/Chapter03/Gibbs/DVIIIRatRecovery.lean#L167) |
-| [D083](Find.html#D083) | (3.10) | 18 | eq:cond | thermal/04_inversion.tex:40-44 | [`admissible_row`](../Proofs/Chapter03/Bridge/Analytic.lean#L78) |
+| [D083](Find.html#D083) | (3.10) | 19 | eq:cond | thermal/04_inversion.tex:40-44 | [`admissible_row`](../Proofs/Chapter03/Bridge/Analytic.lean#L78) |
 | [D084](Find.html#D084) | — | — | — | thermal/04_inversion.tex:59-61 | [`pt`](../Proofs/Chapter03/Gibbs/DVIIIRatRecovery.lean#L167) |
 | [D085](Find.html#D085) | (3.11) | 19 | eq:K | thermal/04_inversion.tex:67-71 | [`K`](../Proofs/Chapter03/Gibbs/NormStep.lean#L39) |
 | [D086](Find.html#D086) | — | — | — | thermal/04_inversion.tex:79-83 | [`der_bounded`](../Proofs/Chapter03/Bridge/AxisSplitCoeff.lean#L120) |
@@ -159,16 +161,16 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D099](Find.html#D099) | — | — | — | thermal/04_inversion.tex:275-278 | [`last_row_estimates_at_rational_angle`](../Proofs/Chapter03/Uniformity/ProductEstimateEasyPlane.lean#L827) |
 | [D100](Find.html#D100) | — | — | — | thermal/04_inversion.tex:303-307 | [`ordinary_control`](../Proofs/Chapter03/Gibbs/ReorderControl.lean#L39) |
 | [D101](Find.html#D101) | — | — | — | thermal/04_inversion.tex:336-338 | [`J₀`](../Proofs/Chapter03/Gibbs/Endpoints.lean#L17) |
-| [D102](Find.html#D102) | (3.16) | 21 | eq:cycle | thermal/04_inversion.tex:363-366 | [`cycle`](../Proofs/Chapter03/Chain/ProofCutoff.lean#L12) |
+| [D102](Find.html#D102) | (3.16) | 22 | eq:cycle | thermal/04_inversion.tex:363-366 | [`cycle`](../Proofs/Chapter03/Chain/ProofCutoff.lean#L12) |
 | [D103](Find.html#D103) | (3.17) | 22 | eq:local | thermal/04_inversion.tex:385-389 | [`joint_real_analyticity_in_the_gibbs_parameters`](../Proofs/Chapter03/Supplement/JointRealAnalyticityInTheGibbsParameters.lean#L44) |
 | [D104](Find.html#D104) | (3.18) | 22 | eq:der | thermal/04_inversion.tex:396-400 | [`increment`](../Proofs/Chapter03/Bridge/AxisSplitBulk.lean#L172) |
-| [D105](Find.html#D105) | (3.19) | 22 | eq:split | thermal/04_inversion.tex:457-461 | [`operator_bounds_after_cancellation`](../Proofs/Chapter03/Supplement/OperatorBoundsAfterCancellation.lean#L86) |
-| [D106](Find.html#D106) | (3.20) | 22 | eq:limitAB | thermal/04_inversion.tex:467-471 | [`limits_of_logarithmic_moduli`](../Proofs/Chapter03/ThermodynamicBetheAnsatz/LimitsOfLogarithmicModuli.lean#L290) |
+| [D105](Find.html#D105) | (3.19) | 23 | eq:split | thermal/04_inversion.tex:457-461 | [`operator_bounds_after_cancellation`](../Proofs/Chapter03/Supplement/OperatorBoundsAfterCancellation.lean#L86) |
+| [D106](Find.html#D106) | (3.20) | 23 | eq:limitAB | thermal/04_inversion.tex:467-471 | [`limits_of_logarithmic_moduli`](../Proofs/Chapter03/ThermodynamicBetheAnsatz/LimitsOfLogarithmicModuli.lean#L290) |
 | [D107](Find.html#D107) | — | — | — | thermal/04_inversion.tex:473-476 | [`trace_easyAxis`](../Proofs/Chapter04/Bridge/AnuGoals2.lean#L137) |
 | [D108](Find.html#D108) | (3.21) | 23 | eq:normal | thermal/04_inversion.tex:480-484 | [`normal_derivative_on_the_central_line`](../Proofs/Chapter03/ThermodynamicBetheAnsatz/LimitsOfLogarithmicModuli.lean#L300) |
 | [D109](Find.html#D109) | — | — | — | thermal/04_inversion.tex:499-504 | [`der_bounded`](../Proofs/Chapter03/Bridge/AxisSplitCoeff.lean#L120) |
 | [D110](Find.html#D110) | — | — | — | thermal/05_column.tex:27-30 | [`ordinary_rank`](../Proofs/Chapter03/Strings/SpinImpSite.lean#L115) |
-| [D111](Find.html#D111) | (3.22) | 23 | eq:pair | thermal/05_column.tex:33-36 | [`hamiltonian_from_shift_derivative`](../Proofs/Chapter03/Bridge/HamiltonianFromShiftDerivative.lean#L124) |
+| [D111](Find.html#D111) | (3.22) | 24 | eq:pair | thermal/05_column.tex:33-36 | [`hamiltonian_from_shift_derivative`](../Proofs/Chapter03/Bridge/HamiltonianFromShiftDerivative.lean#L124) |
 | [D112](Find.html#D112) | (3.23) | 24 | eq:W | thermal/05_column.tex:49-56 | [`column_trace_identity`](../Proofs/Chapter03/Bridge/ColumnTraceIdentity.lean#L359) |
 | [D113](Find.html#D113) | (3.24) | 24 | eq:cumulant | thermal/05_column.tex:72-79 | [`ordinary`](../Proofs/Chapter03/Strings/ZeroIXResult.lean#L24) |
 | [D114](Find.html#D114) | — | — | — | thermal/05_column.tex:112-115 | [`leading_zero`](../Proofs/Chapter03/Strings/CumulIXTrace.lean#L24) |
@@ -176,11 +178,11 @@ The first link opens the index of supporting declarations. A proof link may lead
 | [D116](Find.html#D116) | — | — | — | thermal/05_column.tex:193-197 | [`line_vacuum`](../Proofs/Chapter03/Bridge/ExtraAxisFusion.lean#L194) |
 | [D117](Find.html#D117) | — | — | — | thermal/05_column.tex:203-205 | [`column`](../Proofs/Chapter03/Strings/ImpNormalize.lean#L80) |
 | [D118](Find.html#D118) | — | — | — | thermal/05_column.tex:210-213 | [`expanded`](../Proofs/Chapter03/Chain/ProofColumnsExpanded.lean#L97) |
-| [D119](Find.html#D119) | (3.25) | 25 | eq:columnnormal | thermal/05_column.tex:222-231 | [`W_matrix`](../Proofs/Chapter03/Chain/ProofColumnsMatrix.lean#L76) |
-| [D120](Find.html#D120) | (3.26) | 25 | eq:red | thermal/05_column.tex:233-238 | [`fusion_with_sine_weight`](../Proofs/Chapter03/Supplement/FusionForTemperaturePairs.lean#L81) |
-| [D121](Find.html#D121) | (3.27) | 26 | eq:plucker | thermal/05_column.tex:243-246 | [`fused_column_t_system`](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L72) |
-| [D122](Find.html#D122) | (3.28) | 26 | eq:threeterm | thermal/05_column.tex:247-253 | [`fused_column_three_term_recurrence`](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L81) |
-| [D123](Find.html#D123) | (3.29) | 26 | eq:vac | thermal/05_column.tex:255-258 | [`q_vacuum`](../Proofs/Chapter03/Strings/ImpCommon.lean#L166) |
+| [D119](Find.html#D119) | (3.25) | 26 | eq:columnnormal | thermal/05_column.tex:222-231 | [`W_matrix`](../Proofs/Chapter03/Chain/ProofColumnsMatrix.lean#L76) |
+| [D120](Find.html#D120) | (3.26) | 26 | eq:red | thermal/05_column.tex:233-238 | [`fusion_with_sine_weight`](../Proofs/Chapter03/Supplement/FusionForTemperaturePairs.lean#L81) |
+| [D121](Find.html#D121) | (3.27) | 26 | eq:plucker | thermal/05_column.tex:243-246 | [Statement](../XXZString/Chapter03/Proposition10FusedColumnTransferMatrices.lean#L60) · [Common eigenline](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L88) · [Temperature pairs](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L124) · [Test pair](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L301) |
+| [D122](Find.html#D122) | (3.28) | 26 | eq:threeterm | thermal/05_column.tex:247-253 | [Statement](../XXZString/Chapter03/Proposition10FusedColumnTransferMatrices.lean#L72) · [Common eigenline](../Proofs/Chapter03/Strings/ImpReflect.lean#L56) · [Temperature pairs](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L124) · [Test pair](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L301) |
+| [D123](Find.html#D123) | (3.29) | 26 | eq:vac | thermal/05_column.tex:255-258 | [Field](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L78) · [Temperature pairs](../Proofs/Chapter03/Strings/ImpCommon.lean#L166) · [Test pair](../Proofs/Chapter03/Bridge/ExtraAxisFusion.lean#L194) |
 | [D124](Find.html#D124) | — | — | — | thermal/05_column.tex:288-291 | [`FusionLaw`](../Proofs/Chapter03/Strings/ImpAction.lean#L111) |
 | [D125](Find.html#D125) | — | — | — | thermal/05_column.tex:295-298 | [`first`](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L61) |
 | [D126](Find.html#D126) | — | — | — | thermal/05_column.tex:306-312 | [`fused_column_three_term_recurrence`](../Proofs/Chapter03/Bridge/FusedColumnTSystem.lean#L81) |
@@ -194,4 +196,4 @@ The first link opens the index of supporting declarations. A proof link may lead
 | ID | Printed number | Page | Label or description | Manuscript source | Proof location |
 |---|---|---|---|---|---|
 | [I14](Find.html#I14) | — | 18 | Restriction of a mean square to a magnetization sector | thermal/04_inversion.tex:12-14 | [`restriction_of_a_mean_square`](../Proofs/Chapter03/SectorRestriction.lean#L35) |
-| [I15](Find.html#I15) | — | 26 | The proof of the Plücker relation propagates the recurrence in a commutative ring. The paper constructs two-dimensional vectors. | thermal/05_column.tex:321-333 | [`plucker_from_three_term_recurrence`](../Proofs/Chapter03/Strings/PluckerForConsecutiveEndpoints.lean#L58) (alternative argument) |
+| [I15](Find.html#I15) | — | 27 | The proof of the Plücker relation propagates the recurrence in a commutative ring. The paper constructs two-dimensional vectors. | thermal/05_column.tex:321-333 | [`plucker_from_three_term_recurrence`](../Proofs/Chapter03/Strings/PluckerForConsecutiveEndpoints.lean#L58) (alternative argument) |
