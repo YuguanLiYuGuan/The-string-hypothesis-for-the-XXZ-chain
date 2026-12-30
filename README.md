@@ -2,7 +2,7 @@
 
 **Yuguan Li and Murray T. Batchelor**
 
-Lean 4 formalization accompanying *The string hypothesis for the XXZ chain*.
+Lean 4 formalization accompanying *The string hypothesis for the XXZ chain* ([arXiv:2612.46352v1](https://arxiv.org/abs/2612.46352v1)).
 
 [Main theorem](XXZString/Chapter01/Theorem02StringHypothesis.lean) · [Theorem index](Index/README.md) · [Manuscript version](Index/Manuscript.json) · [Verification](Verification/Independent.md) · [Reproduction](#reproducing-the-checks) · [Citation](CITATION.cff)
 
@@ -128,4 +128,4 @@ Follow the [full instructions for 64-bit Windows](Verification/Independent.md#re
 
 [Notation](Guide/Notation.md) · [Public names and their source declarations](Index/EntryPoints.tsv) · [Upstream sources and licences](Notices/README.md) · [Citation metadata](CITATION.cff)
 
-The repository distributes the Lean sources, indexes and verification records. The manuscript and compiled libraries are separate. The [upstream notices](Notices/README.md) identify the licences of the respective contributions.
+The repository distributes the Lean sources, indexes and verification records. The manuscript and compiled libraries are separate. The authors' original Lean code and verification scripts are licensed under the [Apache License 2.0](LICENSE). The [upstream notices](Notices/README.md) identify the licences of third-party contributions.
